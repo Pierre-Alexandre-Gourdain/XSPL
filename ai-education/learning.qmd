@@ -10,7 +10,6 @@ toc: true
 
 ![04 · Acquisition of complex skills](../assets/education/complex.svg){width=100%}
 
-[Download TikZ source](../assets/education/complex.tex)
 
 Authentic scientific problems contain strongly coupled parameters, algorithms, boundary conditions and implementation choices. Selective cognitive offloading can reduce operational burden while preserving systemic complexity. The learner predicts and investigates one concept in context, checks delegated work and progressively reduces assistance. Accelerated mastery is a hypothesis to evaluate, not an established outcome.
 
@@ -26,7 +25,6 @@ Preserved systemic complexity + selective offloading → focused practical explo
 
 ![05 · Bayesian teaching and cognitive background](../assets/education/bayesian.svg){width=100%}
 
-[Download TikZ source](../assets/education/bayesian.tex)
 
 Cognitive background comprises internalized concepts, experience, reasoning methods and representational resources, including possible misconceptions. Predictions, explanations, questions and errors provide incomplete evidence that updates a revisable estimate of learner understanding. Bayesian teaching uses that estimate to adapt representations, practical tasks and support. Learning enriches the background that informs the next teaching decision.
 
@@ -40,6 +38,8 @@ Cognitive background + evidence → estimated learner state → adaptive teachin
 
 ## 06 · Structured reconstruction and internalization
 
+![06 · Structured reconstruction and internalization](../assets/education/internalization.svg){width=100%}
+
 AI-assisted exploration generates a nonlinear record. A scientific paper preserves logical argument and evidence; a summary exposes the hierarchy of principles; a concept map exposes relationships. These artifacts support active reconstruction through critical reading, derivation, explanation and retrieval. Internalization is demonstrated by delayed recall and independent application, not by possession of the artifacts.
 
 ::: {.education-card}
@@ -51,6 +51,8 @@ Exploration → paper / summary / concept map → active reconstruction → inte
 *Further reading:* Chi et al., Cognitive Science 13, 145–182 (1989); Dunlosky et al., Psychological Science in the Public Interest 14, 4–58 (2013); Karpicke and Blunt, Science 331, 772–775 (2011).
 
 ## 07 · Scientific verification and assessment
+
+![07 · Scientific verification and assessment](../assets/education/assessment.svg){width=100%}
 
 Before receiving an AI-assisted solution, the learner states assumptions and predicts an outcome. Independent verification uses conservation laws, dimensional analysis, limiting cases, convergence or experimental benchmarks. Causal diagnosis explains discrepancies and revises the model or implementation. Assisted performance and delayed independent transfer must be assessed separately; artifact quality alone cannot establish autonomous scientific judgment.
 
