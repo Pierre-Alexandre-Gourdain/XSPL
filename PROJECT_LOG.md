@@ -126,3 +126,8 @@ The owner supplied and reviewed the educational feature based on *Collisionless 
 ## 2026-12-19 — Research publications integration
 
 Owner requested both theoretical physics features appear in Research publications. Added a separate research-in-progress listing for the previously reviewed Klein–Gordon feature, using its existing analytical dispersion illustration and explicit unpublished status (no invented date or DOI). Published papers retain the existing automatic searchable/filterable listing. New Bachmann et al. (2025) Crystal Ball article prepared privately for review; publication after approval. Verify Actions build/deploy and listing on live site.
+
+
+## 2026-12-19 — Crystal Ball research feature
+
+Owner reviewed and explicitly approved publication of the full educational feature based on Bachmann, Gourdain and Blackman, *Particle acceleration during classical phase transitions on a spherical lattice*, J. Phys.: Condens. Matter 37, 195401 (2025), DOI 10.1088/1361-648X/adc0d7. Added papers/spherical-lattice/index.qmd and figures 1, 3, 4 and 6 extracted intact from the source PDF under CC BY 4.0 with attribution, original author data and aspect ratios preserved. Includes a worked four-charge example, Euler coordination derivation, paper scaling, quantitative findings, model limitations and links to code/data and journal record. Article links to Fundamental Theoretical Physics and Research publications; published-paper archive includes the article automatically, and the previously approved Klein–Gordon feature remains in the separate research-in-progress listing. Previous listing deployment 3c1883c62cddfe6d9999840a8c37545dc1621c93 succeeded. Pandoc MathJax source checked; verify final GitHub Pages workflow and rendered publication listings.

@@ -1,0 +1,270 @@
+---
+title: "When a crystal loses a few particles"
+subtitle: "How a defect in a spherical lattice converts electrostatic potential energy into particle motion"
+description: "The Crystal Ball model turns the Thomson problem into a dynamical experiment: removing a small cluster of charges drives a rapid rearrangement and can dramatically increase the fastest particle's kinetic energy."
+date: "2025-04-07"
+categories: [Fundamental Theoretical Physics, Classical Mechanics, Coulomb Systems]
+image: figure-1.jpeg
+toc: true
+toc-depth: 2
+page-layout: article
+---
+
+[← Fundamental Theoretical Physics](../../research-fundamental-theoretical-physics.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Peer-reviewed research · Published 7 April 2025**
+
+Aidan M. Bachmann, P.-A. Gourdain and Eric G. Blackman, “Particle acceleration during classical phase transitions on a spherical lattice,” *Journal of Physics: Condensed Matter* **37**, 195401 (2025). [DOI: 10.1088/1361-648X/adc0d7](https://doi.org/10.1088/1361-648X/adc0d7) · [Open research code and data](https://github.com/AidanBachmann/Crystal-Ball-Public).
+:::
+
+![A spherical lattice of repelling particles with the local polar and azimuthal directions indicated. Original Figure 1 of Bachmann, Gourdain and Blackman (2025); reproduced without changing the geometry under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).](figure-1.jpeg){fig-alt="Particles distributed on a spherical shell, with tangent unit vectors indicated." width="75%"}
+
+::: {.lead}
+A crystal at rest can store a great deal of potential energy. Its particles experience forces, but in equilibrium those forces balance. What happens when a few particles suddenly disappear? The balance breaks, neighboring particles accelerate, and the energy released by reorganizing the structure can become concentrated in the motion of individual particles. In this idealized spherical lattice, removing a small group of particles can increase the maximum kinetic energy by an order of magnitude compared with removing just one.
+:::
+
+## The big picture
+
+Imagine a collection of electrically repelling particles, all constrained to the surface of a sphere. Each one is pushed by all the others. Eventually, a configuration develops in which the tangential forces balance and the particles are nearly motionless. This is a classical cousin of a crystal: a regular arrangement that contains unavoidable imperfections because it lives on a curved surface.
+
+The Crystal Ball (CB) model developed in the paper asks a dynamical question about this old electrostatic problem: **how much kinetic energy can one particle acquire when the lattice is forced to reorganize?**
+
+The authors prepare equilibrium configurations of up to 1000 particles and then delete a localized group of charges. They follow the motion of every remaining particle without physical damping, recording the maximum kinetic energy attained during the rearrangement. For initial lattices larger than 500 particles, increasing the number removed from one to six produces approximately a tenfold increase in the average peak energy. The largest energies reported on the parameter scan are about 300 eV.
+
+This is a numerical investigation of an idealized classical model, not a demonstration of a material undergoing an actual compression-driven transition or of nuclear fusion. Its contribution is a way of exploring energy redistribution when an ordered many-body system is driven out of equilibrium.
+
+## Why a sphere changes the problem
+
+### The Thomson problem
+
+The original Thomson problem asks how $N$ identical charges arrange themselves on a sphere to minimize their mutual electrostatic energy. In the CB model the charges are positive ions after initialization. Let $Q=Ze$ be the charge of each ion, $e$ the elementary charge, $Z$ the charge number, $R$ the radius and $\mathbf r_i$ the position of particle $i$. The electrostatic potential energy is
+
+$$
+U(\mathbf r_1,\ldots,\mathbf r_N)=
+\frac{1}{4\pi\epsilon_0}\sum_{i<j}\frac{Q^2}{|\mathbf r_i-\mathbf r_j|},
+\qquad |\mathbf r_i|=R.
+$$
+
+Here $\epsilon_0$ is the vacuum permittivity. The sum counts every pair once. Minimizing $U$ on the sphere means finding positions for which the force along the surface vanishes, not necessarily the full three-dimensional force.
+
+A planar triangular lattice tends to have six neighbors per site. A spherical triangulation cannot be six-coordinated everywhere: its curvature requires defects. To see why, define $V=N$ vertices, $E$ edges and $F$ triangular faces. Euler's relation and the fact that every edge is shared by two triangles give
+
+$$
+V-E+F=2,\qquad 3F=2E.
+$$
+
+Thus $F=2N-4$ and $E=3N-6$. If $z_i$ is the number of edges incident on vertex $i$, then
+
+$$
+\sum_i(6-z_i)=6N-2E=12.
+$$
+
+This explains why a perfect sixfold-coordinated lattice is impossible on a sphere. Five- and seven-coordinated sites can occur in addition to regular six-coordinated ones. The paper finds that imperfections matter for individual trajectories, although the average scaling model largely smooths them out.
+
+### Preparing the crystal
+
+The simulation places particles randomly on a sphere of radius $R=25.5$ Å and relaxes them under Coulomb repulsion and an artificial viscous force. The initial configurations use protons to facilitate comparison with established Thomson energies. For the subsequent removal experiments the particles represent boron nuclei, with $Z=5$ and mass $m\simeq 11m_p$, where $m_p$ is the proton mass.
+
+Relaxation produces low-energy lattice configurations, not a mathematical proof that every configuration is an absolute global minimum. For example, the $N=500$ lattice has a nearest-neighbor-distance distribution sharply peaked at about 4.37 Å. The paper compares its relaxed configurations with published Thomson minima candidates and finds close energy agreement, while some defect configurations differ.
+
+## A defect releases stored energy
+
+Let $N_{\mathrm{rm}}$ denote the number of deleted particles. When more than one is removed, the simulation selects a random site and deletes that site plus its $N_{\mathrm{rm}}-1$ nearest neighbors. The remaining charges experience a new, unbalanced set of forces.
+
+The hole is not an actual negatively charged object. Relative to the original distribution, missing positive charge creates an electrostatic deficit. The remaining positive charges can be driven toward this region as the surrounding lattice rearranges. The motion spreads through the system; late-time oscillations persist even after the lattice has become more regular again.
+
+For the remaining charges, an ideal lossless evolution satisfies
+
+$$
+\frac{d}{dt}(K+U)=0,\qquad
+K=\sum_{i=1}^{N-N_{\mathrm{rm}}}\frac12m|\mathbf v_i|^2.
+$$
+
+Consequently, a decrease in the remaining system's potential energy becomes an increase in its total kinetic energy. This balance begins **after** deletion; the energy carried away by removed particles is not accounted for in it. There is no creation of energy. The central question is how much of the available energy appears in a single fast particle, rather than in collective motion or many smaller excitations.
+
+## A problem you can solve by hand
+
+The authors introduce a one-dimensional analogue that illustrates the mechanism without hundreds of particles. Four equal positive charges start along a line at $x=0,d,2d,3d$. The end charges are fixed. The charge at $2d$ is removed, leaving the charge at $d$ free to move from rest.
+
+![The four-charge initial geometry used for the one-dimensional model. Original Figure 4 of Bachmann et al. (2025), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).](figure-4.jpeg){fig-alt="Four equally spaced charges on a line, with one interior charge removed."}
+
+The fixed charges exert the force, for $0<x<3d$,
+
+$$
+F_x=\frac{Q^2}{4\pi\epsilon_0}
+\left[\frac{1}{x^2}-\frac{1}{(3d-x)^2}\right].
+$$
+
+Initially $F_x>0$; at the midpoint $x=3d/2$ the forces balance. The potential energy is minimized at this midpoint, and the free charge has its maximum kinetic energy there. The work–energy theorem gives
+
+$$
+\begin{aligned}
+T_{\max}
+&=\int_d^{3d/2} F_x\,dx\\
+&=\frac{Q^2}{4\pi\epsilon_0}
+\left[-\frac{1}{x}-\frac{1}{3d-x}\right]_d^{3d/2}\\
+&=\frac{1}{6}\frac{Q^2}{4\pi\epsilon_0d}.
+\end{aligned}
+$$
+
+This little calculation contains the central physics: an electrostatic imbalance accelerates a charge over a finite displacement; the characteristic energy varies as the inverse particle spacing.
+
+For boron nuclei and $d=4.37$ Å, use $e^2/(4\pi\epsilon_0)\simeq14.40$ eV Å to obtain
+
+$$
+T_{\max}\simeq\frac{25(14.40\;\mathrm{eV\,Å})}{6(4.37\;\mathrm{Å})}
+\simeq13.7\;\mathrm{eV}.
+$$
+
+This is an illustrative calculation for the four-charge model, not a numerical result for a spherical crystal. In the latter, the force evolves dynamically as all the other charges move.
+
+## How the many-body model is computed
+
+At each time step, the force on each remaining particle is computed by summing the contributions of all other particles:
+
+$$
+\mathbf F_{i,C}=
+\frac{Q^2}{4\pi\epsilon_0}
+\sum_{j\ne i}
+\frac{\mathbf r_i-\mathbf r_j}{|\mathbf r_i-\mathbf r_j|^3}.
+$$
+
+During lattice preparation only, the authors add the quadratic drag $\mathbf F_{i,\mathrm{drag}}=-\nu|\mathbf v_i|\mathbf v_i$, where $\nu$ sets the damping strength. After deletion the drag is switched off.
+
+The spherical constraint is implemented geometrically. At a particular position the outward unit normal is $\hat{\mathbf n}_i=\mathbf r_i/R$. The usable tangential force is
+
+$$
+\mathbf F_{i,\parallel}=
+\mathbf F_{i,\mathrm{tot}}-
+(\mathbf F_{i,\mathrm{tot}}\cdot\hat{\mathbf n}_i)\hat{\mathbf n}_i.
+$$
+
+The paper advances positions and velocities with a first-order scheme, renormalizes each new position to radius $R$ and removes the remaining radial velocity:
+
+$$
+\mathbf r_i\longrightarrow R\frac{\mathbf r_i}{|\mathbf r_i|},
+\qquad
+\mathbf v_i\longrightarrow\mathbf v_i-
+(\mathbf v_i\cdot\hat{\mathbf n}_i)\hat{\mathbf n}_i.
+$$
+
+This simple algorithm keeps particles exactly on the surface. However, a velocity projection can artificially remove kinetic energy. The authors choose an adaptive time step based on the largest current speed $v_{\max}$,
+
+$$
+\Delta t=\frac{2\pi R}{f v_{\max}},
+$$
+
+with a maximum allowed step at low speeds and $f=10^5$ during the removal simulations. Their convergence study shows that decreasing the step reduces energy errors and, in the tested case, leaves the main kinetic-energy peak essentially unchanged. Direct force evaluation costs $O(N^2)$ per step.
+
+## From geometry to a scaling law
+
+The paper seeks a simple model for the **average peak kinetic energy** $T(N,N_{\mathrm{rm}})$. In a run, the relevant quantity is the largest kinetic energy reached by any remaining particle over the sampled evolution. The authors average that maximum over randomized removal sites, not over all particles.
+
+### How many charges border the hole?
+
+Assume the important forces are localized around a compact defect. A virtual missing-charge magnitude is $Q_{\mathrm{hole}}=N_{\mathrm{rm}}Q$. In a locally triangular lattice, deleting complete hexagonal shells gives
+
+$$
+N_{\mathrm{rm}}=3k^2-3k+1,
+\qquad N_{\mathrm{NN}}=6k,
+$$
+
+where $k=1,2,\ldots$ labels the shell and $N_{\mathrm{NN}}$ counts charges in the next ring. Eliminating $k$ and taking the positive root gives the paper's interpolation
+
+$$
+N_{\mathrm{NN}}\simeq 3+\sqrt{3(4N_{\mathrm{rm}}-1)}.
+$$
+
+For a single vacancy this returns six nearest neighbors. The model treats non-complete shells approximately. It is intended for $N_{\mathrm{rm}}\ll N$; it cannot be extended to deleting most of the sphere.
+
+### The distance between particles
+
+With $2N-4$ faces, the area of an approximately equilateral spherical triangle is
+
+$$
+a\simeq\frac{4\pi R^2}{2N-4}.
+$$
+
+For large $N$, the triangles are small and the planar approximation $a\simeq\sqrt{3}d^2/4$ gives the useful limit
+
+$$
+d(N)\simeq R\sqrt{\frac{8\pi}{\sqrt{3}(N-2)}}.
+$$
+
+The paper instead keeps the finite-curvature correction. By Girard's theorem, an equilateral spherical triangle has area $a=R^2(3\alpha-\pi)$, hence its interior angle is $\alpha=N\pi/[3(N-2)]$. The spherical cosine law and conversion from arc to chord then give the nearest-neighbor distance (paper Eq. 26):
+
+$$
+d(N)=R\sqrt{\frac{2(1-2\cos\alpha)}{1-\cos\alpha}}.
+$$
+
+The chord distance matters because charges interact through the three-dimensional Coulomb force, not along the arc. The paper's Fig. 5 reports agreement of the estimated spacing with the initialized lattices to within 1.7%.
+
+### Combining the two effects
+
+The authors approximate the rearrangement work using the missing-charge magnitude and the total charge at its boundary. Not all that estimated work goes to one particle: a fitted dimensionless coefficient $\eta$ (denoted $c$ in the paper) accounts for the effective share reaching the maximum.
+
+$$
+\boxed{
+T(N,N_{\mathrm{rm}})\simeq
+\eta \frac{Q^2}{4\pi\epsilon_0 d(N)}
+N_{\mathrm{rm}}\left[3+\sqrt{3(4N_{\mathrm{rm}}-1)}\right]
+}
+$$
+
+This is Eq. 27, written in terms of the lattice spacing. It is a heuristic scaling, not an exact solution to the dynamical equations. The prefactor is fitted rather than predicted independently.
+
+Two trends follow:
+
+- At fixed removal count and radius, increasing $N$ reduces the typical spacing, so the fit grows approximately as $\sqrt{N}$ for large $N$.
+- At fixed initial population, a larger compact defect affects more neighbors. The formula tends toward $N_{\mathrm{rm}}^{3/2}$ when $1\ll N_{\mathrm{rm}}\ll N$, although the paper's simulations cover only 1–10 removals and need not follow this asymptotic scaling precisely.
+
+## What the simulations show
+
+![All four panels of the paper's Figure 3: time-dependent particle kinetic energies and normalized total-energy deviations for 1 and 7 removals at N=500. Original figure, Bachmann et al. (2025), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).](figure-3.png){fig-alt="Two kinetic-energy time histories and the associated energy-conservation diagnostics for N=500, comparing one and seven deleted particles."}
+
+For the example with $N=500$, the maximum kinetic energy rises from about 10 eV for one deletion to about 120 eV for seven. The initial energy burst is followed by many smaller oscillations. The normalized total-energy deviation is of order $10^{-6}$ in the example (Fig. 3), much smaller than the total electrostatic energy.
+
+The statistical study scans ten values of $N$ from 100 to 1000 in steps of 100 and ten values of $N_{\mathrm{rm}}$ from 1 to 10, performing 24 randomized runs at each combination (2400 runs in all). Each plotted point in Fig. 6 is an average of individual run maxima; error bars represent the standard deviation across runs, not the error on the mean.
+
+![Complete Figure 6 from the original paper: (a) fitted three-dimensional energy surface; (b) curves for fixed particle numbers with all reported data points, standard-deviation error bars and fits. Reproduced unmodified from Bachmann et al. (2025), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).](figure-6.png){fig-alt="Fitted peak-energy surface and fixed-N curves showing the measured Monte Carlo averages and standard deviations, including the change in behavior near six removals."}
+
+The fitted coefficient is $\eta=0.0203$ and the reduced $\chi^2$ reported is 2.365. The fit captures the broad trend but is not a precise description of every point. In particular it misses an inflection near six removals and overestimates the mean peak energy at ten removals for every sampled $N$.
+
+For the larger initial lattices ($N>500$), increasing the removal count from one to six increases the average peak energy by roughly an order of magnitude. Energies reaching about 300 eV occur in the explored regime. The result emphasizes how the collective geometry controls individual particle acceleration.
+
+## What about quantum mechanics and fusion?
+
+A useful check on treating the nuclei classically is the de Broglie wavelength
+
+$$
+\lambda=\frac{h}{\sqrt{2mT}},
+$$
+
+where $h$ is Planck's constant and $T$ is the kinetic energy. A boron nucleus with kinetic energy 10 eV has $\lambda\simeq 2.73$ pm, whereas the simulated mean spacings are of order ångströms (1 Å = 100 pm).
+
+The paper also rewrites its energy scaling as $T=Q^2/(4\pi\epsilon_0L)$, defining an effective length $L=d/[\eta N_{\mathrm{rm}}N_{\mathrm{NN}}]$. Appendix C finds $\lambda/L$ no larger than about $0.00435$ in the fitted parameter range. This supports a classical treatment of the gross motion in the model; it is not evidence that tunneling is negligible in a nuclear collision.
+
+The possibility of using a lattice rearrangement to accelerate ions motivated the work. However, the model ignores electrons and their screening, uses an imposed spherical constraint, and removes discrete particles instead of explicitly modeling a material under compression. It does not treat realistic boron chemistry or nuclear reaction probabilities. A nuclear fusion claim would require a separate quantum treatment of the collision and the reaction, as well as a realistic material model. The present study establishes a classical mechanism for transferring energy into ion motion, not a fusion yield or energy gain for a device.
+
+## Why this is interesting beyond the crystal
+
+The model puts three familiar topics into one problem: electrostatic interactions, geometric frustration and non-equilibrium many-body dynamics. An equilibrium solution of the Thomson problem provides only the beginning of the story; its dynamical response depends on where and how the equilibrium is perturbed.
+
+Several questions remain open:
+
+- How do specific five- or seven-coordinated defects alter the distribution of particle energies?
+- Does the transient energy propagate in wave-like pulses, diffuse through the lattice, or combine both processes?
+- How does the response change with the surface geometry, confinement, electron screening or finite-temperature initial conditions?
+
+These questions connect the study of static energy minima to the study of collective motion and energy transport.
+
+## Original publication and further reading
+
+- Aidan M. Bachmann, P.-A. Gourdain and Eric G. Blackman (2025), *Particle acceleration during classical phase transitions on a spherical lattice*, **J. Phys.: Condens. Matter 37**, 195401. [Journal article](https://doi.org/10.1088/1361-648X/adc0d7) (open access).
+- Aidan M. Bachmann, *Crystal Ball Model*, version 1.1.0. [Code and data](https://github.com/AidanBachmann/Crystal-Ball-Public) · [Archived release](https://doi.org/10.5281/zenodo.15116551).
+- D. J. Wales, H. McKay and E. L. Altschuler (2009), *Defect motifs for spherical topologies*, **Phys. Rev. B 79**, 224115. [Original article](https://doi.org/10.1103/PhysRevB.79.224115).
+
+The article's figures 1, 3, 4 and 6 are original author figures reproduced from the 2025 paper under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/); all panels and axes are retained. The four-charge numerical example and Euler coordination derivation are explanatory additions. The editorial discussion is based on the full published paper.
+
+[Return to Fundamental Theoretical Physics →](../../research-fundamental-theoretical-physics.qmd)

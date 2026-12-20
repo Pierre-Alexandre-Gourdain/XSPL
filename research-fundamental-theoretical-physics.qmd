@@ -32,13 +32,19 @@ Can a relativistic scalar wave equation bridge the gap between quantum mechanics
 [Read the research feature →](research-klein-gordon-laser-plasma.qmd)
 :::
 
-## Selected papers
+## Classical phase transitions and collective particle dynamics
 
 ::: {.research-paper-link}
-[Particle acceleration during classical phase transitions on a spherical lattice](https://doi.org/10.1088/1361-648X/adc0d7)
+[**When a crystal loses a few particles**](papers/spherical-lattice/index.qmd)
 
-Journal of Physics: Condensed Matter 37, 195401 (2025)
+*Peer-reviewed research · Journal of Physics: Condensed Matter 37, 195401 (2025)*
+
+How does a localized defect release stored electrostatic energy? The Crystal Ball model turns the Thomson problem into a dynamical system, revealing how curvature, charge spacing and the collective response of a lattice control particle acceleration. Explore the underlying physics, a worked undergraduate example, the energy scaling law and original simulation figures.
+
+[Read the research feature →](papers/spherical-lattice/index.qmd) · [Original publication](https://doi.org/10.1088/1361-648X/adc0d7)
 :::
+
+## Selected papers
 
 ::: {.research-paper-link}
 [The Klein-Gordon equation with relativistic mass: a relativistic Schrödinger equation](https://arxiv.org/abs/2501.07798)
