@@ -1,0 +1,176 @@
+---
+title: "Interactive models and plasma physics"
+subtitle: "Day 2 · Afternoon — High School Teachers Summer School"
+toc: true
+---
+
+[Outreach](../../outreach.qmd) / [Summer school](index.qmd)
+
+The first activities are accessible with the earlier lessons. The final PIC example is an advanced demonstration; teachers can treat the solver as a reusable tool.
+
+<a href="../../assets/summer-school/notebooks/day-2-afternoon-instructor.ipynb" download>Download worked notebook</a> · <a href="../../assets/summer-school/notebooks/day-2-afternoon-participant.ipynb" download>Download participant notebook</a>
+
+Each example is independent. Edit the Python code, select **Run Python**, and compare the result with your prediction. The first run downloads the Python runtime; a school network may block it. You can always download the notebook instead.
+
+## Explore a wave
+
+The original notebook uses IPyWidgets to change wave parameters. Here the editable variables control $y=A\sin(2\pi f t)$, with $t$ in seconds and $f$ in hertz. Change one parameter at a time. In Jupyter, an optional widget extension is provided below.
+
+<div class="school-lab">
+<label for="lab-1">Python code — editable</label>
+<textarea id="lab-1" class="school-code" rows="11" spellcheck="false" aria-label="Explore a wave Python code">import numpy as np
+import matplotlib.pyplot as plt
+amplitude, frequency = 1.0, 2.0
+t = np.linspace(0, 2, 500)
+plt.plot(t, amplitude*np.sin(2*np.pi*frequency*t))
+plt.xlabel(&quot;Time (s)&quot;)
+plt.ylabel(&quot;Amplitude (arbitrary units)&quot;)
+plt.ylim(-3,3)
+plt.grid()
+plt.show()
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Classroom activity.** Double f and halve A. Count the cycles in two seconds; compare the maximum displacement.
+
+::: {.callout-tip collapse="true"}
+## Hint
+Frequency changes the cycle count, amplitude changes the height.
+:::
+
+## From particles to a grid
+
+Particle-in-cell (PIC) models replace direct pair interactions with fields on a computational grid. Particles deposit charge on nearby grid nodes, a field solver computes the potential, and particles sample the electric field. The cloud-in-cell (CIC) weights below distribute each particle's charge bilinearly to its four neighboring nodes. Periodic boundaries wrap indices.
+
+<div class="school-lab">
+<label for="lab-2">Python code — editable</label>
+<textarea id="lab-2" class="school-code" rows="18" spellcheck="false" aria-label="From particles to a grid Python code">import numpy as np
+import matplotlib.pyplot as plt
+N = 16
+position = np.array([.46,.54])  # fractional position in a unit square
+q = 1.0
+s = position*N
+i,j = np.floor(s).astype(int)
+u,v = s-[i,j]
+grid = np.zeros((N,N))
+for di,dj,w in [(0,0,(1-u)*(1-v)),(1,0,u*(1-v)),(0,1,(1-u)*v),(1,1,u*v)]:
+    grid[(i+di)%N,(j+dj)%N] += q*w
+plt.imshow(grid.T,origin=&quot;lower&quot;,extent=[0,1,0,1],interpolation=&quot;nearest&quot;)
+plt.scatter(*position,marker=&quot;x&quot;,c=&quot;white&quot;)
+plt.colorbar(label=&quot;Deposited charge (normalized)&quot;)
+plt.xlabel(&quot;x&quot;); plt.ylabel(&quot;y&quot;)
+plt.show()
+print(&quot;Total deposited charge:&quot;,grid.sum())
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Classroom activity.** Move the position close to x=1. Does the total deposited charge change?
+
+::: {.callout-tip collapse="true"}
+## Hint
+The four weights add to one; wrapped cells keep the charge inside the periodic domain.
+:::
+
+## Advanced: a small electrostatic PIC simulation
+
+The full original session uses a grid, a spreading kernel, PyAMG's Poisson solver and electron/proton macroparticles. This browser-sized companion instead uses a periodic square, cloud-in-cell weights, equal mass positive and negative species, a spectral Poisson solve and normalized units ($\epsilon_0=1$). It illustrates the particle–field feedback loop, not quantitative plasma predictions.
+
+At each step deposit charge density $\rho$, solve $\nabla^2\phi=-\rho$, calculate $\mathbf E=-\nabla\phi$, interpolate $\mathbf E$ back to particles and advance their velocities and positions. Net charge is zero; the spatially uniform potential is set to zero. Time integration is semi-implicit Euler. Students need not understand Fourier transforms to start exploring the plots.
+
+![Normalized PIC model: charge density and particle speed distributions after 100 steps.](../../assets/summer-school/day-2-afternoon-preview.png){width="85%"}
+
+<div class="school-lab">
+<label for="lab-3">Python code — editable</label>
+<textarea id="lab-3" class="school-code" rows="24" spellcheck="false" aria-label="Advanced: a small electrostatic PIC simulation Python code">import numpy as np
+import matplotlib.pyplot as plt
+rng = np.random.default_rng(7)
+N, count, steps, dt = 24, 160, 100, .01
+# Unit square; two equal populations with unit total |charge|.
+r = rng.random((count,2))
+q = np.r_[np.ones(count//2), -np.ones(count//2)]/count
+v = rng.normal(0,.12,(count,2))
+k = 2*np.pi*np.fft.fftfreq(N,d=1/N)
+KX,KY = np.meshgrid(k,k,indexing=&quot;ij&quot;)
+K2 = KX**2+KY**2
+def weights(r):
+    s = r*N
+    base = np.floor(s).astype(int)
+    a,b = (s-base).T
+    for di,dj,w in [(0,0,(1-a)*(1-b)),(1,0,a*(1-b)),
+                    (0,1,(1-a)*b),(1,1,a*b)]:
+        yield (base[:,0]+di)%N,(base[:,1]+dj)%N,w
+def fields(r):
+    rho = np.zeros((N,N))
+    for i,j,w in weights(r):
+        np.add.at(rho,(i,j),q*w*N**2)
+    phi_k = np.divide(np.fft.fft2(rho),K2,
+                      out=np.zeros((N,N),complex),where=K2&gt;0)
+    ex = np.fft.ifft2(-1j*KX*phi_k).real
+    ey = np.fft.ifft2(-1j*KY*phi_k).real
+    e = np.zeros_like(r)
+    for i,j,w in weights(r):
+        e[:,0] += w*ex[i,j]
+        e[:,1] += w*ey[i,j]
+    return rho,e
+for _ in range(steps):
+    rho,e = fields(r)
+    v += np.sign(q)[:,None]*e*dt  # equal normalized charge/mass magnitudes
+    r = (r+v*dt)%1
+rho,_ = fields(r)
+fig,ax = plt.subplots(1,2,figsize=(8,3.5))
+lim = max(abs(rho).max(),1e-12)
+im = ax[0].imshow(rho.T,origin=&quot;lower&quot;,extent=[0,1,0,1],cmap=&quot;RdBu_r&quot;,vmin=-lim,vmax=lim)
+ax[0].scatter(*r[q&gt;0].T,s=5,c=&quot;#b86f3c&quot;,label=&quot;+&quot;)
+ax[0].scatter(*r[q&lt;0].T,s=5,c=&quot;#286b9a&quot;,label=&quot;−&quot;)
+ax[0].legend(loc=&quot;upper right&quot;)
+ax[0].set(xlabel=&quot;x&quot;,ylabel=&quot;y&quot;,title=&quot;Charge density&quot;)
+fig.colorbar(im,ax=ax[0])
+speed = np.linalg.norm(v,axis=1)
+ax[1].hist(speed[q&gt;0],bins=12,alpha=.65,label=&quot;+&quot;)
+ax[1].hist(speed[q&lt;0],bins=12,alpha=.65,label=&quot;−&quot;)
+ax[1].set(xlabel=&quot;Speed (normalized)&quot;,ylabel=&quot;Particles&quot;)
+ax[1].legend()
+fig.tight_layout()
+plt.show()
+print(&quot;Net charge on grid:&quot;,rho.sum()/N**2)
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Classroom activity.** Compare 50 and 100 steps, then halve dt and double steps. What stays conserved? Does changing grid resolution alter the result?
+
+::: {.callout-tip collapse="true"}
+## Hint
+The deposited net charge stays near zero. Time-step and grid refinement test numerical sensitivity.
+:::
+
+## Teaching in the classroom
+
+Teaching connection: a complex simulation is assembled from familiar concepts, including loops, arrays, scatter plots and functions. Discuss why a visually interesting output is not sufficient evidence of numerical accuracy.
+
+### Optional Jupyter widget extension
+
+In a local Jupyter installation with `ipywidgets`, the following code lets students adjust a wave continuously. This example is intended for a notebook kernel, not the browser editor.
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+from ipywidgets import interact
+
+@interact(amplitude=(0.1, 3.0, 0.1), frequency=(0.5, 5.0, 0.5))
+def wave(amplitude=1.0, frequency=2.0):
+    t = np.linspace(0, 2, 500)
+    plt.plot(t, amplitude*np.sin(2*np.pi*frequency*t))
+    plt.ylim(-3, 3)
+    plt.xlabel("Time (s)")
+    plt.show()
+```
+
+[Return to the program and original materials](index.qmd)
+
+<script defer src="../../assets/summer-school/labs.js"></script>

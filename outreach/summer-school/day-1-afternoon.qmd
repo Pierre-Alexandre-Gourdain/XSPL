@@ -1,0 +1,144 @@
+---
+title: "Arrays, plots and motion"
+subtitle: "Day 1 · Afternoon — High School Teachers Summer School"
+toc: true
+---
+
+[Outreach](../../outreach.qmd) / [Summer school](index.qmd)
+
+Requires the morning session. Move from individual numbers to arrays, graphical representations and numerical trajectories.
+
+<a href="../../assets/summer-school/notebooks/day-1-afternoon-instructor.ipynb" download>Download worked notebook</a> · <a href="../../assets/summer-school/notebooks/day-1-afternoon-participant.ipynb" download>Download participant notebook</a>
+
+Each example is independent. Edit the Python code, select **Run Python**, and compare the result with your prediction. The first run downloads the Python runtime; a school network may block it. You can always download the notebook instead.
+
+## Arrays and mathematical functions
+
+NumPy arrays let the same operation act on many values. A plot samples a function; it is not the function itself. In the following example, change the sampling density and compare linear, quadratic and trigonometric functions.
+
+<div class="school-lab">
+<label for="lab-1">Python code — editable</label>
+<textarea id="lab-1" class="school-code" rows="12" spellcheck="false" aria-label="Arrays and mathematical functions Python code">import numpy as np
+import matplotlib.pyplot as plt
+x = np.linspace(-3, 3, 200)
+fig, axes = plt.subplots(1, 3, figsize=(9, 3))
+for ax, y, label in zip(axes, [2*x+1, x**2, np.sin(x)],
+                        [&quot;2x + 1&quot;, &quot;x²&quot;, &quot;sin(x)&quot;]):
+    ax.plot(x, y)
+    ax.set(xlabel=&quot;x&quot;, ylabel=&quot;y&quot;, title=label)
+    ax.grid(alpha=.25)
+fig.tight_layout()
+plt.show()
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Classroom activity.** Reduce the number of samples to 8. Which graphs change most visibly?
+
+::: {.callout-tip collapse="true"}
+## Hint
+Modify the third argument of linspace.
+:::
+
+## From force to motion
+
+Newton's second law connects force to acceleration: $\mathbf a=\mathbf F/m$. For a small time step, first update velocity and then position:
+
+$$\mathbf v_{n+1}=\mathbf v_n+\mathbf a_n\Delta t,\qquad
+\mathbf r_{n+1}=\mathbf r_n+\mathbf v_{n+1}\Delta t.$$
+
+This is semi-implicit Euler (not velocity Verlet). The Earth is treated as fixed and spherical; the test mass does not affect it. Air resistance and Earth's rotation are neglected. Stop the trajectory on impact.
+
+<div class="school-lab">
+<label for="lab-2">Python code — editable</label>
+<textarea id="lab-2" class="school-code" rows="23" spellcheck="false" aria-label="From force to motion Python code">import numpy as np
+import matplotlib.pyplot as plt
+G, M, R = 6.67430e-11, 5.972e24, 6378e3
+dt = 1.0                    # seconds
+r = np.array([0., R+1000.])  # meters
+v = np.array([120., 0.])     # m/s, horizontal launch
+path = [r.copy()]
+for _ in range(200):
+    a = -G*M*r/np.linalg.norm(r)**3
+    v += a*dt
+    r += v*dt
+    path.append(r.copy())
+    if np.linalg.norm(r) &lt;= R:
+        break
+path = np.array(path)
+plt.plot(path[:, 0], path[:, 1]-R)
+plt.xlabel(&quot;Horizontal displacement (m)&quot;)
+plt.ylabel(&quot;Height relative to starting local surface (m)&quot;)
+plt.title(&quot;Gravitational trajectory (no atmosphere)&quot;)
+plt.grid()
+plt.show()
+print(&quot;Simulated time:&quot;, (len(path)-1)*dt, &quot;s&quot;)
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Classroom activity.** Increase horizontal velocity. Then halve dt, keeping the maximum simulated time fixed. Does the trajectory converge?
+
+::: {.callout-tip collapse="true"}
+## Hint
+Double the maximum iteration count when halving dt.
+:::
+
+## Extensions: from a trajectory to an orbit
+
+A circular orbit in the same idealized model has speed $v_c=\sqrt{GM/r}$. This example uses velocity Verlet, which evaluates the acceleration twice per step. Monitor the fractional drift in specific mechanical energy, rather than trusting a plot alone.
+
+![Computed ideal circular orbit, in kilometers.](../../assets/summer-school/day-1-afternoon-preview.png){width="85%"}
+
+<div class="school-lab">
+<label for="lab-3">Python code — editable</label>
+<textarea id="lab-3" class="school-code" rows="24" spellcheck="false" aria-label="Extensions: from a trajectory to an orbit Python code">import numpy as np
+import matplotlib.pyplot as plt
+G, M = 6.67430e-11, 5.972e24
+radius = 7000e3
+r = np.array([radius, 0.])
+v = np.array([0., np.sqrt(G*M/radius)])
+dt, steps = 20., 600
+def accel(r):
+    return -G*M*r/np.linalg.norm(r)**3
+def energy(r,v):
+    return .5*np.dot(v,v)-G*M/np.linalg.norm(r)
+e0 = energy(r,v)
+path, errors = [r.copy()], []
+for _ in range(steps):
+    a = accel(r)
+    r_new = r+v*dt+.5*a*dt**2
+    v += .5*(a+accel(r_new))*dt
+    r = r_new
+    path.append(r.copy())
+    errors.append(abs((energy(r,v)-e0)/e0))
+path = np.array(path)/1000
+plt.plot(path[:,0], path[:,1])
+plt.scatter([0],[0],label=&quot;Earth center&quot;)
+plt.axis(&quot;equal&quot;)
+plt.xlabel(&quot;x (km)&quot;)
+plt.ylabel(&quot;y (km)&quot;)
+plt.legend()
+plt.show()
+print(&quot;Maximum relative energy error:&quot;, f&quot;{max(errors):.2e}&quot;)
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Classroom activity.** Change the initial speed by 10%; compare the orbit and energy error for two time steps.
+
+::: {.callout-tip collapse="true"}
+## Hint
+Multiply the circular speed by 1.1; keep the total simulation time fixed.
+:::
+
+## Teaching in the classroom
+
+Teaching connection: use plots to test the connection between equations, initial conditions and physical motion. The original instructor notebook also includes a spinning-black-hole demonstration using EinsteinPy; it is an optional local extension.
+
+**Continue:** [Day 2 · Morning — Geometry and electrostatics](day-2-morning.qmd)
+
+<script defer src="../../assets/summer-school/labs.js"></script>

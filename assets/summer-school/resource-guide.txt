@@ -1,0 +1,7 @@
+XSPL — High School Teachers Summer School
+Classroom editions: Python 3, NumPy and Matplotlib.
+Optional Jupyter widget extension: ipywidgets.
+Start with Day 1 morning and run cells in order. Instructor and participant editions
+both contain executable baseline examples; participant notebooks contain extra
+blank cells for students. The original full-length notebooks are linked on the site.
+Credit: Pierre Gourdain, XSPL, University of Rochester. Free for teaching use.
