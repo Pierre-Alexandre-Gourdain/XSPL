@@ -14,7 +14,6 @@ The educational objective is autonomous scientific judgment. AI can extend the r
 
 ![AI-assisted scientific formation](assets/education/overview.svg){width=100%}
 
-[Download TikZ source](assets/education/overview.tex)
 
 ## Explore the framework
 
