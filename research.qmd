@@ -120,48 +120,28 @@ The five covers are AI-assisted editorial interpretations of research figures, n
 
 ## PhD theses {#phd-theses}
 
-Doctoral dissertations supervised or co-supervised by Pierre-Alexandre Gourdain at the University of Rochester. Each title links to the original dissertation record and full text in UR Research.
-
 :::: {.xspl-thesis-grid}
 ::: {.xspl-thesis-card}
-**Irem Nesli Erez · 2025**
+**2025**
 
 [Flux compression for magnetized warm dense matter](https://hdl.handle.net/1802/38781)
-
-Laser-driven magnetic flux compression for studies of strongly magnetized warm dense matter.
-
-Co-advisors: Pierre-Alexandre Gourdain and Jonathan R. Davies
 :::
 
 ::: {.xspl-thesis-card}
-**James R. Young · 2025**
+**2025**
 
 [Laser X-pinch triggering: theory, computation and diagnostic applications](https://hdl.handle.net/1802/38719)
-
-The formation, triggering and evolution of X-pinches as soft X-ray sources.
-
-Advisor: Pierre-Alexandre Gourdain
 :::
 
 ::: {.xspl-thesis-card}
-**Hannah Rose Hasson · 2023**
+**2023**
 
 [A novel pulsed-power experiment for exploring the effect of magnetic field geometry and flow rotation on plasmas emulating protostellar jets](https://hdl.handle.net/1802/37723)
-
-Scaled laboratory experiments and simulations exploring the role of axial magnetic fields and rotation in protostellar jet analogues.
-
-Advisor: Pierre-Alexandre Gourdain
 :::
 
 ::: {.xspl-thesis-card}
-**Marissa B. P. Adams · 2022**
+**2022**
 
 [Elucidation of magnetic field generation via laser-target illumination in the magnetohydrodynamic framework](https://hdl.handle.net/1802/37081)
-
-Magnetic-field generation in laser-driven plasmas, including the Biermann battery mechanism.
-
-Co-advisors: Pierre-Alexandre Gourdain and Petros Tzeferacos
 :::
 ::::
-
-[Browse the complete UR Research advisor record](https://urresearch.rochester.edu/viewContributorPage.action?personNameId=20177).
