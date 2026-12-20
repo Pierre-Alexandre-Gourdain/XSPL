@@ -9,7 +9,9 @@ toc: false
 ::: {.education-card}
 ## Academic Courses
 
-University physics education through lecture notes, syllabi and worked examples, connecting foundational principles to contemporary research.
+Courses I have taught at the University of Rochester, from introductory physics to graduate electrodynamics and astrophysical plasmas.
+
+[Explore the course portfolio](#course-portfolio)
 
 [Department of Physics and Astronomy](https://www.sas.rochester.edu/pas/)
 :::
@@ -33,3 +35,57 @@ Exploring how AI can amplify scientific understanding when grounded in mathemati
 :::
 
 ::::
+
+## Course portfolio {#course-portfolio}
+
+### Undergraduate courses
+
+:::: {.education-grid}
+
+::: {.education-card}
+#### [PHY 114 · General Physics II](courses/phy114.qmd)
+
+Electricity, magnetism, electromagnetic waves, optics and introductory modern physics, with applications in the life sciences.
+:::
+
+::: {.education-card}
+#### [PHY 217 · Electricity and Magnetism I](courses/phy217.qmd)
+
+Electrostatics, magnetostatics, electric and magnetic fields in matter, and mathematical methods for solving electromagnetic boundary-value problems.
+:::
+
+::: {.education-card}
+#### [PHY 218 · Electricity and Magnetism II](courses/phy218.qmd)
+
+Maxwell’s equations, electromagnetic energy transport, waves, radiation and relativistic electrodynamics.
+:::
+
+::: {.education-card}
+#### [PHY 259 · Plasma Physics: Astronomy to Z-Pinch](courses/phy259.qmd)
+
+Plasma physics through Python-based computational experimentation, connecting fundamental processes with astrophysics and fusion energy.
+:::
+
+::::
+
+### Graduate courses
+
+:::: {.education-grid}
+
+::: {.education-card}
+#### [PHY 415 · Electromagnetic Theory I](courses/phy415.qmd)
+
+Graduate classical electrodynamics, emphasizing mathematical formulations and analytical methods for electromagnetic field problems.
+:::
+
+::: {.education-card}
+#### [AST 462 · Physics of Astrophysics II](courses/ast462.qmd)
+
+Hydrodynamics and magnetohydrodynamics with applications to astrophysical flows, instabilities, shocks, turbulence and magnetic fields.
+:::
+
+::::
+
+## From foundations to research
+
+Introductory physics establishes physical foundations. PHY 217 and PHY 218 form a two-semester electromagnetism sequence, while PHY 259 develops complementary computational skills. Graduate electrodynamics and astrophysics extend these approaches toward independent research. This progression is conceptual, not a statement of formal prerequisites.
