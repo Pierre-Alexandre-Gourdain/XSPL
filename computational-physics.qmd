@@ -1,0 +1,45 @@
+---
+title: "Computational Physics Resources"
+subtitle: "From physical equations to verified numerical models"
+toc: true
+---
+
+[Teaching](teaching.qmd) · [PHY 259](courses/phy259.qmd)
+
+Numerical methods are transferable across domains. The following collection is organized by computational technique rather than by course. Each link opens a complete, editable Python laboratory with its physical context, assumptions, validation and a downloadable companion notebook. The original PHY 259 lecture notebooks provide deeper derivations and multidimensional implementations.
+
+## Numerical integration
+
+- [ODE integration and convergence](courses/phy259/02-particle-motion.qmd#ode-convergence) — compare a time integrator with an exact constant-acceleration solution and measure convergence order.
+- [Boris particle pusher](courses/phy259/02-particle-motion.qmd#boris) — splitting electric kicks and magnetic rotation; compare energy and guiding-center drift.
+- [Matrix-exponential integration](courses/phy259/02-particle-motion.qmd#exponential) — exact constant-field rotational update and a comparison with Euler.
+- [Velocity Verlet for orbital dynamics](outreach/summer-school/day-1-afternoon.qmd#extensions-from-a-trajectory-to-an-orbit) — an introductory gravitational example with an energy diagnostic.
+- [Two-body Coulomb scattering](courses/phy259/03-collisions.qmd#scattering) — an asymptotic analytical benchmark for numerical trajectories.
+
+## Field solvers and particle methods
+
+- [Periodic spectral Poisson solver](courses/phy259/03-collisions.qmd#poisson) — Fourier solution, compatibility condition, field recovery and equation residual.
+- <a href="documents/phy259/Notebooks/Poisson.ipynb" download>Original sparse Poisson notebook (PyAMG)</a> — a historical local-Jupyter example of a mesh-based elliptic solver.
+- [One-dimensional electrostatic PIC](courses/phy259/03-collisions.qmd#pic) — deposition, field solution, interpolation and particle advance.
+- [Two-dimensional electrostatic PIC](outreach/summer-school/day-2-afternoon.qmd#advanced-a-small-electrostatic-pic-simulation) — introductory periodic 2D companion and charge-conservation exercise.
+
+## Distributions, diagnostics and data
+
+- [Velocity distribution moments](courses/phy259/04-conservation.qmd#moments) — numerical quadrature, density, drift and variance.
+- [FFT frequency diagnostic](courses/phy259/03-collisions.qmd#oscillations) — measure an oscillation frequency and understand finite observation-time resolution.
+- [Physical scales and plasma regimes](courses/phy259/01-introduction.qmd#scales) — logarithmic parameter sweeps; connect physical scales to numerical resolution.
+- [Arrays and mathematical functions](outreach/summer-school/day-1-afternoon.qmd#arrays-and-mathematical-functions) — introductory NumPy and Matplotlib patterns.
+
+## Conservation laws and PDEs
+
+- [Finite-volume advection](courses/phy259/04-conservation.qmd#finite-volume) — cell averages, flux telescoping, CFL stability and numerical diffusion.
+- [Euler shock tube](courses/phy259/04-conservation.qmd#shock-tube) — conservative nonlinear fluxes, signal speed, shock capturing and positivity.
+- [Variable-coefficient diffusion](courses/phy259/05-mhd.qmd#diffusion) — conservative diffusion flux and comparison with an analytical solution.
+- [Alfvén-wave benchmark](courses/phy259/05-mhd.qmd#alfven) — analytical traveling wave for checking a future numerical MHD implementation.
+- <a href="documents/phy259/Notebooks/Perseus.ipynb" download>Perseus original notebook</a> — advanced legacy axisymmetric computational example using Numba; not independently revalidated.
+
+## A reproducible workflow
+
+Define the governing equations and units; identify the approximation and boundary conditions; implement a small verified example; compare with an analytical or manufactured solution; then refine space and time independently. Monitor conservation, physical invariants and equation residuals in addition to plotting the solution. Increase model complexity only once the simplest case behaves as expected.
+
+[Explore the course and download all the notebooks](courses/phy259.qmd#work-with-the-notebooks).

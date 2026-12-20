@@ -20,6 +20,8 @@ Courses I have taught at the University of Rochester, from introductory physics 
 ## Computational Physics Resources
 
 Numerical methods, scientific computing, and reproducible approaches to modeling physical systems. Topics include electromagnetism, plasma physics and computational algorithms.
+
+[Explore numerical methods and runnable Python laboratories](computational-physics.qmd)
 :::
 
 ::: {.education-card}
@@ -63,9 +65,9 @@ Maxwell’s equations, electromagnetic energy transport, waves, radiation and re
 :::
 
 ::: {.education-card}
-#### [PHY 259 · Plasma Physics: Astronomy to Z-Pinch](courses/phy259.qmd)
+#### [PHY 259 · Plasma Physics: from Astronomy to Z-pinches](courses/phy259.qmd)
 
-Plasma physics through Python-based computational experimentation, connecting fundamental processes with astrophysics and fusion energy.
+Plasma physics through Python-based computational experimentation, connecting fundamental processes with astrophysics and fusion energy. Five self-paced chapters, runnable laboratories and downloadable lecture and homework notebooks.
 :::
 
 ::::
@@ -91,3 +93,4 @@ Hydrodynamics and magnetohydrodynamics with applications to astrophysical flows,
 ## From foundations to research
 
 Introductory physics establishes physical foundations. PHY 217 and PHY 218 form a two-semester electromagnetism sequence, while PHY 259 develops complementary computational skills. Graduate electrodynamics and astrophysics extend these approaches toward independent research. This progression is conceptual, not a statement of formal prerequisites.
+

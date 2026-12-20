@@ -1,0 +1,108 @@
+---
+title: "Magnetohydrodynamics"
+subtitle: "PHY 259 · Chapter 5 — Plasma Physics"
+toc: true
+---
+
+[Course overview](../phy259.qmd) · [Computational Physics Resources](../../computational-physics.qmd)
+
+The fifth chapter uses generalized Ohm’s law to connect electron physics to a single-fluid description: Hall term, electron pressure/Biermann battery, electron inertia, resistive and ideal MHD, then an extended MHD algorithm. The Perseus notebook adds a more advanced axisymmetric solver.
+
+<a href="../../documents/phy259/Notebooks/Ch05-Magnetohydrodynamics.ipynb" download>Original chapter notebook</a> · <a href="../../assets/phy259/notebooks/05-mhd.ipynb" download>Download modern companion notebook</a>
+
+Each laboratory is self-contained. Edit the parameters or code and select **Run Python**. The first run loads Python and its scientific libraries; offline use is possible in Jupyter with the downloaded notebook.
+
+## Connecting electron physics to fluid models
+
+In quasineutral, nonrelativistic, singly ionized plasma, neglecting electron inertia and using a scalar electron pressure, a common generalized Ohm's law is
+
+$$\mathbf E+\mathbf u_i\times\mathbf B=\eta\mathbf J+\frac{\mathbf J\times\mathbf B}{en_e}-\frac{\nabla p_e}{en_e}.$$
+
+Here $\eta$ is electrical resistivity, $\mathbf J$ is current density and $\mathbf u_i$ is ion flow. The Hall term describes electron–ion drift; nonparallel electron pressure and density gradients can generate magnetic field through the Biermann battery. The original chapter also includes electron inertia. Neglecting the right-hand side produces the ideal-MHD induction equation $\partial_t\mathbf B=\nabla\times(\mathbf u\times\mathbf B)$ with $\nabla\cdot\mathbf B=0$. The examples below consider separate limits rather than claiming to solve full extended MHD.
+
+## Alfvén waves and magnetic tension {#alfven}
+
+For a uniform background magnetic field, a linear transverse ideal-MHD perturbation obeys $\partial_tu=(B_0/\mu_0\rho_0)\partial_xb$, $\partial_tb=B_0\partial_xu$. The Alfvén speed is $v_A=B_0/\sqrt{\mu_0\rho_0}$. In normalized units ($\mu_0=\rho_0=1$), an exact rightward wave satisfies $b=-u$ and propagates at $B_0$.
+
+![Default output of the alfvén waves and magnetic tension classroom example; calculated from the code below.](../../assets/phy259/05-mhd-preview.png)
+
+<div class="school-lab">
+<label for="phy-lab-1">Python code — editable</label>
+<textarea id="phy-lab-1" class="school-code" rows="10" spellcheck="false" aria-label="Alfvén waves and magnetic tension Python code">import numpy as np
+import matplotlib.pyplot as plt
+x=np.linspace(0,1,400); B0=1.;t=.18
+u0=.05*np.sin(2*np.pi*x)
+u=.05*np.sin(2*np.pi*(x-B0*t)); b=-u
+plt.plot(x,u0,&quot;--&quot;,label=&quot;Initial velocity&quot;)
+plt.plot(x,u,label=&quot;Velocity&quot;);plt.plot(x,b,label=&quot;Magnetic perturbation&quot;)
+plt.xlabel(&quot;x&quot;);plt.ylabel(&quot;Normalized perturbation&quot;);plt.legend();plt.show()
+print(&quot;Alfven speed:&quot;,B0)
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Investigate.** Double B0 and compare the propagation distance. Explain how the sign relation changes for the left-moving wave.
+
+## Resistive magnetic diffusion {#diffusion}
+
+For no flow, $\partial_t B=\partial_x[(\eta/\mu_0)\partial_x B]$ in a one-dimensional transverse field. Use a face-centered diffusivity to compute a conservative flux. Constant diffusivity $D=\eta/\mu_0$ damps a sinusoidal mode as $e^{-Dk^2t}$. The original resistivity-gradient notebook considers spatially varying resistivity.
+
+<div class="school-lab">
+<label for="phy-lab-2">Python code — editable</label>
+<textarea id="phy-lab-2" class="school-code" rows="19" spellcheck="false" aria-label="Resistive magnetic diffusion Python code">import numpy as np
+import matplotlib.pyplot as plt
+N=160;dx=1/N;x=(np.arange(N)+.5)*dx
+D0=.02; contrast=0.   # set e.g. 0.8 for variable diffusivity
+D=D0*(1+contrast*np.cos(2*np.pi*x))
+Df=2*D*np.roll(D,-1)/(D+np.roll(D,-1))
+B0=np.sin(2*np.pi*x);B=B0.copy();T=.2
+steps=int(np.ceil(T*D.max()/(.4*dx**2)));dt=T/steps
+for _ in range(steps):
+    F=-Df*(np.roll(B,-1)-B)/dx
+    B-=dt/dx*(F-np.roll(F,1))
+plt.plot(x,B0,label=&quot;Initial&quot;);plt.plot(x,B,label=&quot;Diffused&quot;)
+if contrast==0:
+    exact=B0*np.exp(-D0*(2*np.pi)**2*T)
+    plt.plot(x,exact,&quot;--&quot;,label=&quot;Exact&quot;)
+    print(&quot;Max error:&quot;,np.max(abs(B-exact)))
+plt.xlabel(&quot;x&quot;);plt.ylabel(&quot;B&quot;);plt.legend();plt.show()
+print(&quot;Change of spatial mean:&quot;,(B-B0).mean())
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Investigate.** Set contrast=0.8. Where is the field smoothed more quickly? Explain why discretizing the divergence of the flux matters for variable diffusivity.
+
+## Z-pinch radial force balance {#z-pinch}
+
+A long cylindrical plasma carrying a uniform axial current density $J_z$ has $B_\theta(r)=\mu_0J_zr/2$ inside radius $a$. Static radial equilibrium with no flow obeys $dp/dr=-J_z B_\theta$, so $p(r)=p(a)+\mu_0J_z^2(a^2-r^2)/4$. These are analytical equilibrium profiles, not a stability calculation or a Perseus simulation.
+
+<div class="school-lab">
+<label for="phy-lab-3">Python code — editable</label>
+<textarea id="phy-lab-3" class="school-code" rows="14" spellcheck="false" aria-label="Z-pinch radial force balance Python code">import numpy as np
+import matplotlib.pyplot as plt
+mu0=4*np.pi*1e-7
+a=.01; I=1e5  # m, A
+r=np.linspace(0,a,200)
+J=I/(np.pi*a*a)
+B=mu0*J*r/2
+p=mu0*J**2*(a*a-r*r)/4
+fig,ax=plt.subplots(1,2,figsize=(8,3.5))
+ax[0].plot(r*1e3,B);ax[0].set(xlabel=&quot;Radius (mm)&quot;,ylabel=&quot;B_theta (T)&quot;)
+ax[1].plot(r*1e3,p/1e6);ax[1].set(xlabel=&quot;Radius (mm)&quot;,ylabel=&quot;Pressure above edge (MPa)&quot;)
+fig.tight_layout();plt.show()
+print(&quot;Center pressure above edge (Pa):&quot;,p[0])
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Investigate.** Double current and then halve radius at fixed current. Explain the scaling of the edge magnetic field and central pressure. Why does radial equilibrium not establish stability?
+
+## Going further
+
+The original notebook derives generalized Ohm’s law including Hall, electron-pressure and electron-inertia terms, then presents ideal, resistive and extended MHD. The original <a href="../../documents/phy259/Notebooks/Perseus.ipynb" download>Perseus notebook</a> and <a href="../../documents/phy259/Notebooks/resistivity%20gradients.ipynb" download>resistivity gradients notebook</a> develop more advanced models. Their dependencies and boundary conditions differ from the examples here; these legacy notebooks have not been re-executed.
+
+<script defer src="../../assets/summer-school/labs.js"></script>

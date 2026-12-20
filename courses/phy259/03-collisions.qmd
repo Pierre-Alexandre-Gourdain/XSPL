@@ -1,0 +1,151 @@
+---
+title: "Collisions and collective effects"
+subtitle: "PHY 259 · Chapter 3 — Plasma Physics"
+toc: true
+---
+
+[Course overview](../phy259.qmd) · [Computational Physics Resources](../../computational-physics.qmd)
+
+The source chapter develops elastic and inelastic collisions, impact parameter, Coulomb scattering, plasma oscillations, Debye shielding, collision cross sections and particle-in-cell methods. A kinetic description becomes essential when individual trajectories or velocity distributions matter.
+
+<a href="../../documents/phy259/Notebooks/Ch03-Collisions_in_plasma.ipynb" download>Original chapter notebook</a> · <a href="../../assets/phy259/notebooks/03-collisions.ipynb" download>Download modern companion notebook</a>
+
+Each laboratory is self-contained. Edit the parameters or code and select **Run Python**. The first run loads Python and its scientific libraries; offline use is possible in Jupyter with the downloaded notebook.
+
+## When does a collective description work?
+
+Binary Coulomb scattering redistributes momentum and energy. Many weak deflections can be more important than rare large-angle collisions; the long-range interaction needs a screening scale when computing a collision rate. A short collision time compared with macroscopic evolution can justify a fluid description, but collisionless plasmas still have collective fields. Debye shielding and plasma oscillations appear even when binary collisions are neglected.
+
+## Coulomb scattering and impact parameter {#scattering}
+
+In repulsive classical two-body Coulomb scattering, $\tan(\theta/2)=k|q_1q_2|/(\mu v_\infty^2 b)$, where $\mu$ is the reduced mass, $b$ the impact parameter and $v_\infty$ the relative incident speed. In normalized units below, the target is stationary (infinite mass), the projectile has unit mass and charge coupling, and velocity Verlet advances the trajectory. Finite starting distance causes a small discrepancy with the asymptotic Rutherford angle.
+
+![Default output of the coulomb scattering and impact parameter classroom example; calculated from the code below.](../../assets/phy259/03-collisions-preview.png)
+
+<div class="school-lab">
+<label for="phy-lab-1">Python code — editable</label>
+<textarea id="phy-lab-1" class="school-code" rows="17" spellcheck="false" aria-label="Coulomb scattering and impact parameter Python code">import numpy as np
+import matplotlib.pyplot as plt
+b=1.; speed=1.; dt=.01
+r=np.array([-20.,b]); v=np.array([speed,0.])
+def a(r): return r/np.linalg.norm(r)**3
+path=[r.copy()]
+for _ in range(8000):
+    acc=a(r); rn=r+v*dt+.5*acc*dt**2
+    v+=.5*(acc+a(rn))*dt; r=rn
+    path.append(r.copy())
+    if np.linalg.norm(r)&gt;25 and np.dot(r,v)&gt;0: break
+path=np.array(path)
+plt.plot(*path.T,label=&quot;Projectile&quot;); plt.scatter([0],[0],label=&quot;Fixed target&quot;)
+plt.axis(&quot;equal&quot;); plt.legend(); plt.xlabel(&quot;x&quot;); plt.ylabel(&quot;y&quot;); plt.show()
+print(&quot;Numerical deflection (deg):&quot;,np.degrees(np.arctan2(v[1],v[0])))
+print(&quot;Asymptotic prediction (deg):&quot;,np.degrees(2*np.arctan(1/(speed**2*b))))
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Investigate.** Vary impact parameter and speed. Move the starting point further away and halve dt for a convergence check.
+
+## Electron plasma oscillations {#oscillations}
+
+For a small electron displacement $\xi$ relative to an immobile uniform ion background, the linear cold-plasma equation is $\ddot\xi=-\omega_{pe}^2\xi$. Normalize time by $1/\omega_{pe}$ and displacement by its initial amplitude. Velocity Verlet and an FFT recover the frequency; the FFT resolution is set by the total sampled time.
+
+<div class="school-lab">
+<label for="phy-lab-2">Python code — editable</label>
+<textarea id="phy-lab-2" class="school-code" rows="18" spellcheck="false" aria-label="Electron plasma oscillations Python code">import numpy as np
+import matplotlib.pyplot as plt
+dt,N=.025,8000
+x,v=1.,0.
+xs=[]
+for _ in range(N):
+    xs.append(x)
+    xn=x+dt*v-.5*x*dt**2
+    v-=.5*dt*(x+xn); x=xn
+t=np.arange(N)*dt
+f=2*np.pi*np.fft.rfftfreq(N,dt)
+spec=abs(np.fft.rfft(xs))
+ax=plt.subplots(1,2,figsize=(8,3.5))[1]
+ax[0].plot(t[:1000],xs[:1000]); ax[0].set(xlabel=&quot;omega_pe t&quot;,ylabel=&quot;Displacement&quot;)
+ax[1].plot(f,spec); ax[1].set(xlim=(0,2.5),xlabel=&quot;omega / omega_pe&quot;,ylabel=&quot;FFT magnitude&quot;)
+plt.tight_layout(); plt.show()
+print(&quot;Measured omega/omega_pe:&quot;,f[np.argmax(spec[1:])+1])
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Investigate.** Predict how physical frequency changes as electron density increases. In normalized units, change the sampled duration and observe the FFT frequency resolution.
+
+## Poisson equation on a periodic grid {#poisson}
+
+Poisson's equation $-\partial_x^2\phi=\rho/\epsilon_0$ provides the electric field $E=-\partial_x\phi$. For a periodic, charge-neutral domain, Fourier modes satisfy $\hat\phi_k=\hat\rho_k/(\epsilon_0 k^2)$ for $k\ne0$; set the mean potential to zero. The notebook uses normalized units with $\epsilon_0=1$. The original Poisson notebook uses a sparse PyAMG solver, useful for other boundary conditions.
+
+<div class="school-lab">
+<label for="phy-lab-3">Python code — editable</label>
+<textarea id="phy-lab-3" class="school-code" rows="15" spellcheck="false" aria-label="Poisson equation on a periodic grid Python code">import numpy as np
+import matplotlib.pyplot as plt
+N=128; L=2*np.pi
+x=np.arange(N)*L/N
+rho=np.cos(3*x)+.4*np.sin(5*x)
+k=2*np.pi*np.fft.fftfreq(N,L/N)
+rhohat=np.fft.fft(rho)
+phihat=np.divide(rhohat,k*k,out=np.zeros(N,complex),where=k!=0)
+phi=np.fft.ifft(phihat).real
+E=np.fft.ifft(-1j*k*phihat).real
+check=np.fft.ifft(k*k*phihat).real
+plt.plot(x,rho,label=&quot;rho&quot;); plt.plot(x,phi,label=&quot;phi&quot;); plt.plot(x,E,label=&quot;E&quot;)
+plt.xlabel(&quot;x (normalized)&quot;); plt.legend(); plt.show()
+print(&quot;Maximum Poisson residual:&quot;,np.max(abs(check-rho)))
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Investigate.** Add a higher frequency to the charge density. Why is its contribution to potential weaker? Explain why a nonzero mean charge is incompatible with this periodic Poisson problem.
+
+## Charge deposition and particle–field coupling {#pic}
+
+Particle-in-cell (PIC) deposits macroparticle charges on a mesh, solves the field equation and interpolates forces back to particles. In this 1D normalized periodic electrostatic example, electron macroparticles move against a uniform ion background, with $\sum q_e=-1$, positive background +1 and electron charge-to-mass ratio −1. Linear cloud-in-cell weights are used for deposition and interpolation; a spectral Poisson solve supplies the field. This is a minimal companion, not the full original PIC solver.
+
+<div class="school-lab">
+<label for="phy-lab-4">Python code — editable</label>
+<textarea id="phy-lab-4" class="school-code" rows="22" spellcheck="false" aria-label="Charge deposition and particle–field coupling Python code">import numpy as np
+import matplotlib.pyplot as plt
+N,P,dt,steps=64,512,.025,240
+rng=np.random.default_rng(9)
+x=(np.arange(P)/P+.03*np.sin(2*np.pi*np.arange(P)/P))%1
+v=rng.normal(0,.025,P)
+k=2*np.pi*np.fft.fftfreq(N,1/N)
+def field(x):
+    s=x*N; i=np.floor(s).astype(int); w=s-i
+    rho=np.ones(N)
+    np.add.at(rho,i,-N*(1-w)/P)
+    np.add.at(rho,(i+1)%N,-N*w/P)
+    ph=np.divide(np.fft.fft(rho),k*k,out=np.zeros(N,complex),where=k!=0)
+    E=np.fft.ifft(-1j*k*ph).real
+    return rho,E,(1-w)*E[i]+w*E[(i+1)%N]
+initial=field(x)[0]
+for _ in range(steps):
+    rho,E,Ep=field(x); v-=dt*Ep; x=(x+dt*v)%1
+rho,E,_=field(x)
+fig,ax=plt.subplots(1,2,figsize=(8,3.5))
+ax[0].plot(np.arange(N)/N,initial,label=&quot;Initial&quot;); ax[0].plot(np.arange(N)/N,rho,label=&quot;Final&quot;);ax[0].legend()
+ax[0].set(xlabel=&quot;x&quot;,ylabel=&quot;Net charge density&quot;)
+ax[1].scatter(x,v,s=3);ax[1].set(xlabel=&quot;x&quot;,ylabel=&quot;v&quot;)
+fig.tight_layout();plt.show()
+print(&quot;Net charge:&quot;,rho.mean())
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Investigate.** Change particle count and grid resolution separately. Examine the charge neutrality and compare final phase space. Observe numerical sensitivity, not quantitative experimental behavior.
+
+## Going further
+
+For the full two-body solver, strong and small-angle scattering, elastic versus inelastic processes, collision rates and Debye shielding, see the original chapter and [assignments 3–5](../phy259.qmd#historical-homework). Additional material: <a href="../../documents/phy259/Notebooks/Poisson.ipynb" download>original sparse Poisson notebook</a> and the [summer-school 2D PIC laboratory](../../outreach/summer-school/day-2-afternoon.qmd).
+
+**Next:** [Chapter 4 — Kinetic theory and conservation laws](04-conservation.qmd)
+
+<script defer src="../../assets/summer-school/labs.js"></script>

@@ -1,0 +1,82 @@
+---
+title: "Plasma physics and physical scales"
+subtitle: "PHY 259 · Chapter 1 — Plasma Physics"
+toc: true
+---
+
+[Course overview](../phy259.qmd) · [Computational Physics Resources](../../computational-physics.qmd)
+
+Start with the physical regime rather than the numerical algorithm. A plasma is an ionized medium in which collective electromagnetic effects matter. Examples extend from the solar corona and accretion disks to fusion devices, Z-pinches and technological plasmas.
+
+<a href="../../documents/phy259/Notebooks/Ch01-Introduction.ipynb" download>Original chapter notebook</a> · <a href="../../assets/phy259/notebooks/01-introduction.ipynb" download>Download modern companion notebook</a>
+
+Each laboratory is self-contained. Edit the parameters or code and select **Run Python**. The first run loads Python and its scientific libraries; offline use is possible in Jupyter with the downloaded notebook.
+
+## Which physical scales must a model resolve? {#scales}
+
+For electrons of number density $n_e$ and temperature $T_e$ expressed in eV, the thermal Debye length and plasma angular frequency are
+
+$$\lambda_D=\sqrt{\frac{\epsilon_0 e T_e}{n_e e^2}},\qquad
+\omega_{pe}=\sqrt{\frac{n_e e^2}{\epsilon_0m_e}}.$$
+
+The Debye length measures electrostatic screening in the classical, weakly coupled regime; $2\pi/\omega_{pe}$ is the cold electron plasma period. A system size much greater than $\lambda_D$ and many particles per Debye sphere are useful indicators of a collective, weakly coupled plasma.
+
+![Default output of the which physical scales must a model resolve? classroom example; calculated from the code below.](../../assets/phy259/01-introduction-preview.png)
+
+<div class="school-lab">
+<label for="phy-lab-1">Python code — editable</label>
+<textarea id="phy-lab-1" class="school-code" rows="16" spellcheck="false" aria-label="Which physical scales must a model resolve? Python code">import numpy as np
+import matplotlib.pyplot as plt
+e, me, eps0 = 1.602176634e-19, 9.1093837e-31, 8.8541878e-12
+n = np.logspace(10,28,200)  # m^-3
+T_e = 100.0                # eV
+debye = np.sqrt(eps0*T_e/(n*e))
+omega = np.sqrt(n*e**2/(eps0*me))
+N_D = 4*np.pi*n*debye**3/3
+fig,ax = plt.subplots(1,2,figsize=(8,3.5))
+ax[0].loglog(n,debye); ax[0].set(ylabel=&quot;Debye length (m)&quot;,xlabel=&quot;Density (m^-3)&quot;)
+ax[1].loglog(n,2*np.pi/omega); ax[1].set(ylabel=&quot;Plasma period (s)&quot;,xlabel=&quot;Density (m^-3)&quot;)
+fig.tight_layout(); plt.show()
+for ni in [1e15,1e20,1e25]:
+    lam = np.sqrt(eps0*T_e/(ni*e))
+    print(f&quot;n={ni:.1e}: lambda_D={lam:.2e} m, N_D={4*np.pi*ni*lam**3/3:.2e}&quot;)
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Investigate.** Change temperature by two orders of magnitude. Explain which scales change and when the classical Debye-sphere picture may fail.
+
+## Magnetization and plasma beta {#magnetization}
+
+For a nonrelativistic electron at perpendicular speed $v_\perp$, $\Omega_e=eB/m_e$ and $r_L=v_\perp/\Omega_e$. For a quasineutral hydrogen plasma with equal ion and electron temperatures, $\beta=2\mu_0p/B^2$ with $p=2n_e eT_e$. Beta compares thermal pressure to magnetic pressure; it does not alone determine magnetization.
+
+<div class="school-lab">
+<label for="phy-lab-2">Python code — editable</label>
+<textarea id="phy-lab-2" class="school-code" rows="14" spellcheck="false" aria-label="Magnetization and plasma beta Python code">import numpy as np
+import matplotlib.pyplot as plt
+e,me,mu0=1.602176634e-19,9.1093837e-31,4*np.pi*1e-7
+n,T=1e20,1000.  # m^-3, eV
+B=np.logspace(-2,2,200)
+v=np.sqrt(2*e*T/me)
+r=me*v/(e*B)
+beta=2*mu0*(2*n*e*T)/B**2
+fig,ax=plt.subplots(1,2,figsize=(8,3.5))
+ax[0].loglog(B,r); ax[0].set(xlabel=&quot;B (T)&quot;,ylabel=&quot;Electron Larmor radius (m)&quot;)
+ax[1].loglog(B,beta); ax[1].axhline(1,color=&quot;gray&quot;,ls=&quot;--&quot;)
+ax[1].set(xlabel=&quot;B (T)&quot;,ylabel=&quot;Plasma beta&quot;)
+fig.tight_layout(); plt.show()
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Investigate.** Find the field at which beta is unity. What happens to the Larmor radius if the magnetic field doubles?
+
+## Going further
+
+The original introduction and course information also cover plasma applications in propulsion, manufacturing, life sciences and fusion.
+
+**Next:** [Chapter 2 — Single-particle motion](02-particle-motion.qmd)
+
+<script defer src="../../assets/summer-school/labs.js"></script>

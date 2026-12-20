@@ -9,6 +9,8 @@ Teaching develops scientific understanding and expertise. Outreach aims to inspi
 3. **Research Training** — developing independence in scientific reasoning, modeling, experimentation, computation, and communication.
 4. **Physics Education in the Era of AI** — the owner's educational thinking about mathematical fluency, scientific understanding, critical evaluation, cognitive background and AI as an amplifier of intellectual capabilities. Publish specific essays, course materials and initiatives only after review.
 
+**PHY 259** — permanent self-paced undergraduate course resource based on the five original lecture chapters, with independently executable computational companions, archived historical homework and original notebooks. The Computational Physics Resources index cross-links reusable numerical techniques at their canonical lesson anchors, including suitable summer-school examples; avoid duplicating the code across sections. Historical examinations are not exposed as site downloads by default.
+
 ## Outreach
 
 - **Mathletes** — the owner-confirmed name of a high-school mathematics program. Mathletes belongs in Outreach, not Teaching. The initial page describes it only at a high level; confirm actual program purpose, activities, format, eligibility, materials, contact information, scheduling, and any application procedure before adding particulars. Do not invent details or imply active enrollment.
@@ -22,4 +24,5 @@ Teaching develops scientific understanding and expertise. Outreach aims to inspi
 - For high-school audiences, communicate mathematical and scientific ideas at an appropriate level; use relevant challenges and demonstrations when the owner confirms the program's format.
 - Never publish student-specific information, images of minors, or restricted course materials without proper authorization. Do not claim registrations, dates or events that have not been confirmed.
 - Establish substantive, approved resources progressively. Avoid links to nonexistent pages and avoid presenting planned content as available.
+
 
