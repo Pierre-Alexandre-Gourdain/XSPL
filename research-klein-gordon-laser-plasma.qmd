@@ -2,12 +2,14 @@
 title: "When quantum waves meet relativistic plasmas"
 subtitle: "A variable-mass Klein–Gordon description of collisionless laser–plasma interactions"
 description: "From special relativity and the Schrödinger equation to a conserved, energy-weighted wave density and a quantum-corrected Lorentz force."
+categories: [Fundamental Theoretical Physics, Relativistic Quantum Mechanics, Unpublished manuscript]
+image: assets/research/kg-free-dispersion.png
 toc: true
 toc-depth: 2
 page-layout: article
 ---
 
-[← Fundamental Theoretical Physics](research-fundamental-theoretical-physics.qmd)
+[← Fundamental Theoretical Physics](research-fundamental-theoretical-physics.qmd) · [Research publications](publications.qmd)
 
 ::: {.paper-meta}
 **Research in progress — unpublished manuscript**

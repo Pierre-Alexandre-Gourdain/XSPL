@@ -1,20 +1,40 @@
 ---
 title: "Research publications"
-subtitle: "Selected published work, explained"
+subtitle: "Published work and research in progress, explained"
 listing:
-  contents: "papers/*/index.qmd"
-  type: grid
-  grid-columns: 3
-  categories: true
-  sort: "date desc"
-  sort-ui: true
-  filter-ui: true
-  fields: [image, title, categories, description, date]
-  image-height: 210px
+  - id: published-papers
+    contents: "papers/*/index.qmd"
+    type: grid
+    grid-columns: 3
+    categories: true
+    sort: "date desc"
+    sort-ui: true
+    filter-ui: true
+    fields: [image, title, categories, description, date]
+    image-height: 210px
+  - id: research-in-progress
+    contents: research-klein-gordon-laser-plasma.qmd
+    type: grid
+    grid-columns: 3
+    fields: [image, title, categories, description]
+    image-height: 210px
 page-layout: full
 toc: false
 ---
 
-Explore the research questions, approaches and implications behind selected publications. Each article includes the original publication link. This is a selected collection, not an exhaustive bibliography.
+Explore the research questions, approaches and implications behind selected publications and ongoing theoretical studies. Published work includes original publication links; unpublished work is identified separately. This is a selected collection, not an exhaustive bibliography.
 
 [University research publications](https://gourdain.pas.rochester.edu/index.php/research/publications)
+
+
+## Published papers
+
+::: {#published-papers}
+:::
+
+## Research in progress
+
+The following feature discusses an unpublished manuscript; its formal reference will be added when available.
+
+::: {#research-in-progress}
+:::
