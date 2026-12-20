@@ -1,0 +1,28 @@
+Some info for the instructor 
+============================
+To use the old version of the notebooks
+pip install notebook==6.2.0
+
+Add extensions
+pip install jupyter_contrib_nbextensions
+jupyter contrib nbextension install --user
+jupyter nbextension enable varInspector/main
+
+But then there is an error with authentifcation so do
+jupyter notebook --generate-config
+
+which will create a file .jupyter/jupyter_notebook_config.py
+
+Make sure to change in the file
+     c.NotebookApp.token = '' 
+     c.NotebookApp.password = u'' 
+     c.NotebookApp.open_browser = True 
+     c.NotebookApp.ip = 'localhost' 
+
+Also turn on spell checker
+jupyter nbextension enable spellchecker/main
+
+Instruction for summer school
+=============================
+On Morning of day 1, the teachers will a shortened version receive of the first notebook as they will have to do the work shown on the screen.
+The other seesions should be purged of solutions where neded and copies of the intructor notebook will be available.
