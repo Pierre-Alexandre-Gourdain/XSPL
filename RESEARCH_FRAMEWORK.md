@@ -28,6 +28,19 @@ All five area names and their ordering above have now been approved. Computation
 
 Theory, experiment, computation, diagnostics, applied mathematics and scientific software can be applied across domains. Methodological expertise, scientific objectives, projects and publications should not be confused. Define final topic and method tags when reviewed papers are classified.
 
+## Bibliography discovery and author disambiguation
+
+The owner identifies their publication name as **P. A. Gourdain**. Also search **P.-A. Gourdain**, **P-A Gourdain**, **PA Gourdain**, **Pierre-Alexandre Gourdain** and **Pierre Gourdain**. The owner provided UCLA, Cornell University, University of Rochester (including Laboratory for Laser Energetics), Princeton Plasma Physics Laboratory (PPPL), and ITER as institutional connections for disambiguation. These are identity clues, not a requirement that every article list all or any of those affiliations or a statement of current appointments.
+
+Public identifiers and starting points:
+
+- [ORCID 0000-0002-3272-2193](https://orcid.org/0000-0002-3272-2193) — verified against the public profile and the author record for [the nodal radial-basis-function advection paper](https://doi.org/10.4208/ijnam2023-1018).
+- [Scopus author ID 6507531122](https://www.scopus.com/authid/detail.uri?authorId=6507531122) — listed on the verified ORCID profile.
+- [Google Scholar profile SD5IOiAAAAAJ](https://scholar.google.com/citations?user=SD5IOiAAAAAJ&hl=en) — owner-provided; automated access was blocked during this session.
+- [University of Rochester publication list](https://gourdain.pas.rochester.edu/index.php/research/publications) — historical source; supplement with ORCID, publisher and institutional records.
+
+Prefer the ORCID and DOI as identity and work-level identifiers; verify each publication's actual authorship, institutional context and research subject against publisher or repository metadata. Do not reject valid collaborative papers solely because of affiliation variation. ORCID listed 238 work records when checked on 2026-12-19, including journal articles, preprints, proceedings and possible duplicate versions. This is a discovery pool, not a count of unique peer-reviewed publications. Deduplicate versions and retain the publication date, publication type, DOI, original title, source, and proposed primary and secondary research areas. Do not publish tentative classifications or claim access to full paper text when only metadata is available.
+
 ## Website organization and next steps
 
 - Each approved research area gets an overview page introducing its scientific questions, active projects, relevant illustrations, associated publications, methods and open questions.
