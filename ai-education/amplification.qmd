@@ -8,6 +8,10 @@ toc: true
 
 ## 08 · Cognitive amplification
 
+![08 · Cognitive amplification](../assets/education/amplification.svg){width=100%}
+
+[Download TikZ source](../assets/education/amplification.tex)
+
 Hard-won foundational skills supply concepts, methods and constraints even when independent proficiency is modest. AI extends computation, synthesis, implementation and candidate generation. Together they expand the range of tractable investigations. Assisted output can improve without learning, and errors can be amplified too. Reflection, reconstruction and verification convert practical experience into enriched cognitive background. Amplification is a design principle, not a linear gain law.
 
 ::: {.education-card}
@@ -20,6 +24,10 @@ Foundational skills + AI capabilities → expanded practical experience → refl
 
 ## 09 · Disciplinary conversational competence
 
+![09 · Disciplinary conversational competence](../assets/education/dialogue.svg){width=100%}
+
+[Download TikZ source](../assets/education/dialogue.tex)
+
 Conversation with AI can be understood as programming by intent: iterative specification of objectives, assumptions, constraints and revisions. Cognitive background supports representational competence in natural language, mathematics, diagrams and code, as well as verification competence. These faculties make intentions more precise and results more assessable, expanding intellectual agency. Semantic bandwidth is an analogy, not a measured quantity.
 
 ::: {.education-card}
@@ -31,6 +39,10 @@ Cognitive background → representation + verification → disciplinary dialogue
 *Further reading:* Tobias Kuhn, Computational Linguistics 40, 121–170 (2014); Beurer-Kellner et al., Proc. ACM Program. Lang. 7, PLDI (2023).
 
 ## 10 · Structured intent language
+
+![10 · Structured intent language](../assets/education/sil.svg){width=100%}
+
+[Download TikZ source](../assets/education/sil.tex)
 
 Structured intent language (SIL) is a proposed hybrid notation, not a standard. Natural language supplies purpose and context; formal representations make relationships and constraints explicit. EXPLORE permits provisional hypotheses in open mode; REQUIRE and VERIFY define acceptance conditions in closed mode. LEARN identifies what the human must internalize, while DELEGATE identifies peripheral operations. Responsibility for judgment remains with the human.
 
