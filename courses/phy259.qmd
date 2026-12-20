@@ -1,0 +1,13 @@
+---
+title: "Plasma Physics: Astronomy to Z-Pinch"
+subtitle: "PHY 259 · Advanced undergraduate · University of Rochester"
+toc: false
+---
+
+[Back to course portfolio](../teaching.qmd#course-portfolio)
+
+## Course overview
+
+Plasma physics through Python-based computational experimentation, connecting fundamental processes with astrophysics and fusion energy.
+
+[Department of Physics and Astronomy](https://www.sas.rochester.edu/pas/)

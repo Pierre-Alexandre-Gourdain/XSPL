@@ -1,0 +1,13 @@
+---
+title: "Electricity and Magnetism I"
+subtitle: "PHY 217 · Advanced undergraduate · University of Rochester"
+toc: false
+---
+
+[Back to course portfolio](../teaching.qmd#course-portfolio)
+
+## Course overview
+
+Electrostatics, magnetostatics, electric and magnetic fields in matter, and mathematical methods for solving electromagnetic boundary-value problems.
+
+[Department of Physics and Astronomy](https://www.sas.rochester.edu/pas/)

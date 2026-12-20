@@ -1,0 +1,13 @@
+---
+title: "Physics of Astrophysics II"
+subtitle: "AST 462 · Graduate · University of Rochester"
+toc: false
+---
+
+[Back to course portfolio](../teaching.qmd#course-portfolio)
+
+## Course overview
+
+Hydrodynamics and magnetohydrodynamics with applications to astrophysical flows, instabilities, shocks, turbulence and magnetic fields.
+
+[Department of Physics and Astronomy](https://www.sas.rochester.edu/pas/)
