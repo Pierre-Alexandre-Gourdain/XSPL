@@ -1,0 +1,13 @@
+---
+title: "General Physics II"
+subtitle: "PHY 114 · Undergraduate · University of Rochester"
+toc: false
+---
+
+[Back to course portfolio](../teaching.qmd#course-portfolio)
+
+## Course overview
+
+Electricity, magnetism, electromagnetic waves, optics and introductory modern physics, with applications in the life sciences.
+
+[Department of Physics and Astronomy](https://www.sas.rochester.edu/pas/)

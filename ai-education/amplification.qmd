@@ -1,0 +1,66 @@
+---
+title: "AI as a cognitive amplifier"
+subtitle: "Learning physics in the age of AI"
+toc: true
+---
+
+[Back to the AI education framework](../ai-education.qmd)
+
+## 08 · Cognitive amplification
+
+![08 · Cognitive amplification](../assets/education/amplification.svg){width=100%}
+
+
+Hard-won foundational skills supply concepts, methods and constraints even when independent proficiency is modest. AI extends computation, synthesis, implementation and candidate generation. Together they expand the range of tractable investigations. Assisted output can improve without learning, and errors can be amplified too. Reflection, reconstruction and verification convert practical experience into enriched cognitive background. Amplification is a design principle, not a linear gain law.
+
+::: {.education-card}
+**Conceptual relationship**
+
+Foundational skills + AI capabilities → expanded practical experience → reflection → enriched cognitive background
+:::
+
+*Further reading:* Douglas Engelbart, Augmenting Human Intellect (1962); J. C. R. Licklider, Man-Computer Symbiosis (1960).
+
+## 09 · Disciplinary conversational competence
+
+![09 · Disciplinary conversational competence](../assets/education/dialogue.svg){width=100%}
+
+
+Conversation with AI can be understood as programming by intent: iterative specification of objectives, assumptions, constraints and revisions. Cognitive background supports representational competence in natural language, mathematics, diagrams and code, as well as verification competence. These faculties make intentions more precise and results more assessable, expanding intellectual agency. Semantic bandwidth is an analogy, not a measured quantity.
+
+::: {.education-card}
+**Conceptual relationship**
+
+Cognitive background → representation + verification → disciplinary dialogue → intellectual agency
+:::
+
+*Further reading:* Tobias Kuhn, Computational Linguistics 40, 121–170 (2014); Beurer-Kellner et al., Proc. ACM Program. Lang. 7, PLDI (2023).
+
+## 10 · Structured intent language
+
+![10 · Structured intent language](../assets/education/sil.svg){width=100%}
+
+
+Structured intent language (SIL) is a proposed hybrid notation, not a standard. Natural language supplies purpose and context; formal representations make relationships and constraints explicit. EXPLORE permits provisional hypotheses in open mode; REQUIRE and VERIFY define acceptance conditions in closed mode. LEARN identifies what the human must internalize, while DELEGATE identifies peripheral operations. Responsibility for judgment remains with the human.
+
+::: {.education-card}
+**Conceptual relationship**
+
+Natural language + formal representations → structured intent → controlled delegation
+:::
+
+*Further reading:* Beurer-Kellner et al., Prompting Is Programming (2023); Khattab et al., DSPy (2024).
+
+### A proposed SIL vocabulary
+
+| Directive | Purpose |
+|---|---|
+| OBJECTIVE | State the investigation goal. |
+| KNOWN | Specify available knowledge. |
+| ASSUME | Make assumptions explicit. |
+| REQUIRE | Specify constraints and invariants. |
+| EXPLORE | Permit provisional alternatives. |
+| LEARN | Identify knowledge to internalize. |
+| DELEGATE | Identify peripheral work. |
+| VERIFY | Specify independent acceptance tests. |
+| RETURN | Specify the requested result. |

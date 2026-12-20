@@ -1,0 +1,32 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{navy}{HTML}{102337}
+\definecolor{copper}{HTML}{B86F3C}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm, every node/.style={font=\sffamily}, box/.style={draw=navy,fill=navy,text=white,rounded corners,align=center,text width=3.1cm,minimum height=0.9cm}, link/.style={-{Stealth},draw=copper,thick}]
+\node[box] (n0) at (2.42,-0.89) {Educational objective};
+\node[box] (n1) at (7.42,-0.89) {Knowledge and judgment};
+\node[box] (n2) at (12.42,-0.89) {Creativity and creation};
+\node[box] (n3) at (2.42,-3.06) {Cognitive amplification};
+\node[box] (n4) at (7.42,-3.06) {Disciplinary dialogue};
+\node[box] (n5) at (12.42,-3.06) {Structured intent language};
+\node[box] (n6) at (2.42,-5.24) {Complex-skill acquisition};
+\node[box] (n7) at (7.42,-5.24) {Bayesian teaching};
+\node[box] (n8) at (12.42,-5.24) {Knowledge internalization};
+\node[box] (n9) at (7.42,-7.42) {Autonomous scientific judgment};
+\node[box] (n10) at (12.42,-7.42) {Scientific assessment};
+\draw[link] (n0) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {motivates} (n3);
+\draw[link] (n1) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {enables} (n4);
+\draw[link] (n2) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {defines modes of} (n5);
+\draw[link] (n3) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {directs} (n4);
+\draw[link] (n4) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {is enhanced by} (n5);
+\draw[link] (n3) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {enables} (n6);
+\draw[link] (n5) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {sets learning goals for} (n7);
+\draw[link] (n7) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {scaffolds} (n6);
+\draw[link] (n7) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {supports} (n8);
+\draw[link] (n6) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {provides experience for} (n9);
+\draw[link] (n8) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {is assessed through} (n10);
+\draw[link] (n10) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {provides evidence of} (n9);
+\end{tikzpicture}
+\end{document}
