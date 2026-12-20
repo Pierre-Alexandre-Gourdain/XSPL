@@ -26,5 +26,5 @@ def render(path, seed, hero=False):
     fig.savefig(path,dpi=100,pil_kwargs={"quality":88},facecolor="#0a1827")
     plt.close(fig)
 render(root/'assets/hero.jpg',1,True)
-for d,s in [('fast-electron-transport',2),('compact-pulsed-power',5),('megagauss-fields',8)]:
-    render(root/'papers'/d/'cover.jpg',s)
+# Historical megagauss analytical illustration (not the current article cover).
+render(root/'papers'/'megagauss-fields'/'cover.jpg',8)

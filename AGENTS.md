@@ -70,4 +70,4 @@ Follow [EDITORIAL_GUIDE.md](EDITORIAL_GUIDE.md) for the approved scientific writ
 
 ## Current priorities
 
-See [PROJECT_LOG.md](PROJECT_LOG.md) for the current checkpoint and next tasks. In particular, the initial article text and analytical images are starting material awaiting scientific and figure-level review, not a final laboratory publication catalog.
+See [PROJECT_LOG.md](PROJECT_LOG.md) for the current checkpoint and next tasks. The original placeholder paper summaries have been retired; the reviewed, expanded megagauss article remains. Add further papers only after scientific and editorial review.

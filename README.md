@@ -19,7 +19,7 @@ In **Actions → Build XSPL website** choose **Run workflow**. Check that both b
 3. Add `cover.jpg` to the same folder. Use your own approved figure, and include explanatory captions for any images in the article. Commit changes to main only after review.
 4. GitHub automatically renders new summaries and adds them to the home and publication pages.
 
-The article template is excluded from website rendering. All starter summaries were drafted from public published abstracts; review the text before treating it as an official laboratory statement. The images are analytical illustrations rather than measured or simulated results; replace with approved lab figures when available.
+The article template is excluded from website rendering. The original placeholder summaries have been retired. Publish only reviewed scientific articles; distinguish editorial illustrations from measured or simulated results.
 
 ## Optional local preview
 
