@@ -42,7 +42,7 @@ Quarto renders to `_site/` (ignored by Git). The GitHub workflow runs on pushes 
 
 Follow [EDITORIAL_GUIDE.md](EDITORIAL_GUIDE.md) for the approved scientific writing, scientific figures, article structure, accessibility and editorial style standards.
 
-- Preserve the site-wide footer credit “Science-fed · AI-generated website”. It describes AI assistance in the website's production, not the provenance of the underlying science; continue to identify original research, sources, and scientific evidence responsibly.
+- Preserve the site-wide footer credit “Science-fed · AI-generated”. It describes AI assistance in the website's production, not the provenance of the underlying science; continue to identify original research, sources, and scientific evidence responsibly.
 - Maintain the approved original navy (#102337), warm ivory (#f8f6f0), and copper (#b86f3c) editorial appearance unless the user requests a redesign.
 - Use elegant serif headlines, readable sans-serif text, generous whitespace, responsive layouts, strong contrast and descriptive alternative text.
 - Prioritize visually meaningful scientific images over decorative fillers. Use figures with provenance, captions and readable labels. Existing cover and hero images are analytical illustrations, not experimental or simulation results; do not imply otherwise.

@@ -32,7 +32,7 @@ website:
         text: Outreach
   page-footer:
     left: "XSPL · eXtreme State Physics Laboratory"
-    center: "Science-fed · AI-generated website"
+    center: "Science-fed · AI-generated"
     right:
       - text: University of Rochester
         href: https://www.rochester.edu/
