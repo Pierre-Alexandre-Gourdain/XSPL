@@ -99,7 +99,7 @@ Preserve the approved XSPL palette (navy #102337, ivory #f8f6f0, copper #b86f3c)
 - Use large scientific visuals when they explain the story. Group related items, leave generous breathing room, and establish a clear hierarchy with typography.
 - Give the central result the largest share of attention. Avoid generic stock photographs, redundant badges, decorative numbered labels, and excessive effects or animation.
 - Keep homepage scanning easy. Prefer featured research, a coherent introduction, research themes and links to the wider archive; avoid an oversized CV or cluttered menu.
-- Maintain a consistent article card layout, image proportions, text sizes, navigation, topic labels and links.
+- Maintain a consistent article card layout, text sizes, navigation, topic labels and links. Preserve the native aspect ratio of scientific source figures and approved editorial covers. When using a fixed-aspect card, fit the entire image with `object-fit: contain` and a neutral background; never stretch, distort or crop a figure to fit the frame. If needed, add whitespace around an editorial composition rather than altering the underlying scientific geometry.
 - Check responsive layout at desktop and mobile sizes, ensure readable text and scientific figures, sufficient contrast, meaningful links and images that load.
 - Take inspiration from the clarity and editorial storytelling of good science magazines and journals, while maintaining an original XSPL identity.
 - Do not redesign the approved website without the owner's agreement.
