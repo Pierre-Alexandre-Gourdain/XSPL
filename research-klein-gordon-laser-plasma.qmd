@@ -1,0 +1,373 @@
+---
+title: "When quantum waves meet relativistic plasmas"
+subtitle: "A variable-mass Klein–Gordon description of collisionless laser–plasma interactions"
+description: "From special relativity and the Schrödinger equation to a conserved, energy-weighted wave density and a quantum-corrected Lorentz force."
+toc: true
+toc-depth: 2
+page-layout: article
+---
+
+[← Fundamental Theoretical Physics](research-fundamental-theoretical-physics.qmd)
+
+::: {.paper-meta}
+**Research in progress — unpublished manuscript**
+
+Based on *Collisionless laser-plasma interactions using the Klein-Gordon equation*, by P.-A. Gourdain, Department of Physics and Astronomy and Laboratory for Laser Energetics, University of Rochester.
+
+The publication reference will be added when available. This feature explains the theoretical model and its proposed interpretation; it does not report experimental validation.
+:::
+
+::: {.lead}
+When an intense laser drives an electron in a plasma, the electron responds both as a relativistic particle and as a quantum wave. Can we describe that response without following every individual photon exchange? And, if we use a relativistic wave equation, what does its wavefunction actually tell us about the location and motion of the particle?
+:::
+
+## The big picture
+
+The Schrödinger equation describes the evolution of a quantum wavefunction. It gives a natural probability density, $|\psi|^2$, but its usual form is nonrelativistic. The Klein–Gordon (KG) equation incorporates the relativistic energy–momentum relation. Its scalar form is attractive when spin-dependent effects can be neglected, but its conserved density is not positive for arbitrary wavefunctions.
+
+The manuscript explores a way to connect these two descriptions. The author removes the rapid rest-energy oscillation from the relativistic wave, expresses the resulting equation using a potential-dependent mass parameter, and recovers its conserved current using Noether's theorem. In a locally positive-energy regime, the density takes the form of the squared wave amplitude multiplied by a local energy factor. From that current, the manuscript constructs a wave transport velocity and connects it to particle-like quantities.
+
+This is a theoretical bridge between quantum mechanics, special relativity and plasma dynamics. The key idea is not to discard the original relativistic physics, but to reorganize it into a form more closely related to the familiar Schrödinger equation.
+
+## The physical model
+
+Consider one charged particle of rest mass $m_0$ and charge $q$ in a classical electromagnetic field. The field represents the combined laser and plasma electromagnetic fields. In SI units, the electric and magnetic fields follow from a scalar potential $\phi$ and vector potential $\mathbf A$:
+
+$$
+\mathbf E=-\nabla\phi-\partial_t\mathbf A,
+\qquad \mathbf B=\nabla\times\mathbf A.
+$$
+
+These fields can exchange energy and momentum with the particle. The collisionless approximation neglects direct quantum interactions between particles; it does not remove the electromagnetic force. The manuscript motivates this model using a dilute, approximately quasi-neutral and ambipolar plasma, and treats the particle with a scalar wavefunction. It does not incorporate electron spin, exchange symmetry, interparticle correlations or quantized radiation. Those restrictions matter: collisionlessness alone does not imply that spin or quantum electrodynamics can always be neglected.
+
+## From special relativity to a wave equation
+
+### The starting point: energy and momentum
+
+Einstein's relativistic energy–momentum relation for a free particle is
+
+$$
+E^2=m_0^2c^4+c^2\mathbf p^2,
+$$
+
+where $c$ is the speed of light and $\mathbf p$ is the mechanical momentum. At rest, the positive energy is $m_0c^2$; at low speeds, its leading correction is the familiar kinetic energy $\mathbf p^2/(2m_0)$.
+
+Quantum mechanics replaces energy and momentum with differential operators. With electromagnetic minimal coupling,
+
+$$
+\widehat E=i\hbar\partial_t,
+\qquad \widehat{\mathbf p}=-i\hbar\nabla,
+$$
+
+where $\hbar$ is the reduced Planck constant. The charged KG equation is
+
+$$
+\left[(i\hbar\partial_t-q\phi)^2-
+c^2(-i\hbar\nabla-q\mathbf A)^2\right]\Psi
+=m_0^2c^4\Psi.
+$$
+
+Here $\Psi$ is the original wavefunction. The two squared operators act on everything to their right; their coefficients can depend on position and time. The equation is second order in time, unlike the Schrödinger equation.
+
+### Choosing the energy origin
+
+Even at rest, a free positive-energy KG wave oscillates with angular frequency $m_0c^2/\hbar$. That very fast oscillation is unhelpful if we want to follow changes in the wave induced by a laser. Write
+
+$$
+\Psi=e^{-im_0c^2t/\hbar}\psi.
+$$
+
+The new function $\psi$ is the rest-energy-shifted wave. Acting with the time operator on this product replaces $i\hbar\partial_t-q\phi$ by $i\hbar\partial_t+m_0c^2-q\phi$. Introduce the variable-mass parameter of the manuscript,
+
+$$
+\boxed{\widetilde m c^2=m_0c^2-q\phi.}
+$$
+
+The equation becomes
+
+$$
+\left[(i\hbar\partial_t+\widetilde m c^2)^2-
+c^2(-i\hbar\nabla-q\mathbf A)^2\right]\psi
+=m_0^2c^4\psi.
+$$
+
+This is an exact change of representation. It does not make the intrinsic rest mass of an electron vary. The parameter $\widetilde m$ depends on the scalar potential and on the choice of energy reference. In the special classical case of stationary potentials, a particle initially at rest where $\phi=0$ has conserved energy $\gamma m_0c^2+q\phi=m_0c^2$; along an accessible trajectory this gives $\widetilde m=\gamma m_0$. In a time-dependent laser field, that simple equality need not hold. The paper instead discusses the energy exchanged between the particle and the electromagnetic field using Poynting's theorem (Section II). For a particle initially at rest and a system with no net electromagnetic energy flux through its boundary during the interaction, write $U_{\mathrm{EM}}^{(0)}$ for the initial field energy and $U_{\mathrm{EM}}$ for the final one. Conservation gives $mc^2+U_{\mathrm{EM}}=m_0c^2+U_{\mathrm{EM}}^{(0)}$, where $m=\gamma m_0$. Thus
+$$
+\widetilde m=m+\frac{U_{\mathrm{EM}}-U_{\mathrm{EM}}^{(0)}-q\phi}{c^2}.
+$$
+
+The final term is an interaction-energy equivalent expressed in units of mass (Eq. 20). For an open laser-driven region the net boundary energy flux must also be included. This argument provides the manuscript's classical energy-exchange interpretation of the potential-dependent mass parameter.
+
+![Analytical free-particle dispersion relations before and after removing the rest-energy oscillation. Both retain two branches and their gap at zero momentum.](assets/research/kg-free-dispersion.png){#fig-kg-dispersion fig-alt="Two graphs of dimensionless energy versus momentum. The left shows positive and negative square-root branches at plus and minus one at zero momentum. The right shifts both branches down by one so they start at zero and minus two."}
+
+*Analytical illustration derived from the free KG dispersion relation, with no electromagnetic potentials and constant amplitude. The curves are exact for these assumptions; the shift is a change of energy origin, not the elimination of a branch.*
+
+### The variable-mass equation in detail
+
+Define the d'Alembertian, a spacetime derivative that combines spatial and temporal curvature,
+
+$$
+\mathord{\Large\Box}=\nabla^2-\frac{1}{c^2}\partial_t^2.
+$$
+
+In the Lorenz gauge, $\partial_t\phi+c^2\nabla\cdot\mathbf A=0$. Differentiating the variable-mass definition then gives $\partial_t\widetilde m=q\nabla\cdot\mathbf A$.
+
+Expanding the two squared operators, the terms proportional to $\partial_t\widetilde m$ and $\nabla\cdot\mathbf A$ cancel. The paper obtains (Eq. 11)
+
+$$
+\begin{aligned}
+i\hbar\widetilde m\,\partial_t\psi
++\frac{\hbar^2}{2}\mathord{\Large\Box}\psi
+-i\hbar q\mathbf A\cdot\nabla\psi
+&=\mathcal{W}\psi,\\[4pt]
+\mathcal{W}
+&=\widetilde m q\phi+
+\frac{q^2}{2}\left(
+\frac{\phi^2}{c^2}+\mathbf A^2\right).
+\end{aligned}
+$$
+
+Here $\mathcal{W}$ is the potential-dependent coefficient on the right (with units of momentum squared, not energy). The first term couples the envelope time evolution to the mass parameter, the second contains the usual spatial wave curvature and its relativistic temporal counterpart, and the third accounts for the vector potential. The right side collects the remaining potential-dependent terms.
+
+For a slowly changing envelope, small $|q\phi|/(m_0c^2)$, and nonrelativistic kinetic momenta, the second time derivative is a higher-order correction. In the corresponding nonrelativistic limit with Coulomb gauge $\nabla\cdot\mathbf A=0$, the equation reduces to
+
+$$
+i\hbar\partial_t\psi
+=\left[\frac{(-i\hbar\nabla-q\mathbf A)^2}{2m_0}
++q\phi\right]\psi.
+$$
+
+This is the Schrödinger equation with electromagnetic coupling. The KG formulation keeps the relativistic second time derivative instead of neglecting it.
+
+## What is conserved?
+
+### Amplitude and phase
+
+Write the wave in polar form,
+
+$$
+\psi=R\exp(iS/\hbar),\qquad R=|\psi|,
+$$
+
+where $R$ is the real wave amplitude and $S$ is its phase multiplied by $\hbar$, with units of action. In regions where $R\ne0$, define the local mechanical wave momentum and the local energy factor
+
+$$
+\boldsymbol{\Pi}=\nabla S-q\mathbf A,
+\qquad
+\mathcal E=\widetilde m c^2-\partial_t S.
+$$
+
+The phase gradients give the local wavevector and angular frequency, $\mathbf k=\nabla S/\hbar$ and $\omega=-\partial_t S/\hbar$. Therefore $\mathcal E=m_0c^2+\hbar\omega-q\phi$. Neither $\widetilde m$ alone nor the phase frequency alone is gauge invariant, but their combination $\mathcal E$ is. So is $\boldsymbol{\Pi}$, because a change in the potentials is compensated by a change of phase.
+
+### Noether's theorem and the continuity equation
+
+A global change of phase, $\psi\mapsto e^{i\theta}\psi$ with constant $\theta$, leaves the action unchanged. Noether's theorem associates this continuous symmetry with a conserved current. Evaluating the current for the variable-mass equation yields, up to an overall normalization,
+
+$$
+\begin{aligned}
+J_t&=\widetilde m|\psi|^2+
+\frac{i\hbar}{2c^2}
+(\psi^*\partial_t\psi-\psi\partial_t\psi^*),\\
+\mathbf J&=\frac{\hbar}{2i}
+(\psi^*\nabla\psi-\psi\nabla\psi^*)-q\mathbf A|\psi|^2.
+\end{aligned}
+$$
+
+Here $\psi^*$ denotes the complex conjugate. Substituting the polar form of the wave makes the conserved quantities particularly transparent:
+
+$$
+J_t=\frac{\mathcal E}{c^2}R^2,
+\qquad \mathbf J=\boldsymbol{\Pi}R^2,
+\qquad
+\partial_t J_t+\nabla\cdot\mathbf J=0.
+$$
+
+This is the conserved KG current in the shifted representation (Eqs. 23–30). The spatial flux is proportional to the mechanical momentum times the wave intensity; the time component contains the energy factor rather than simply the wave intensity. Defining the current transport velocity
+
+$$
+\mathbf v_\psi=\frac{c^2\boldsymbol{\Pi}}{\mathcal E},
+$$
+
+one can write the continuity equation in the form used in the manuscript:
+
+$$
+\partial_t(\mathcal E R^2)
++\nabla\cdot(\mathcal E R^2\mathbf v_\psi)=0.
+$$
+
+It is the product $\mathcal E R^2$ that is transported conservatively. The amplitude squared alone is generally not conserved; its evolution also responds to changes in the local energy.
+
+### When can the conserved density be a probability?
+
+The real part of the wave equation gives the local dispersion relation (Eq. 33),
+
+$$
+\boxed{\mathcal E^2=m_0^2c^4+c^2\boldsymbol{\Pi}^2
+-\hbar^2c^2\frac{\mathord{\Large\Box} R}{R}.}
+$$
+
+This identity contains two algebraic branches, positive and negative. On the **local positive-energy branch**, with the radicand strictly positive and away from nodes of $R$, $\mathcal E>0$. The manuscript then defines
+
+$$
+\boxed{\widetilde\rho=\rho_0
+\frac{\mathcal E}{m_0c^2}R^2,}
+$$
+
+where $\rho_0>0$ is a normalization constant. It follows that
+
+$$
+\partial_t\widetilde\rho+
+\nabla\cdot(\widetilde\rho\mathbf v_\psi)=0.
+$$
+
+If this density is initially normalized to one, and the probability flux through the enclosing boundary vanishes, then its integral remains one. On this branch it is nonnegative and supplies the probability interpretation proposed in the manuscript. The factor $\mathcal E/(m_0c^2)$ is what distinguishes this density from the familiar $|\psi|^2$ of nonrelativistic quantum mechanics.
+
+::: {.callout-note}
+## Why the branch assumption matters
+
+An exact reparameterization cannot by itself turn the indefinite KG charge current into a positive measure for every possible superposition of KG waves. The probability interpretation here requires the local positive-energy condition to hold throughout the evolution; merely imposing positive frequency on individual modes is not sufficient to establish pointwise positivity for arbitrary superpositions. At a vanishing energy factor or a wavefunction node, the polar velocity formula requires separate analysis. This qualification is consistent with the positive-energy scope stated in the manuscript's abstract.
+:::
+
+## How quantum curvature modifies particle motion
+
+### A relativistic wave velocity
+
+The dispersion relation looks familiar except for its last term, which measures the spacetime curvature of the amplitude. Define $Q=\mathord{\Large\Box} R/R$ where $R\ne0$. On the positive branch,
+
+$$
+\mathcal E=
+\sqrt{m_0^2c^4+c^2\boldsymbol{\Pi}^2-\hbar^2c^2 Q}.
+$$
+
+The wave velocity is therefore
+
+$$
+\mathbf v_\psi=
+\frac{c^2\boldsymbol{\Pi}}
+{\sqrt{m_0^2c^4+c^2\boldsymbol{\Pi}^2-\hbar^2c^2 Q}}.
+$$
+
+It coincides with the local dispersion-derived group velocity when calculating $\partial\omega/\partial\mathbf k$ with the potentials and amplitude curvature held fixed. In a general spatially varying wave, the current velocity is the primary quantity; identifying it with a wavepacket group velocity requires the corresponding local approximation.
+
+If the amplitude varies so slowly that $Q$ can be neglected, we recover the classical relativistic relation $\boldsymbol{\Pi}=\gamma m_0\mathbf v_\psi$. The paper introduces a quantum analogue of the relativistic factor,
+
+$$
+\gamma_\psi=\frac{\mathcal E}{m_0c^2}
+=\sqrt{1+\frac{\boldsymbol{\Pi}^2-\hbar^2Q}
+{m_0^2c^2}}.
+$$
+
+Unlike the usual Lorentz factor, this expression includes amplitude curvature. It should not be interpreted as the classical $1/\sqrt{1-v^2/c^2}$ in all quantum regimes.
+
+For this local formula, $|\mathbf v_\psi|<c$ when $Q<(m_0c/\hbar)^2$ and $\mathcal E>0$. At equality, nonzero momentum yields a formally light-speed current velocity; the paper shows incompatibility with the continuity equation for nontrivial rigid planar waves at $c$ (Section IV-B). This example is narrower than a general theorem about all waves.
+
+### A quantum correction to the Lorentz force
+
+Taking the spatial gradient of the dispersion relation gives
+
+$$
+\nabla\mathcal E=\nabla\left(\frac{c^2\boldsymbol{\Pi}^2}{2}\right)\frac{1}{\mathcal E}
+-\frac{\hbar^2c^2}{2\mathcal E}\nabla Q.
+$$
+
+Using $\nabla\mathcal E=q\mathbf E-\partial_t\boldsymbol{\Pi}$, and the identity $\nabla(\boldsymbol{\Pi}^2/2)=(\boldsymbol{\Pi}\cdot\nabla)\boldsymbol{\Pi}+\boldsymbol{\Pi}\times(\nabla\times\boldsymbol{\Pi})$ with $\nabla\times\boldsymbol{\Pi}=-q\mathbf B$, the manuscript derives (Eq. 45)
+
+$$
+\boxed{
+\frac{D\boldsymbol{\Pi}}{Dt}
+=q(\mathbf E+\mathbf v_\psi\times\mathbf B)
++\frac{\hbar^2c^2}{2\mathcal E}
+\nabla\left(\frac{\mathord{\Large\Box} R}{R}\right).
+}
+$$
+
+The derivative $D/Dt=\partial_t+\mathbf v_\psi\cdot\nabla$ follows the local wave-current flow. This equation has two physically distinct contributions:
+
+- **Electromagnetic force:** the electric and magnetic parts of the Lorentz force, familiar from classical plasma physics.
+- **Quantum curvature force:** the gradient of the wave-amplitude curvature. It remains even without an electromagnetic field and describes a contribution associated with the spatial and temporal structure of the quantum wave.
+
+When $\mathcal E\simeq m_0c^2$ and the temporal curvature is negligible, the second term reduces to $-\nabla U_Q$, with the usual nonrelativistic quantum potential
+
+$$
+U_Q=-\frac{\hbar^2}{2m_0}\frac{\nabla^2R}{R}.
+$$
+
+This recovers the quantum Hamilton–Jacobi (Madelung) form of Schrödinger mechanics. At relativistic energies, the time curvature participates alongside spatial curvature.
+
+## From the wave to plasma dynamics
+
+In the normalized positive-density regime, the wave can be used as a distributed source of charge and current:
+
+$$
+\rho_q=q\widetilde\rho,
+\qquad \mathbf j_q=q\widetilde\rho\mathbf v_\psi.
+$$
+
+These quantities satisfy charge conservation. A self-consistent field formulation would use the Lorenz-gauge Maxwell potential equations $\mathord{\Large\Box}\phi=-\rho_q/\epsilon_0$ and $\mathord{\Large\Box}\mathbf A=-\mu_0\mathbf j_q$, together with appropriate initial fields and laser boundary conditions. Here $\epsilon_0$ and $\mu_0$ are the vacuum permittivity and permeability.
+
+The article proposes particle-like observables by averaging over space with the normalized density:
+
+$$
+\mathbf v_P=\int\widetilde\rho\,\mathbf v_\psi\,dV,
+\qquad
+\mathbf p_P=\int\widetilde\rho\,\boldsymbol{\Pi}\,dV.
+$$
+
+Similarly, $m_P=\int\widetilde\rho\,\gamma_\psi m_0\,dV$. These are gauge-invariant averages defined by the manuscript. They recover the expected particle quantities for a localized wave in the classical limit; in general the wave has internal structure, so the averages need not obey all point-particle relations.
+
+Energy exchange is governed by Poynting's theorem:
+
+$$
+\frac{dU_{\mathrm{EM}}}{dt}
+=-\int\mathbf j_q\cdot\mathbf E\,dV
+-\oint_{\partial V}\mathbf S_{\mathrm{EM}}\cdot d\mathbf a,
+\qquad
+\mathbf S_{\mathrm{EM}}=\frac{\mathbf E\times\mathbf B}{\mu_0}.
+$$
+
+The electromagnetic field loses energy when it does work on the particle, and energy can enter or leave the boundary. In Section V the manuscript combines this balance with the quantum-corrected force to obtain a conserved total-energy combination when there is no net outward electromagnetic energy flux. This supplies an important consistency test for a future coupled numerical solver. A laser-driven open system must retain the boundary flux rather than assuming energy conservation inside an arbitrary volume.
+
+## Why is the second time derivative there?
+
+For a free, slowly shifted wave with $\widetilde m\simeq m_0$, the equation becomes
+
+$$
+\partial_t\psi=\frac{i\hbar}{2m_0}
+\left(\nabla^2\psi-\frac{1}{c^2}\partial_t^2\psi\right).
+$$
+
+The additional time derivative is precisely what retains the two relativistic branches. At zero momentum, their angular-frequency separation is
+
+$$
+\Omega=\frac{2m_0c^2}{\hbar}.
+$$
+
+For an electron, $m_0c^2\simeq511\,\mathrm{keV}$, so $\Omega\simeq1.55\times10^{21}\,\mathrm{rad\,s^{-1}}$. The separation corresponds to twice the rest energy. In the paper, an analogy with the electromagnetic response of a material with complex conductivity relates the second-order spacetime operator to a phase lag between a driving wave and the response. The same characteristic frequency appears in that analogy (Section VI).
+
+**The interpretation proposed in the manuscript:** the time-domain structure may be viewed in terms of particle–antiparticle creation and annihilation at the pair rest-energy scale. This is a physical interpretation of an operator analogy, not a calculation of real pair-production rates or an experimentally established delay. The present classical-field, single-particle scalar equation does not by itself calculate quantum-electrodynamic pair creation.
+
+## A worked undergraduate example
+
+Suppose the electromagnetic potentials vanish and the wave amplitude is constant. For a positive-energy plane wave with mechanical momentum $p=m_0c/2$, the curvature term is zero. The energy factor and wave velocity are
+
+$$
+\frac{\mathcal E}{m_0c^2}=\sqrt{1+\frac14}
+=\frac{\sqrt5}{2}\simeq1.118,
+\qquad
+\frac{v_\psi}{c}=\frac{1/2}{\sqrt{5}/2}
+=\frac1{\sqrt5}\simeq0.447.
+$$
+
+The rest-energy-shifted wave frequency is $\hbar\omega=(\mathcal E-m_0c^2)\simeq0.118m_0c^2$. The unnormalized conserved density is proportional to $1.118R^2$. A spatially uniform plane wave cannot be normalized over all of infinite space; in a finite periodic box the normalization constant makes the integrated density one. This elementary example shows both the familiar classical speed and the local energy weighting. It is an analytical illustration, not a reported laser simulation.
+
+## What this opens up
+
+The manuscript provides a mathematical framework for studying individual relativistic scalar waves in classical laser–plasma fields. Its central ingredients — the exact rest-energy shift, the conserved current, local dispersion relation and quantum-curvature contribution to the Lorentz force — give a concrete route from wave mechanics to fluid-like variables that might be used in numerical plasma models.
+
+The next steps include establishing where the local positive-energy assumption is preserved during time-dependent interactions, testing the formulation in self-consistent Maxwell–KG calculations, assessing the current near nodes and branch boundaries, and determining when spin, collisions and genuine quantum-field effects must be included. These are research questions, not results already demonstrated by the manuscript.
+
+::: {.paper-meta}
+**Original manuscript:** P.-A. Gourdain, *Collisionless laser-plasma interactions using the Klein-Gordon equation*. Unpublished; formal publication reference forthcoming. This educational feature follows Sections II–VI and Appendices C and E. The dispersion figure and worked example are original analytical teaching illustrations derived from the free-particle limit; no unpublished manuscript PDF or experimental data are distributed.
+:::
+
+[← Fundamental Theoretical Physics](research-fundamental-theoretical-physics.qmd)

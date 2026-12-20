@@ -20,6 +20,18 @@ Fundamental theoretical physics seeks to understand the principles governing mat
 
 Fundamental physical mechanisms · mathematical modeling · relativistic wave physics · conservation laws
 
+## Relativistic quantum mechanics in laser–plasma interactions
+
+::: {.research-paper-link}
+[**When quantum waves meet relativistic plasmas**](research-klein-gordon-laser-plasma.qmd)
+
+*Research in progress · Unpublished manuscript*
+
+Can a relativistic scalar wave equation bridge the gap between quantum mechanics and collisionless plasma dynamics? Explore the variable-mass Klein–Gordon equation, its conserved energy-weighted density, and the quantum correction to the Lorentz force through an introductory editorial, a mathematical derivation, and a worked undergraduate example.
+
+[Read the research feature →](research-klein-gordon-laser-plasma.qmd)
+:::
+
 ## Selected papers
 
 ::: {.research-paper-link}
