@@ -2,6 +2,10 @@
 
 A Quarto website that can be maintained directly in the GitHub browser editor. The main branch stores source only; GitHub Actions renders and deploys the generated website.
 
+## Project continuity
+
+Before changing the website, read [AGENTS.md](AGENTS.md) for project conventions and [PROJECT_LOG.md](PROJECT_LOG.md) for the latest handover. Update the log after substantive work. These are contributor documents, not website pages.
+
 ## Enable publishing (one time)
 
 In GitHub, go to **Settings → Pages**. Under **Build and deployment → Source**, select **GitHub Actions**. If the Pages option is unavailable for a private repository, use a plan supporting private source repositories, or change visibility yourself only after reviewing all content. A published Pages website is normally public even if source is private.

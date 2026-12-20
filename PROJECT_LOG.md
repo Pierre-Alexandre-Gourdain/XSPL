@@ -1,0 +1,35 @@
+# XSPL — development and handover log
+
+Append an entry for each substantive work session. This is a project record, not a chat transcript. Use local calendar dates when known; record UTC for GitHub run timestamps if needed. Include status and precise next steps. Keep earlier entries intact.
+
+## 2026-12-19 — Initial site and first successful deployment
+
+**Goal:** Create a low-maintenance scientific research magazine for the eXtreme State Physics Laboratory, using Quarto entirely through GitHub.
+
+**Work completed**
+- Created the initial Quarto website in the XSPL repository with the navy/ivory/copper editorial layout, navigation, research, publications, software, people and teaching pages.
+- Configured Quarto-generated article listings, MathJax, shared CSS, search, and a reusable paper template.
+- Added three starter summaries linked to their original publications: fast-electron transport in a magnetized imploding plasma (DOI 10.1098/rsta.2020.0052); compact current-adding transmission lines (DOI 10.1103/PhysRevAccelBeams.23.030401); megagauss field generation (DOI 10.1063/1.5041946). The text is based on publicly available publication records/abstracts, not a full technical review.
+- Generated original illustrative analytical field graphics, explicitly not experimental or numerical simulation data.
+- Added the GitHub Actions Quarto-to-GitHub-Pages workflow. Initial source commit: [bb78a29](https://github.com/Pierre-Alexandre-Gourdain/XSPL/commit/bb78a2905210374a22319647e40bd857d7f5242c).
+- The owner activated Pages and manually ran the workflow. Initial attempts built successfully but deployment failed before Pages was enabled; final manual run built and deployed successfully: [run 50558498102](https://github.com/Pierre-Alexandre-Gourdain/XSPL/actions/runs/50558498102), for [commit 4d027e9](https://github.com/Pierre-Alexandre-Gourdain/XSPL/commit/4d027e914fc72b1943a1ec203a12da7822f2fa12). The successful run occurred on 2026-12-20 UTC (2026-12-19 US Eastern).
+- Published URL: https://pierre-alexandre-gourdain.github.io/XSPL/. The owner opened the site and reported that it looked good.
+
+**Decisions**
+- Use GitHub as the source of truth and GitHub Actions to compile, rather than require a local installation or a database.
+- Present research as accessible scientific summaries rather than a CV-style list.
+- Keep the existing aesthetic; supplement initial illustrations with approved laboratory figures over time.
+- The owner reviews scientific summaries before publication.
+
+**Known limitations and next steps**
+- Starter summaries and figures still need full scientific review and replacement with approved lab imagery when available.
+- The site is a selected collection, not a complete bibliography or personnel roster.
+- The first deployment was verified successful, and the owner viewed the site. Detailed independent visual, accessibility and mobile QA has not yet been recorded.
+- Next: select an actual paper with the owner, prepare its full reviewed summary and figure(s), publish it using `templates/paper.qmd`, and verify the homepage and publications listing update. Gradually improve the publication archive and laboratory content.
+
+## 2026-12-19 — Durable handover
+
+**Work:** Added AGENTS.md and this development log. Linked both from README.md so a new chat or contributor has a reliable starting point.
+
+**Next session:** Read these files and inspect the current repository and Actions runs. Continue from the published revision, not from a prior conversation. The handover-only commit does not intentionally modify the website content or design; verify its workflow if it triggers a deployment.
+
