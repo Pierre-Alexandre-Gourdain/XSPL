@@ -96,3 +96,8 @@ Added six course overview pages and undergraduate/graduate course cards to teach
 ## 2026-12-19 — AI education framework
 
 Adapted owner-provided AI_concept_maps_extended(2).pdf (21 pages, ten maps) into an editorial landing page and three chapters. Preserved all ten topics, selected reading references, and caveats about proposed pedagogy. Added an adapted overview Mermaid diagram and textual relationship summaries; these are not exact reproductions of the original maps. Linked from teaching.qmd. Previous teaching portfolio deployment succeeded at 22122af21d68fb61d484165f68c1e6b7f5e204ca. New branch ai-teaching-framework; build/render not verified. Next: owner review, verify diagrams and references, merge and deploy. Original PDF not uploaded.
+
+
+### Concept map revision
+
+Added seven labeled vector concept maps with matching standalone TikZ sources under assets/education. Replaced overview Mermaid with SVG and embedded six chapter figures at corresponding headings. SVGs and TikZ are parallel representations of the source map data, not compiled TikZ output. Build, TikZ compilation and visual inspection pending. PR #3 remains draft, as requested before publication.
