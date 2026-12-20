@@ -7,7 +7,8 @@
 3. [RESEARCH_FRAMEWORK.md](RESEARCH_FRAMEWORK.md) — approved five-area research taxonomy and owner-confirmed decisions.
 4. [EDUCATION_FRAMEWORK.md](EDUCATION_FRAMEWORK.md) — approved Teaching structure and Outreach decisions.
 5. [PROJECT_LOG.md](PROJECT_LOG.md) — current checkpoint, decisions, known issues and next steps.
-6. [README.md](README.md) — implementation and publishing instructions.
+6. [RESEARCH_COVER_PROVENANCE.md](RESEARCH_COVER_PROVENANCE.md) — source figures, image status and editorial treatment.
+7. [README.md](README.md) — implementation and publishing instructions.
 
 **Current review checkpoint (2026-12-19):** [Draft pull request #1](https://github.com/Pierre-Alexandre-Gourdain/XSPL/pull/1) contains the working bibliography (238 ORCID records, 184 provisional canonical entries), source audit, research-area tags and suggested papers for cover-figure review. Review the branch's bibliography/REVIEW.md and PROJECT_LOG.md before continuing bibliography work. Keep it out of the live website until the owner approves the classifications.
 

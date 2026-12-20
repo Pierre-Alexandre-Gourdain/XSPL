@@ -9,6 +9,11 @@ toc: false
 Fusion science connects the behavior of confined plasmas with the broader challenge of understanding fusion-relevant environments. The interplay between confinement, energy and particle transport, and diagnostic measurements is central to this field.
 :::
 
+
+```{=html}
+<figure class="research-hero-figure"><img src="assets/research/high-beta.webp" alt="Two stylized cross-sections of toroidal magnetic flux surfaces, illustrating different shifts of the magnetic axis" width="1500" height="1000"><figcaption>AI-assisted editorial interpretation of the distinct tokamak equilibria in Figure 1(a) of Gourdain et al. The contours have been stylized: they evoke the contrast in magnetic-axis shift, but are not reconstructed equilibria or evidence of instability. <a href="https://doi.org/10.1103/PhysRevLett.97.055003">Original figure and paper</a>.</figcaption></figure>
+```
+
 ## Scientific questions
 
 - Which physical mechanisms govern energy and particle confinement?
@@ -18,5 +23,25 @@ Fusion science connects the behavior of confined plasmas with the broader challe
 ## Research themes
 
 Fusion plasmas · confinement · energy and particle transport · plasma diagnostics · reflectometry
+
+## Selected papers
+
+::: {.research-paper-link}
+[Stability of Highly Shifted Equilibria in a Large-Aspect-Ratio Tokamak](https://doi.org/10.1103/PhysRevLett.97.055003)
+
+Physical Review Letters 97, 055003 (2006)
+:::
+
+::: {.research-paper-link}
+[Axial magnetic field injection in magnetized liner inertial fusion](https://doi.org/10.1063/1.4986640)
+
+Physics of Plasmas 24, 102712 (2017)
+:::
+
+::: {.research-paper-link}
+[Origins and effects of mix on magnetized liner inertial fusion target performance](https://doi.org/10.1063/1.5064548)
+
+Physics of Plasmas (2019)
+:::
 
 [Browse the publication archive →](publications.qmd)

@@ -5,42 +5,105 @@ page-layout: full
 toc: false
 ---
 
-::: {.lead}
-We investigate the behavior of matter and fields under extreme conditions, combining experiment, theory and computation. Our research spans five complementary areas, from laboratory models of astrophysical phenomena to the fundamental equations of physics.
+::: {.lead .research-lead}
+We investigate matter and fields under extreme conditions, bringing experiment, theory and computation together. Explore five scientific directions, each grounded in the literature.
 :::
 
-:::: {.research-area-grid}
+:::::: {.research-area-grid}
+::::: {.research-area-card .has-cover}
+```{=html}
+<a class="research-card-media" href="research-laboratory-astrophysics.html" aria-label="Explore Laboratory Astrophysics"><img src="assets/research/hall-effect.webp" alt="Editorial interpretation of a jet and its surrounding plasma with curved streamlines" width="1500" height="1000"></a>
+```
 
-::: {.research-area-card}
+:::: {.research-card-copy}
 ## [Laboratory Astrophysics](research-laboratory-astrophysics.qmd)
 
-Matter and plasmas under extreme conditions, and laboratory models of astrophysical phenomena.
+**The physics of cosmic environments in the laboratory**
+
+Magnetized jets, warm dense matter and strongly driven plasmas connect high-energy-density experiments to the physics of astrophysical environments.
+
+::: {.research-focus}
+Hall effects in plasma jets · Extreme states of matter
 :::
 
-::: {.research-area-card}
+[Explore area →](research-laboratory-astrophysics.qmd)
+::::
+:::::
+
+::::: {.research-area-card}
+
+:::: {.research-card-copy}
 ## [Magnetized Plasma Dynamics](research-magnetized-plasma-dynamics.qmd)
 
-The structure, stability and evolution of plasmas in magnetic fields.
+**How do flows, currents and fields organize themselves?**
+
+Explore the stability of current-carrying plasmas and the interplay of magnetic forces, flow, kinetic effects and nonlinear evolution.
+
+::: {.research-focus}
+Kink instabilities · Extended magnetohydrodynamics
 :::
 
-::: {.research-area-card}
+[Explore area →](research-magnetized-plasma-dynamics.qmd)
+::::
+:::::
+
+::::: {.research-area-card .has-cover}
+```{=html}
+<a class="research-card-media" href="research-fusion-science.html" aria-label="Explore Fusion Science"><img src="assets/research/high-beta.webp" alt="Two stylized cross-sections of toroidal magnetic flux surfaces, illustrating different shifts of the magnetic axis" width="1500" height="1000"></a>
+```
+
+:::: {.research-card-copy}
 ## [Fusion Science](research-fusion-science.qmd)
 
-Plasma confinement, transport and diagnostics for fusion-relevant conditions.
+**Confining, compressing and diagnosing plasmas**
+
+From high-pressure tokamak equilibria to magnetized liner inertial fusion, understand how magnetic fields affect confinement, compression and transport.
+
+::: {.research-focus}
+High-beta equilibria · MagLIF on Z
 :::
 
-::: {.research-area-card}
+[Explore area →](research-fusion-science.qmd)
+::::
+:::::
+
+::::: {.research-area-card}
+
+:::: {.research-card-copy}
 ## [Computational Physics](research-computational-physics.qmd)
 
-Numerical methods and computational models for challenging multiscale physics.
+**Making complex physics mathematically computable**
+
+Develop and verify numerical methods for coupled, multiscale systems, from flexible discretizations to electromagnetic and plasma simulations.
+
+::: {.research-focus}
+Nodal radial basis functions · Numerical equilibria
 :::
 
-::: {.research-area-card}
+[Explore area →](research-computational-physics.qmd)
+::::
+:::::
+
+::::: {.research-area-card}
+
+:::: {.research-card-copy}
 ## [Fundamental Theoretical Physics](research-fundamental-theoretical-physics.qmd)
 
-Mathematical models and physical principles underlying the behavior of matter and fields.
+**From mathematical structure to physical mechanisms**
+
+Investigate the foundations of matter and fields, from collective behavior in classical particle models to relativistic wave equations.
+
+::: {.research-focus}
+Spherical lattices · Relativistic wave physics
 :::
 
+[Explore area →](research-fundamental-theoretical-physics.qmd)
 ::::
+:::::
+::::::
+
+::: {.research-caption-note}
+Cover imagery is an AI-assisted editorial interpretation of figures from scientific papers; Source papers are linked from the corresponding research areas.
+:::
 
 [Browse selected publications →](publications.qmd)

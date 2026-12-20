@@ -56,3 +56,11 @@ Prefer the ORCID and DOI as identity and work-level identifiers; verify each pub
 - 2026-12-19: owner confirmed Magnetized Plasma Dynamics remains a standalone research area.
 
 - 2026-12-19: owner approved all five research areas; publish the taxonomy and its introductory pages. Paper-derived visual identity and reviewed project/publication mapping remain the next content milestones.
+
+## Flagship selections and cover pipeline
+
+- **Laboratory Astrophysics:** owner-selected Hall-effect PRL, DOI [10.1103/PhysRevLett.110.015002](https://doi.org/10.1103/PhysRevLett.110.015002). Its Fig. 4(a) is the reference for the approved editorial jet cover.
+- **Fusion Science:** owner-selected high-beta PRL, DOI [10.1103/PhysRevLett.97.055003](https://doi.org/10.1103/PhysRevLett.97.055003), plus magnetized liner fusion on Z. The high-beta Fig. 1(a) is the reference for the approved editorial cover. The 2017 axial-field injection and 2019 mix studies are both relevant linked papers; the precise MagLIF flagship is still to be confirmed.
+- **Other areas:** the radial-foil instability paper (2012), nodal radial basis function paper (2023) and spherical-lattice paper (2025) are proposed cover sources; verify the actual visuals and owner approval before displaying them. Area pages link selected relevant literature rather than claiming a definitive bibliography or publishing unreviewed article summaries.
+
+See [RESEARCH_COVER_PROVENANCE.md](RESEARCH_COVER_PROVENANCE.md) for the source and status of each cover.

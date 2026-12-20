@@ -9,6 +9,7 @@ toc: false
 Fundamental theoretical physics seeks to understand the principles governing matter, fields and their interactions. The emphasis is on the mathematical structure of physical theories, the assumptions they require, and the consequences that can be investigated through analysis or computation.
 :::
 
+
 ## Scientific questions
 
 - What physical principles and mathematical structures govern the coupled dynamics of matter and fields?
@@ -18,5 +19,19 @@ Fundamental theoretical physics seeks to understand the principles governing mat
 ## Research themes
 
 Fundamental physical mechanisms · mathematical modeling · relativistic wave physics · conservation laws
+
+## Selected papers
+
+::: {.research-paper-link}
+[Particle acceleration during classical phase transitions on a spherical lattice](https://doi.org/10.1088/1361-648X/adc0d7)
+
+Journal of Physics: Condensed Matter 37, 195401 (2025)
+:::
+
+::: {.research-paper-link}
+[The Klein-Gordon equation with relativistic mass: a relativistic Schrödinger equation](https://arxiv.org/abs/2501.07798)
+
+arXiv:2501.07798 (2025 preprint)
+:::
 
 [Browse the publication archive →](publications.qmd)

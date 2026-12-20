@@ -9,6 +9,7 @@ toc: false
 Magnetic fields can profoundly influence the collective behavior of plasmas. This research area focuses on the dynamics of magnetized plasmas themselves, from the evolution of flows and currents to the interaction between plasma motion and magnetic structure.
 :::
 
+
 ## Scientific questions
 
 - What determines the stability of a magnetized plasma?
@@ -18,5 +19,19 @@ Magnetic fields can profoundly influence the collective behavior of plasmas. Thi
 ## Research themes
 
 Magnetohydrodynamics · plasma instabilities · reconnection · magnetized flows · jets · vortex dynamics
+
+## Selected papers
+
+::: {.research-paper-link}
+[Magnetohydrodynamic instabilities in radial foil configurations](https://doi.org/10.1063/1.3677887)
+
+Physics of Plasmas 19, 022701 (2012)
+:::
+
+::: {.research-paper-link}
+[Ponderomotive electron physics captured in a single-fluid extended magnetohydrodynamics model](https://doi.org/10.1063/5.0265951)
+
+Physics of Plasmas (2025)
+:::
 
 [Browse the publication archive →](publications.qmd)

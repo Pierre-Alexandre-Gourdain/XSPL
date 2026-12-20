@@ -9,6 +9,11 @@ toc: false
 Laboratory astrophysics brings the physics of extreme environments into the laboratory. By connecting high-energy-density experiments, theory and computation, we can investigate physical processes that are difficult to isolate in astronomical observations.
 :::
 
+
+```{=html}
+<figure class="research-hero-figure"><img src="assets/research/hall-effect.webp" alt="Editorial interpretation of a jet and its surrounding plasma with curved streamlines" width="1500" height="1000"><figcaption>AI-assisted editorial interpretation of the density and flow structure in Figure 4(a) of Gourdain and Seyler’s Hall-effect jet study. The colors, aspect ratio and geometry have been stylized; this is not simulation data. <a href="https://arxiv.org/abs/1301.0662">Original figure and paper</a>.</figcaption></figure>
+```
+
 ## Scientific questions
 
 - How do intense compression and magnetic fields change the behavior of matter and plasmas?
@@ -18,5 +23,25 @@ Laboratory astrophysics brings the physics of extreme environments into the labo
 ## Research themes
 
 High-energy-density physics · warm dense matter · compression · magnetized matter · transport · laboratory astrophysical models
+
+## Selected papers
+
+::: {.research-paper-link}
+[Impact of the Hall effect on high-energy-density plasma jets](https://doi.org/10.1103/PhysRevLett.110.015002)
+
+Physical Review Letters 110, 015002 (2013)
+:::
+
+::: {.research-paper-link}
+[Radial-to-axial flows in a scaled pulsed-power scheme for producing outflows resembling YSO jets](https://doi.org/10.1017/S002237782400134X)
+
+Journal of Plasma Physics 90, 915900601 (2024)
+:::
+
+::: {.research-paper-link}
+[Generation of strong fields with subcritical density plasmas to study the phase transitions of magnetized warm dense matter](https://doi.org/10.1063/5.0198340)
+
+Physics of Plasmas 32, 042511 (2025)
+:::
 
 [Browse the publication archive →](publications.qmd)

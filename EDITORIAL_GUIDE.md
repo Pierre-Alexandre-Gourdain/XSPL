@@ -73,6 +73,8 @@ Aim for one strong visual at the top and additional meaningful illustrations as 
 
 The two may originate from the same dataset. When both are useful, display the editorial visual prominently as an entry point and the complete scientific figure beside the discussion of the corresponding result. A striking editorial image is not a substitute for an intact scientific figure.
 
+**AI-assisted editorial covers (owner-confirmed):** A restrained artistic interpretation of an actual research figure is acceptable for the bird’s-eye view. Keep the underlying scientific structure recognizable; use the AI chiefly for composition, color and visual unity. Do not ask it to fabricate quantitative curves, new structures or scientific conclusions. An AI-rendered image is not a faithful replot, even if based on a real figure: caption it explicitly as editorial art, identify any material geometry or color changes, and link the unmodified source. Review actual new images with the owner before using them. When fidelity is critical, use original verified numerical data instead.
+
 **Core rule:** Never allow attractive imagery to be mistaken for quantitative or experimental evidence.
 
 ## 6. Mathematics must convey insight
