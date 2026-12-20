@@ -78,7 +78,7 @@ Maintain two complementary forms of organization.
 
 - **Research programs** explain long-running scientific questions and link together papers, experiments, computational developments, models and open problems.
 - **Publications** present individual contributions, linked to their original records (journal, preprint, thesis, technical report, etc.), with topic and publication metadata.
-- Provisional topics for future organization include magnetized plasmas, warm dense matter, laboratory astrophysics, fusion science, computational physics and fundamental theoretical physics. Confirm the actual taxonomy with the owner; do not imply active laboratory programs without evidence and approval.
+- Follow [RESEARCH_FRAMEWORK.md](RESEARCH_FRAMEWORK.md) for the working scientific taxonomy and confirmed classification decisions. Extreme States of Matter is not a separate research area: its former scope is merged into Laboratory Astrophysics. Confirm the remaining taxonomy with the owner; do not imply active laboratory programs without evidence and approval.
 - Separate the chronological, searchable publication archive from selected featured stories. Promote a story for its scientific relevance or value to readers, not merely recency. The current automatic homepage listing is a useful default; change the technical implementation only when requested.
 
 ## 8. Visual identity and layout

@@ -41,3 +41,7 @@ Added START_HERE.md in the root and linked it prominently from README.md. AGENTS
 ## 2026-12-19 — Editorial principles approved
 
 The owner agreed to the proposed editorial guide: three levels of scientific reading, narrative rooted in research questions, authentic scientific imagery and evidence, equations that convey insight, distinct research programs and publications, consistent editorial style, and scientific review before publishing. Added EDITORIAL_GUIDE.md and linked it from START_HERE.md, AGENTS.md and README.md. No website content or visual design was changed. Next: use the guide to review and prepare the first full paper summary with approved figures.
+
+## 2026-12-19 — Working research taxonomy
+
+The owner confirmed the merger of Extreme States of Matter into Laboratory Astrophysics rather than keeping a separate research area. Added RESEARCH_FRAMEWORK.md to capture the working five-area proposal, distinguishing confirmed decisions from outstanding taxonomy choices. Updated guide links. No live research pages or publication classifications changed yet; finalize the complete taxonomy with the owner first.

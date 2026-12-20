@@ -1,6 +1,6 @@
 # XSPL — project guide for contributors and AI assistants
 
-This file is the durable project context. Read it together with [EDITORIAL_GUIDE.md](EDITORIAL_GUIDE.md), [PROJECT_LOG.md](PROJECT_LOG.md) and [README.md](README.md) before changing the site. The repository, not a previous conversation or its memory, is the source of truth.
+This file is the durable project context. Read it together with [EDITORIAL_GUIDE.md](EDITORIAL_GUIDE.md), [RESEARCH_FRAMEWORK.md](RESEARCH_FRAMEWORK.md), [PROJECT_LOG.md](PROJECT_LOG.md) and [README.md](README.md) before changing the site. The repository, not a previous conversation or its memory, is the source of truth.
 
 ## Identity and purpose
 
