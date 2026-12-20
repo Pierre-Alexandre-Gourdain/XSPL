@@ -40,7 +40,7 @@ Physical Review Letters 97, 055003 (2006)
 Physics of Plasmas (2019)
 :::
 
-## arXiv research collection — primary area
+## Research articles
 
 - [Making faint magnetic signatures visible with light](papers/faraday-shaped-beams/index.qmd)
 - [When electron inertia changes laser absorption](papers/electron-inertia-absorption/index.qmd)

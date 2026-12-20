@@ -27,7 +27,7 @@ primary-research-area: Computational Physics
 
 **Journal publication:** P.-A. Gourdain and A. Bachmann, “Neural Network Reconstruction of the Electron Density of High Energy Density Plasmas From Under-Resolved Interferograms,” *IEEE Transactions on Plasma Science* (2024). [DOI: 10.1109/TPS.2024.3519032](https://doi.org/10.1109/TPS.2024.3519032).
 
-[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193).
 :::
 
 ::: {.lead}
@@ -58,5 +58,5 @@ The paper studies noise, undersampling and two-dimensional phase reconstruction.
 - [arXiv PDF](https://arxiv.org/pdf/2210.10541)
 - [Journal version](https://doi.org/10.1109/TPS.2024.3519032)
 
-Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+This feature draws on the arXiv manuscript; consult the journal version for the final published text.
 

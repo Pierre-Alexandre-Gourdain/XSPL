@@ -36,7 +36,7 @@ Journal of Plasma Physics 90, 915900601 (2024)
 
 
 
-## arXiv research collection — primary area
+## Research articles
 
 - [Opening an optical window into magnetized warm dense matter](papers/magnetized-wdm-subcritical/index.qmd)
 - [Can magnetic pressure create warm dense matter?](papers/magnetic-anvil-cell/index.qmd)

@@ -27,7 +27,7 @@ primary-research-area: Fusion Science
 
 **Journal publication:** P.-A. Gourdain, I. N. Erez, M. E. Evans, H. R. Hasson, J. Nagasako, J. R. Young and I. West-Abdallah, “True optical spatial derivatives for plasma density measurements,” *Optics Continuum* (2023). [DOI: 10.1364/OPTCON.481196](https://doi.org/10.1364/OPTCON.481196).
 
-[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193).
 :::
 
 ::: {.lead}
@@ -58,5 +58,5 @@ For weakly refracting plasma, the optical phase shift is proportional to the lin
 - [arXiv PDF](https://arxiv.org/pdf/2211.03141)
 - [Journal version](https://doi.org/10.1364/OPTCON.481196)
 
-Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+This feature draws on the arXiv manuscript; consult the journal version for the final published text.
 

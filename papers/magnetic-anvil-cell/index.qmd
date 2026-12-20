@@ -27,7 +27,7 @@ primary-research-area: Laboratory Astrophysics
 
 **Journal publication:** P.-A. Gourdain, A. B. Sefkow and C. E. Seyler, “The generation of warm dense matter using a magnetic anvil cell,” *IEEE Transactions on Plasma Science* (2018). [DOI: 10.1109/TPS.2018.2867361](https://doi.org/10.1109/TPS.2018.2867361).
 
-[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193).
 :::
 
 ::: {.lead}
@@ -58,5 +58,5 @@ Producing warm dense matter requires identifying both density and temperature, a
 - [arXiv PDF](https://arxiv.org/pdf/1802.05561)
 - [Journal version](https://doi.org/10.1109/TPS.2018.2867361)
 
-Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+This feature draws on the arXiv manuscript; consult the journal version for the final published text.
 

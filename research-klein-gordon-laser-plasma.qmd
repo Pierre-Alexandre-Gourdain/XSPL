@@ -16,7 +16,7 @@ page-layout: article
 
 Based on *Collisionless laser-plasma interactions using the Klein-Gordon equation*, by P.-A. Gourdain, Department of Physics and Astronomy and Laboratory for Laser Energetics, University of Rochester.
 
-The publication reference will be added when available. This feature explains the theoretical model and its proposed interpretation; it does not report experimental validation.
+This theoretical study develops a proposed interpretation of relativistic wave mechanics; it does not report experimental validation.
 :::
 
 ::: {.lead}

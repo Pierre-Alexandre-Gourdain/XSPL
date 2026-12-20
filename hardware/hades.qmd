@@ -33,7 +33,7 @@ The 2017 preprint describes a linear transformer driver (LTD) system assembled f
 
 Modularity separates the overall research concept from a single fixed experimental configuration. Diagnostic access matters because time-resolved optical and X-ray observations can complement electrical measurements. The original paper describes the intended platform geometry and gives a numerical circuit study; consult its [design figures and discussion](https://arxiv.org/abs/1705.04411) for the historical record.
 
-**The distinction is important:** the original article predates the completed construction. As of December 2026, the owner confirms that HADES has been built and is undergoing testing. No commissioning waveform, achieved current, experimental repetition rate or validated performance data have been supplied for this feature.
+HADES has progressed from design to construction and is undergoing testing as of December 2026. Its performance remains to be established by commissioning measurements.
 
 ## The physics: fields, forces and energy conservation
 
@@ -66,8 +66,8 @@ There is therefore a difference between three stages of evidence:
 | Stage | What it establishes | HADES status |
 |---|---|---|
 | Design and modeling | A documented proposed architecture and predicted behavior | Described in the 2017 preprint |
-| Construction | A physical research instrument has been assembled | Complete, as confirmed by XSPL |
-| Testing and experimental validation | Measured behavior, reproducibility and diagnostic performance | Underway; results not yet reported here |
+| Construction | A physical research instrument has been assembled | Complete |
+| Testing and experimental validation | Measured behavior, reproducibility and diagnostic performance | Underway |
 
 A successful test program can constrain how faithfully a model describes the physical facility. Until measured results are available, simulated quantities remain predictions.
 
