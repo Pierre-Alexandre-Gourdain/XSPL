@@ -16,6 +16,15 @@ Experimental platforms and scientific instrumentation complement numerical model
 - M. Evans, J. R. Young, A. Bachmann, R. Shapovalov and P.-A. Gourdain, “LASSIE: A Low Amperage System for Small Implosion Experiments,” *IEEE Transactions on Plasma Science*, vol. 52, no. 2 (2024).
 - [Original publication](https://doi.org/10.1109/TPS.2024.3363638)
 
+### HADES
+
+**High Amperage Driver for Extreme States**
+
+Proposed experimental platform; design described in the 2017 preprint.
+
+- P.-A. Gourdain, M. Evans, B. Foy, D. Mager, R. McBride and R. Spielman, “HADES: a High Amperage Driver for Extreme States,” arXiv:1705.04411 (2017).
+- [Original preprint](https://arxiv.org/abs/1705.04411)
+
 ## Related resources
 
 - [Laboratory Astrophysics](research-laboratory-astrophysics.qmd)
