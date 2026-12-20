@@ -57,3 +57,7 @@ The owner confirmed that the best data from the papers will be used to create th
 ## 2026-12-19 — Editorial vs scientific figure standard confirmed
 
 The owner confirmed that editorial figures should be catchy, whereas scientific figures must retain their full scientific content. Expanded the guide with separate criteria for both figure types, preserving evidence, quantitative context, units, scales, limitations and provenance. No site imagery changed.
+
+## 2026-12-19 — Teaching approved; Mathletes in Outreach
+
+The owner approved the four Teaching categories: Academic Courses, Computational Physics Resources, Research Training, and Physics Education in the Era of AI. The high-school program Mathletes belongs under a separate Outreach section, not Teaching. Updated teaching.qmd, added outreach.qmd and a navigation link, and kept the approved visual palette. Added EDUCATION_FRAMEWORK.md and cross-links so future agents preserve this distinction. Specific course names/materials and Mathletes activities, eligibility, dates and other details remain to be confirmed. Other Outreach categories remain proposals; no event or enrollment claims were added. Check the Quarto workflow and rendered pages after this commit.

@@ -4,7 +4,7 @@ A Quarto website that can be maintained directly in the GitHub browser editor. T
 
 ## Project continuity
 
-**[START HERE — new contributors and AI assistants](START_HERE.md).** Before changing the website, read [AGENTS.md](AGENTS.md) for project conventions, [EDITORIAL_GUIDE.md](EDITORIAL_GUIDE.md) for writing and design standards, [RESEARCH_FRAMEWORK.md](RESEARCH_FRAMEWORK.md) for the research taxonomy, and [PROJECT_LOG.md](PROJECT_LOG.md) for the latest handover. Update the log after substantive work. These are contributor documents, not website pages.
+**[START HERE — new contributors and AI assistants](START_HERE.md).** Before changing the website, read [AGENTS.md](AGENTS.md) for project conventions, [EDITORIAL_GUIDE.md](EDITORIAL_GUIDE.md) for writing and design standards, [RESEARCH_FRAMEWORK.md](RESEARCH_FRAMEWORK.md) for the research taxonomy, [EDUCATION_FRAMEWORK.md](EDUCATION_FRAMEWORK.md) for teaching and outreach, and [PROJECT_LOG.md](PROJECT_LOG.md) for the latest handover. Update the log after substantive work. These are contributor documents, not website pages.
 
 ## Enable publishing (one time)
 

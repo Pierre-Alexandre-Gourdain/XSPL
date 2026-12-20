@@ -1,14 +1,35 @@
 ---
 title: Teaching
+subtitle: "From the foundations of physics to independent research"
 toc: false
 ---
 
-The laboratory's research connects the foundations of electromagnetism and plasma physics with scientific computing and experimental methods.
+:::: {.education-grid}
 
-## Topics
+::: {.education-card}
+## Academic Courses
 
-- Electromagnetism and Maxwell's equations
-- Plasma physics and magnetohydrodynamics
-- Numerical methods and reproducible scientific computing
+University physics education through lecture notes, syllabi and worked examples, connecting foundational principles to contemporary research.
 
-For departmental course and program information, visit the [University of Rochester Department of Physics and Astronomy](https://www.sas.rochester.edu/pas/).
+[Department of Physics and Astronomy](https://www.sas.rochester.edu/pas/)
+:::
+
+::: {.education-card}
+## Computational Physics Resources
+
+Numerical methods, scientific computing, and reproducible approaches to modeling physical systems. Topics include electromagnetism, plasma physics and computational algorithms.
+:::
+
+::: {.education-card}
+## Research Training
+
+Developing the expertise to formulate scientific questions, derive models, conduct experiments, evaluate computational results and communicate findings.
+:::
+
+::: {.education-card}
+## Physics Education in the Era of AI
+
+Exploring how AI can amplify scientific understanding when grounded in mathematical fluency, physical intuition, critical thinking and independent reasoning.
+:::
+
+::::

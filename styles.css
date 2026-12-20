@@ -56,3 +56,14 @@ figcaption { color:var(--xspl-muted); font-size:.85rem; }
 .nav-footer { background:#102337; color:#e2e8e9; border:0; }
 .nav-footer a { color:#ffc18a; }
 @media (max-width: 800px) { .xspl-hero{min-height:470px;margin: .7rem 0 2.5rem;} .hero-copy{padding:2rem;} .hero-caption{font-size:.56rem;right:.65rem;} .direction-grid{grid-template-columns:1fr;gap:.75rem;} .section-heading{align-items:start;flex-direction:column;gap:0;} .editorial-intro {margin-bottom:2rem;} }
+
+/* Education and outreach landing pages */
+.education-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.35rem; margin:1.75rem 0 3rem; }
+.education-card { background:#fff; border:1px solid var(--xspl-rule); border-top:3px solid var(--xspl-copper); padding:1.4rem 1.45rem; }
+.education-card h2 { font-size:1.7rem; margin:.15rem 0 .75rem; }
+.education-card p { margin:.6rem 0; color:var(--xspl-muted); }
+.outreach-feature { background:var(--xspl-ink); color:#f8f6f0; padding:clamp(1.65rem,5vw,3.5rem); border-left:4px solid var(--xspl-copper); margin:2rem 0 3rem; }
+.outreach-feature .eyebrow { color:#e9b27f; }
+.outreach-feature h2 { font-size:clamp(2.3rem,5vw,3.8rem); color:#f8f6f0; margin:.55rem 0 1rem; }
+.outreach-feature p { color:#f0ede6; font-size:1.15rem; max-width:55ch; }
+@media (max-width:680px) {.education-grid {grid-template-columns:1fr;}}

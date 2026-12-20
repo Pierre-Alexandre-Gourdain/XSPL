@@ -1,0 +1,14 @@
+---
+title: Outreach
+subtitle: "Inspiring curiosity through mathematics and physics"
+toc: false
+---
+
+::: {.outreach-feature}
+<div class="eyebrow">HIGH SCHOOL PROGRAM</div>
+
+## Mathletes
+
+A mathematics program for high school students. Its focus is mathematical thinking and problem solving.
+:::
+

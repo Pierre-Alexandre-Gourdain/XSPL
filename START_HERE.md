@@ -5,8 +5,9 @@
 1. [AGENTS.md](AGENTS.md) — **required project instructions** and permanent rules. This is the authoritative guide.
 2. [EDITORIAL_GUIDE.md](EDITORIAL_GUIDE.md) — scientific writing, article structure, visual identity and editorial standards.
 3. [RESEARCH_FRAMEWORK.md](RESEARCH_FRAMEWORK.md) — working research taxonomy and owner-confirmed decisions.
-4. [PROJECT_LOG.md](PROJECT_LOG.md) — current checkpoint, decisions, known issues and next steps.
-5. [README.md](README.md) — implementation and publishing instructions.
+4. [EDUCATION_FRAMEWORK.md](EDUCATION_FRAMEWORK.md) — approved Teaching structure and Outreach decisions.
+5. [PROJECT_LOG.md](PROJECT_LOG.md) — current checkpoint, decisions, known issues and next steps.
+6. [README.md](README.md) — implementation and publishing instructions.
 
 Then inspect the latest commit on `main`, the relevant source files and latest GitHub Actions status. Do not rely on the previous chat or overwrite existing work.
 

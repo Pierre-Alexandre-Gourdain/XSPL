@@ -28,6 +28,8 @@ website:
         text: People
       - href: teaching.qmd
         text: Teaching
+      - href: outreach.qmd
+        text: Outreach
   page-footer:
     left: "XSPL · eXtreme State Physics Laboratory"
     right:
