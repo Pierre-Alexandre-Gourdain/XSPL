@@ -185,3 +185,7 @@ Rebuilt People with the faculty director, Daniel F. Mager (Senior Laboratory Eng
 ## 2026-12-20 — Site methodology
 
 Added a public Site Methodology page after Outreach explaining source-driven scientific communication, editorial versus scientific imagery, persistent AI instructions, Quarto/GitHub Pages architecture, reproducible setup and human review. Linked actual repository guides and workflow. No existing scientific content changed. Build and deployment verification pending.
+
+## 2026-12-20 — Chemistry graduate researcher
+
+Added Rahul Chourasiya to the People page as Graduate Student · Chemistry, verified against the [University of Rochester Chemistry graduate directory](https://www.sas.rochester.edu/chm/people/students/index.html), which lists him in the Gourdain Group. No portrait is present in the directory entry; use a neutral initials placeholder until a verified portrait is available. Preserved the other team cards and existing responsive grid. Prior Site Methodology deployment succeeded (run 50677645588). Verify the new deployment after the People update.
