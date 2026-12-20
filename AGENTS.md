@@ -1,6 +1,6 @@
 # XSPL — project guide for contributors and AI assistants
 
-This file is the durable project context. Read it together with [PROJECT_LOG.md](PROJECT_LOG.md) and [README.md](README.md) before changing the site. The repository, not a previous conversation or its memory, is the source of truth.
+This file is the durable project context. Read it together with [EDITORIAL_GUIDE.md](EDITORIAL_GUIDE.md), [PROJECT_LOG.md](PROJECT_LOG.md) and [README.md](README.md) before changing the site. The repository, not a previous conversation or its memory, is the source of truth.
 
 ## Identity and purpose
 
@@ -39,6 +39,8 @@ This file is the durable project context. Read it together with [PROJECT_LOG.md]
 Quarto renders to `_site/` (ignored by Git). The GitHub workflow runs on pushes to `main` or manual dispatch; GitHub Pages uses GitHub Actions as its source. Preserve this simple static architecture. Do not commit generated HTML, caches, virtual environments or unpublished files. A user can optionally preview locally with `quarto preview` or compile with `quarto render`.
 
 ## Design conventions
+
+Follow [EDITORIAL_GUIDE.md](EDITORIAL_GUIDE.md) for the approved scientific writing, scientific figures, article structure, accessibility and editorial style standards.
 
 - Maintain the approved original navy (#102337), warm ivory (#f8f6f0), and copper (#b86f3c) editorial appearance unless the user requests a redesign.
 - Use elegant serif headlines, readable sans-serif text, generous whitespace, responsive layouts, strong contrast and descriptive alternative text.

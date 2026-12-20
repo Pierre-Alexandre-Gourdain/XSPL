@@ -37,3 +37,7 @@ Append an entry for each substantive work session. This is a project record, not
 ## 2026-12-19 — Explicit agent entry point
 
 Added START_HERE.md in the root and linked it prominently from README.md. AGENTS.md remains the single authoritative project instruction file. No website content or design changed.
+
+## 2026-12-19 — Editorial principles approved
+
+The owner agreed to the proposed editorial guide: three levels of scientific reading, narrative rooted in research questions, authentic scientific imagery and evidence, equations that convey insight, distinct research programs and publications, consistent editorial style, and scientific review before publishing. Added EDITORIAL_GUIDE.md and linked it from START_HERE.md, AGENTS.md and README.md. No website content or visual design was changed. Next: use the guide to review and prepare the first full paper summary with approved figures.
