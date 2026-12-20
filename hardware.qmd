@@ -20,7 +20,7 @@ Experimental platforms and scientific instrumentation complement numerical model
 
 **High Amperage Driver for Extreme States**
 
-Proposed experimental platform; design described in the 2017 preprint.
+**Status:** Construction complete; testing is underway. The original design is described in the 2017 preprint linked below.
 
 - P.-A. Gourdain, M. Evans, B. Foy, D. Mager, R. McBride and R. Spielman, “HADES: a High Amperage Driver for Extreme States,” arXiv:1705.04411 (2017).
 - [Original preprint](https://arxiv.org/abs/1705.04411)
