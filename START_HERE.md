@@ -9,6 +9,8 @@
 5. [PROJECT_LOG.md](PROJECT_LOG.md) — current checkpoint, decisions, known issues and next steps.
 6. [README.md](README.md) — implementation and publishing instructions.
 
+**Current review checkpoint (2026-12-19):** [Draft pull request #1](https://github.com/Pierre-Alexandre-Gourdain/XSPL/pull/1) contains the working bibliography (238 ORCID records, 184 provisional canonical entries), source audit, research-area tags and suggested papers for cover-figure review. Review the branch's bibliography/REVIEW.md and PROJECT_LOG.md before continuing bibliography work. Keep it out of the live website until the owner approves the classifications.
+
 Then inspect the latest commit on `main`, the relevant source files and latest GitHub Actions status. Do not rely on the previous chat or overwrite existing work.
 
 Repository: https://github.com/Pierre-Alexandre-Gourdain/XSPL  
