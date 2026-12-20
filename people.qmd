@@ -1,12 +1,38 @@
 ---
 title: People
+subtitle: The XSPL team
+page-layout: full
 toc: false
 ---
 
-## Pierre-Alexandre Gourdain
+::: {.lead}
+Our team brings together researchers, experimental engineering and graduate training to explore matter under extreme conditions.
+:::
 
-Department of Physics and Astronomy · University of Rochester
+## Faculty and staff
 
-Research interests include high-energy-density physics, magnetized matter, plasma dynamics, diagnostics and computational modeling.
+```{=html}
+<div class="xspl-people-grid">
+<article class="xspl-person-card"><div class="xspl-person-photo"><img src="https://www.sas.rochester.edu/pas/people/faculty/gourdain_pierre/assets/images/gourdain-sm.jpg" width="193" height="247" alt="Portrait of Pierre-Alexandre Gourdain" loading="lazy"></div><div class="xspl-person-copy"><h3>Pierre-Alexandre Gourdain</h3><p class="xspl-person-role">Laboratory director</p><p>Associate Professor of Physics · LLE Staff Scientist</p><p>High-energy-density physics, magnetized matter, plasma dynamics, diagnostics and computational modeling.</p><a href="https://www.sas.rochester.edu/pas/people/faculty/gourdain_pierre/index.html">Faculty profile</a> · <a href="https://orcid.org/0000-0002-3272-2193">ORCID</a> · <a href="https://github.com/Pierre-Alexandre-Gourdain">GitHub</a></div></article>
+<article class="xspl-person-card"><div class="xspl-person-photo"><img src="https://www.sas.rochester.edu/pas/people/technical-staff/mager_daniel/assets/images/mager_daniel.jpg" width="429" height="480" alt="Portrait of Daniel F. Mager" loading="lazy"></div><div class="xspl-person-copy"><h3>Daniel F. Mager</h3><p class="xspl-person-role">Senior Laboratory Engineer</p><a href="https://www.sas.rochester.edu/pas/people/index.html#Mager-Daniel-F">PAS directory</a></div></article>
+<article class="xspl-person-card"><div class="xspl-person-photo"><img src="https://www.sas.rochester.edu/pas/people/postdoctoral-associates/rajas-james/assets/images/jamesrajas.jpg" width="300" height="400" alt="Portrait of James Selvaraj" loading="lazy"></div><div class="xspl-person-copy"><h3>James Selvaraj</h3><p class="xspl-person-role">Postdoctoral Associate</p><a href="https://www.sas.rochester.edu/pas/people/index.html#RajaS-James">PAS directory</a></div></article>
+</div>
+```
 
-[University faculty profile](https://www.pas.rochester.edu/people/faculty/gourdain_pierre/index.html) · [GitHub](https://github.com/Pierre-Alexandre-Gourdain)
+## Graduate researchers
+
+```{=html}
+<div class="xspl-people-grid">
+<article class="xspl-person-card"><div class="xspl-person-photo"><img src="https://www.sas.rochester.edu/pas/people/grad-students/hraki_jenna/assets/images/hraki_jenna_2023.jpeg" width="256" height="341" alt="Portrait of Jenna Hraki" loading="lazy"></div><div class="xspl-person-copy"><h3>Jenna Hraki</h3><p class="xspl-person-role">PhD Student</p><a href="https://www.sas.rochester.edu/pas/people/index.html#Hraki-Jenna">PAS directory</a></div></article>
+<article class="xspl-person-card"><div class="xspl-person-photo"><img src="https://www.sas.rochester.edu/pas/people/grad-students/li-yanxi/assets/images/li_yanxi_2024.jpg" width="311" height="415" alt="Portrait of Yanxi Li" loading="lazy"></div><div class="xspl-person-copy"><h3>Yanxi Li</h3><p class="xspl-person-role">PhD Student</p><a href="https://www.sas.rochester.edu/pas/people/index.html#Li-Yanxi">PAS directory</a></div></article>
+<article class="xspl-person-card"><div class="xspl-person-photo"><img src="https://www.sas.rochester.edu/pas/people/grad-students/evans_matthew/assets/images/evans_matt_2015.jpg" width="750" height="1050" alt="Portrait of Matthew Evans" loading="lazy"></div><div class="xspl-person-copy"><h3>Matthew Evans</h3><p class="xspl-person-role">PhD Candidate · listed by PAS</p><a href="https://www.sas.rochester.edu/pas/people/index.html#Evans-Matthew">PAS directory</a></div></article>
+</div>
+```
+
+::: {.research-caption-note}
+Portraits are from the [University of Rochester Department of Physics and Astronomy directory](https://www.sas.rochester.edu/pas/people/index.html).
+:::
+
+## Doctoral research
+
+[Explore completed PhD theses](research.qmd#phd-theses) supervised and co-supervised at XSPL.
