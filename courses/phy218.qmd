@@ -1,0 +1,13 @@
+---
+title: "Electricity and Magnetism II"
+subtitle: "PHY 218 · Advanced undergraduate · University of Rochester"
+toc: false
+---
+
+[Back to course portfolio](../teaching.qmd#course-portfolio)
+
+## Course overview
+
+Maxwell’s equations, electromagnetic energy transport, waves, radiation and relativistic electrodynamics.
+
+[Department of Physics and Astronomy](https://www.sas.rochester.edu/pas/)
