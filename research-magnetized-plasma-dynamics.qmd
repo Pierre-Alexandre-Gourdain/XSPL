@@ -10,6 +10,10 @@ Magnetic fields can profoundly influence the collective behavior of plasmas. Thi
 :::
 
 
+```{=html}
+<figure class="research-hero-figure"><img src="assets/research/radial-foil-kink.webp" alt="Stylized radial-foil plasma geometry with a kinked axial column and curving lines" width="1536" height="1024"><figcaption>AI-assisted editorial interpretation of a radial-foil plasma kink, inspired by Figure 4(c) of the 2012 radial-foil study. Geometry and curves are stylized; the curves are not computed field lines. <a href="https://doi.org/10.1063/1.3677887">Original figure and paper</a>.</figcaption></figure>
+```
+
 ## Scientific questions
 
 - What determines the stability of a magnetized plasma?
@@ -30,7 +34,7 @@ Physics of Plasmas 19, 022701 (2012)
 
 
 
-## arXiv research collection — primary area
+## Research articles
 
 - [Designing a compact source of strong pulsed magnetic fields](papers/pulsed-magnetic-field-30t/index.qmd)
 - [Creating intense magnetic fields in the laboratory](papers/megagauss-fields/index.qmd)

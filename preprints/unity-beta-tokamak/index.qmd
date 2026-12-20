@@ -19,11 +19,11 @@ primary-research-area: Fusion Science
 [← Fusion Science](../../research-fusion-science.qmd) · [Research publications](../../publications.qmd)
 
 ::: {.paper-meta}
-**Public preprint · no corresponding journal DOI verified**
+**Public preprint · journal version not identified**
 
 **arXiv record:** P.-A. Gourdain, “The stability of unity beta equilibria in tokamaks / Is the Troyon limit a beta limit?,” arXiv:1703.01354 (first posted 2017-03-03). [Preprint and original figures](https://arxiv.org/abs/1703.01354).
 
-[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193).
 :::
 
 ::: {.lead}
@@ -48,12 +48,12 @@ The preprint examines high-beta equilibria with tailored profiles and analyzes i
 
 ## What remains open
 
-A theoretical equilibrium that meets selected ideal criteria is not an experimental demonstration of sustained unity beta. Resistive and kinetic instabilities, transport, current drive, profile formation and operational access remain critical. No journal DOI matching this exact arXiv work was identified. The previously published high-beta PRL is related work, not asserted to be the same article. The cover compares normalized pressure scales, not stability boundaries.
+A theoretical equilibrium that meets selected ideal criteria is not an experimental demonstration of sustained unity beta. Resistive and kinetic instabilities, transport, current drive, profile formation and operational access remain critical. The earlier high-beta PRL examines a related equilibrium problem. The cover compares normalized pressure scales, not stability boundaries.
 
 ## Original research and further reading
 
 - [arXiv manuscript and full original figures](https://arxiv.org/abs/1703.01354)
 - [arXiv PDF](https://arxiv.org/pdf/1703.01354)
 
-Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+This feature draws on the public arXiv manuscript.
 

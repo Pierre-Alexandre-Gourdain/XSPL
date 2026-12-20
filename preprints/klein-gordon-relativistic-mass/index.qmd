@@ -18,11 +18,11 @@ primary-research-area: Fundamental Theoretical Physics
 [← Fundamental Theoretical Physics](../../research-fundamental-theoretical-physics.qmd) · [Research publications](../../publications.qmd)
 
 ::: {.paper-meta}
-**Public preprint · no corresponding journal DOI verified**
+**Public preprint · journal version not identified**
 
 **arXiv record:** P.-A. Gourdain, “The Klein-Gordon equation with relativistic mass: a relativistic Schrödinger equation,” arXiv:2501.07798 (first posted 2025-01-13). [Preprint and original figures](https://arxiv.org/abs/2501.07798).
 
-[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193).
 :::
 
 ::: {.lead}
@@ -49,14 +49,14 @@ Dropping the second time derivative recovers the free Schrödinger structure. Re
 
 ## What is established and what is open?
 
-The preprint works through the mathematical reformulation and electromagnetic coupling. The author argues for unconditional positivity within this reformulation, but also explicitly notes that the transformation loses Lorentz invariance. A positive conserved density is a conditional interpretation, not a proof of positivity for arbitrary solutions of the ordinary Klein–Gordon equation. The model is scalar, not a derivation of spin or the Dirac equation. The free-particle dispersion plot illustrates standard relativistic kinematics, not evidence for the proposed interpretation. Further analysis of covariance, admissible initial data and empirical consequences is needed. The existing XSPL laser–plasma manuscript feature is related but is not the same work.
+The preprint works through the mathematical reformulation and electromagnetic coupling. The author argues for unconditional positivity within this reformulation, but also explicitly notes that the transformation loses Lorentz invariance. A positive conserved density is a conditional interpretation, not a proof of positivity for arbitrary solutions of the ordinary Klein–Gordon equation. The model is scalar, not a derivation of spin or the Dirac equation. The free-particle dispersion plot illustrates standard relativistic kinematics, not evidence for the proposed interpretation. Further analysis of covariance, admissible initial data and empirical consequences is needed.
 
 ## Original research and further reading
 
 - [arXiv manuscript and full original figures](https://arxiv.org/abs/2501.07798)
 - [arXiv PDF](https://arxiv.org/pdf/2501.07798)
 
-Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+This feature draws on the public arXiv manuscript.
 
 
 Related XSPL feature: [Collisionless laser–plasma interactions using the Klein–Gordon equation](../../research-klein-gordon-laser-plasma.qmd).

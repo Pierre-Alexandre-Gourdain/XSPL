@@ -27,7 +27,7 @@ primary-research-area: Magnetized Plasma Dynamics
 
 **Journal publication:** P.-A. Gourdain, G. Brent, J. B. Greenly, D. A. Hammer and R. V. Shapovalov, “The generation of mega-gauss fields on the Cornell beam research accelerator,” *Review of Scientific Instruments* (2018). [DOI: 10.1063/1.5041946](https://doi.org/10.1063/1.5041946).
 
-[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date retained from existing XSPL article.
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193).
 :::
 
 ::: {.lead}
@@ -46,7 +46,7 @@ The paper reports megagauss-scale fields, above 2 MG in less than 150 ns, in a m
 
 ## Scientific value and scope
 
-The field-generation concept supports research on magnetized high-energy-density matter. A peak field is not by itself a complete specification of a useful experiment: its spatial uniformity, evolution, sample state and diagnostic accessibility also matter. The original experimental and modeled field results should be consulted for their exact conditions and uncertainties. This expanded feature preserves the existing article URL; the editorial cover shows the experimental coil and diagnostics, not research data.
+The field-generation concept supports research on magnetized high-energy-density matter. A peak field is not by itself a complete specification of a useful experiment: its spatial uniformity, evolution, sample state and diagnostic accessibility also matter. The original experimental and modeled field results should be consulted for their exact conditions and uncertainties. The illustration depicts the experimental coil and diagnostics, not measured field data.
 
 ## Original research and further reading
 
@@ -54,5 +54,5 @@ The field-generation concept supports research on magnetized high-energy-density
 - [arXiv PDF](https://arxiv.org/pdf/1805.06008)
 - [Journal version](https://doi.org/10.1063/1.5041946)
 
-Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+This feature draws on the arXiv manuscript; consult the journal version for the final published text.
 

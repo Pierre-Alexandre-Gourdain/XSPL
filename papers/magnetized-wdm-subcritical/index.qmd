@@ -27,7 +27,7 @@ primary-research-area: Laboratory Astrophysics
 
 **Journal publication:** I. N. Erez, J. R. Davies, J. L. Peebles, R. Betti and P.-A. Gourdain, “Generation of strong fields with subcritical density plasmas to study the phase transitions of magnetized warm dense matter,” *Physics of Plasmas* (2025). [DOI: 10.1063/5.0198340](https://doi.org/10.1063/5.0198340).
 
-[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193).
 :::
 
 ::: {.lead}
@@ -64,5 +64,5 @@ The authors' simulations did not include the material sample or the subsequent h
 - [arXiv PDF](https://arxiv.org/pdf/2311.00879)
 - [Journal version](https://doi.org/10.1063/5.0198340)
 
-Source basis: full arXiv HTML manuscript (v3) and ORCID/journal metadata; journal typeset version not independently compared.
+This feature draws on version 3 of the arXiv manuscript; consult the journal version for the final published text.
 

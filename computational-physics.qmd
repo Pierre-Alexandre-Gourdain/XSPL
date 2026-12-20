@@ -36,7 +36,7 @@ Numerical methods are transferable across domains. The following collection is o
 - [Euler shock tube](courses/phy259/04-conservation.qmd#shock-tube) — conservative nonlinear fluxes, signal speed, shock capturing and positivity.
 - [Variable-coefficient diffusion](courses/phy259/05-mhd.qmd#diffusion) — conservative diffusion flux and comparison with an analytical solution.
 - [Alfvén-wave benchmark](courses/phy259/05-mhd.qmd#alfven) — analytical traveling wave for checking a future numerical MHD implementation.
-- <a href="documents/phy259/Notebooks/Perseus.ipynb" download>Perseus original notebook</a> — advanced legacy axisymmetric computational example using Numba; not independently revalidated.
+- <a href="documents/phy259/Notebooks/Perseus.ipynb" download>Perseus original notebook</a> — advanced historical axisymmetric computational example using Numba; may require updates for current Python environments.
 
 ## A reproducible workflow
 

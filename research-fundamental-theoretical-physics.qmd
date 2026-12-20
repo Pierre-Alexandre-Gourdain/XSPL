@@ -10,6 +10,10 @@ Fundamental theoretical physics seeks to understand the principles governing mat
 :::
 
 
+```{=html}
+<figure class="research-hero-figure"><img src="assets/research/spherical-lattice.webp" alt="A spherical shell covered with closely spaced particles in teal and copper" width="1536" height="1024"><figcaption>AI-assisted editorial interpretation of the charged spherical lattice in Figure 1 of the Crystal Ball study. Colors and particle sizes are artistic choices, not different species or a numerical equilibrium. <a href="https://doi.org/10.1088/1361-648X/adc0d7">Original figure and paper</a>.</figcaption></figure>
+```
+
 ## Scientific questions
 
 - What physical principles and mathematical structures govern the coupled dynamics of matter and fields?
@@ -44,10 +48,8 @@ How does a localized defect release stored electrostatic energy? The Crystal Bal
 [Read the research feature →](papers/spherical-lattice/index.qmd) · [Original publication](https://doi.org/10.1088/1361-648X/adc0d7)
 :::
 
-## arXiv research collection — primary area
+## Research articles
 
 - [A bridge between Schrödinger and Klein–Gordon wave mechanics](preprints/klein-gordon-relativistic-mass/index.qmd) (public preprint)
-
-The Crystal Ball feature above is the other primary article in this collection.
 
 [Browse the publication archive →](publications.qmd)

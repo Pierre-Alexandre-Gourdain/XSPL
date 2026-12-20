@@ -9,7 +9,7 @@ toc: false
 ::: {.education-card}
 ## Academic Courses
 
-Courses I have taught at the University of Rochester, from introductory physics to graduate electrodynamics and astrophysical plasmas.
+Courses taught by Pierre-Alexandre Gourdain at the University of Rochester, from introductory physics to graduate electrodynamics and astrophysical plasmas.
 
 [Explore the course portfolio](#course-portfolio)
 

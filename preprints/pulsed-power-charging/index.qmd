@@ -19,11 +19,11 @@ primary-research-area: Magnetized Plasma Dynamics
 [← Magnetized Plasma Dynamics](../../research-magnetized-plasma-dynamics.qmd) · [Research publications](../../publications.qmd)
 
 ::: {.paper-meta}
-**Public preprint · no corresponding journal DOI verified**
+**Public preprint · journal version not identified**
 
 **arXiv record:** M. Evans, B. Foy, D. Mager, R. Shapovalov and P.-A. Gourdain, “High voltage charging system for pulsed power generators,” arXiv:1705.06240 (first posted 2017-05-12). [Preprint and original figures](https://arxiv.org/abs/1705.06240).
 
-[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193).
 :::
 
 ::: {.lead}
@@ -46,12 +46,12 @@ The preprint describes a dual-polarity charging system based on resonant convers
 
 ## Relevance and limitations
 
-A stable charging subsystem supports reproducibility of plasma experiments. It is a facility-enabling technology rather than a measurement of plasma or material properties. The preprint is the verified source; no corresponding peer-reviewed DOI was established from ORCID. The cover shows the functional charging assembly rather than a measured waveform or construction schematic. This feature intentionally describes scientific purpose rather than giving equipment assembly or operating instructions.
+A stable charging subsystem supports reproducibility of plasma experiments. It is a facility-enabling technology rather than a measurement of plasma or material properties. The cover shows the functional charging assembly rather than a measured waveform or construction schematic.
 
 ## Original research and further reading
 
 - [arXiv manuscript and full original figures](https://arxiv.org/abs/1705.06240)
 - [arXiv PDF](https://arxiv.org/pdf/1705.06240)
 
-Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+This feature draws on the public arXiv manuscript.
 

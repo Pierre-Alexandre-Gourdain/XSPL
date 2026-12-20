@@ -10,6 +10,10 @@ Computational physics connects mathematical models to the behavior of physical s
 :::
 
 
+```{=html}
+<figure class="research-hero-figure"><img src="assets/research/nodal-rbf.webp" alt="Stacked localized nodal basis function profiles in contrasting colors, with a central orange peak" width="1536" height="1024"><figcaption>AI-assisted editorial interpretation of nodal radial basis functions, inspired by Figure 6 of the 2023 advection study. Curves and colors are illustrative, not a quantitative reconstruction. <a href="https://doi.org/10.4208/ijnam2023-1018">Original figure and paper</a>.</figcaption></figure>
+```
+
 ## Scientific questions
 
 - How can numerical methods resolve strongly coupled physical processes across spatial and temporal scales?
@@ -30,7 +34,7 @@ Numerical methods · electromagnetic solvers · adaptive mesh refinement · mult
 Journal of Computational Physics 216, 275–299 (2006)
 :::
 
-## arXiv research collection — primary area
+## Research articles
 
 - [How laser fields reshape a plasma](papers/ponderomotive-extended-mhd/index.qmd)
 - [Making radial basis functions behave like grid points](papers/nodal-rbf-advection/index.qmd)

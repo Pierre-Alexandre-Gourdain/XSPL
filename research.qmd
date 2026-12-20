@@ -30,7 +30,10 @@ Hall effects in plasma jets · Extreme states of matter
 ::::
 :::::
 
-::::: {.research-area-card}
+::::: {.research-area-card .has-cover}
+```{=html}
+<a class="research-card-media" href="research-magnetized-plasma-dynamics.html" aria-label="Explore Magnetized Plasma Dynamics"><img src="assets/research/radial-foil-kink.webp" alt="Stylized radial-foil plasma geometry with a kinked axial column and curving lines" width="1536" height="1024"></a>
+```
 
 :::: {.research-card-copy}
 ## [Magnetized Plasma Dynamics](research-magnetized-plasma-dynamics.qmd)
@@ -67,7 +70,10 @@ High-beta equilibria · MagLIF on Z
 ::::
 :::::
 
-::::: {.research-area-card}
+::::: {.research-area-card .has-cover}
+```{=html}
+<a class="research-card-media" href="research-computational-physics.html" aria-label="Explore Computational Physics"><img src="assets/research/nodal-rbf.webp" alt="Stacked localized nodal basis function profiles in contrasting colors, with a central orange peak" width="1536" height="1024"></a>
+```
 
 :::: {.research-card-copy}
 ## [Computational Physics](research-computational-physics.qmd)
@@ -84,7 +90,10 @@ Nodal radial basis functions · Numerical equilibria
 ::::
 :::::
 
-::::: {.research-area-card}
+::::: {.research-area-card .has-cover}
+```{=html}
+<a class="research-card-media" href="research-fundamental-theoretical-physics.html" aria-label="Explore Fundamental Theoretical Physics"><img src="assets/research/spherical-lattice.webp" alt="A spherical shell covered with closely spaced particles in teal and copper" width="1536" height="1024"></a>
+```
 
 :::: {.research-card-copy}
 ## [Fundamental Theoretical Physics](research-fundamental-theoretical-physics.qmd)
@@ -103,7 +112,7 @@ Spherical lattices · Relativistic wave physics
 ::::::
 
 ::: {.research-caption-note}
-Cover imagery is an AI-assisted editorial interpretation of figures from scientific papers; Source papers are linked from the corresponding research areas.
+The cover illustrations evoke physical structures studied in the linked research papers. They are AI-assisted editorial art, not experimental measurements or simulation data.
 :::
 
 [Browse selected publications →](publications.qmd)

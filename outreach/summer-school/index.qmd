@@ -55,7 +55,7 @@ Waves, charge deposition, grids, Poisson's equation and a small particle-in-cell
 
 ### Day 3 — Proposed advanced sessions
 
-The original three-day syllabus plans advanced NumPy and Matplotlib, gravitational systems, smoothed particle hydrodynamics (SPH), star formation and a project on planetary formation. The corresponding session notebooks are not included in the source collection; these topics are listed for context, not offered as completed lessons.
+The original three-day syllabus plans advanced NumPy and Matplotlib, gravitational systems, smoothed particle hydrodynamics (SPH), star formation and a project on planetary formation. The advanced sessions are part of the original syllabus; self-paced lessons are available for Days 1 and 2.
 
 ## Using these materials
 

@@ -27,7 +27,7 @@ primary-research-area: Fusion Science
 
 **Journal publication:** P.-A. Gourdain, S. C. Cowley and J.-N. Leboeuf, “Dual equilibrium in a finite aspect ratio tokamak,” *Physics Letters A* (2008). [DOI: 10.1016/j.physleta.2008.08.004](https://doi.org/10.1016/j.physleta.2008.08.004).
 
-[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193).
 :::
 
 ::: {.lead}
@@ -58,5 +58,5 @@ Tailoring internal profiles could alter stability and achievable pressure. The m
 - [arXiv PDF](https://arxiv.org/pdf/0803.4286)
 - [Journal version](https://doi.org/10.1016/j.physleta.2008.08.004)
 
-Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+This feature draws on the arXiv manuscript; consult the journal version for the final published text.
 

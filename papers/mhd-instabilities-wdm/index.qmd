@@ -27,7 +27,7 @@ primary-research-area: Magnetized Plasma Dynamics
 
 **Journal publication:** P.-A. Gourdain and C. E. Seyler, “The impact of three dimensional MHD instabilities on the generation of warm dense matter using a MA-class linear transformer driver,” *High Energy Density Physics* (2017). [DOI: 10.1016/j.hedp.2017.07.001](https://doi.org/10.1016/j.hedp.2017.07.001).
 
-[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193).
 :::
 
 ::: {.lead}
@@ -58,5 +58,5 @@ An experimental target must attain not just high pressure but a sufficiently int
 - [arXiv PDF](https://arxiv.org/pdf/1703.00588)
 - [Journal version](https://doi.org/10.1016/j.hedp.2017.07.001)
 
-Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+This feature draws on the arXiv manuscript; consult the journal version for the final published text.
 

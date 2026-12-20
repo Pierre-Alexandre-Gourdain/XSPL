@@ -36,7 +36,7 @@ a:hover { color:#622e15; }
 .section-heading p { margin:0; }
 .quarto-grid-item { border:0 !important; border-bottom:1px solid var(--xspl-rule) !important; border-radius:0 !important; background:transparent !important; overflow:hidden; transition:transform .18s ease; }
 .quarto-grid-item:hover { transform:translateY(-3px); }
-.quarto-grid-item .card-img-top { border-radius:0 !important; object-fit:cover; }
+.quarto-grid-item .card-img-top { border-radius:0 !important; object-fit:contain; background:#0d1c30; }
 .quarto-grid-item .card-body { padding:1.1rem .1rem 1.4rem; }
 .quarto-grid-item .listing-title { font-family:Georgia,serif; font-size:1.55rem; line-height:1.2; color:var(--xspl-ink); font-weight:600; }
 .quarto-grid-item .listing-description { color:var(--xspl-muted); font-size:.97rem; }

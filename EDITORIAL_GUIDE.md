@@ -43,6 +43,8 @@ Lead with the problem, not with the instrument or solver unless the instrument o
 
 ## 4. Titles, summaries and scientific status
 
+Write public pages for students, researchers, prospective collaborators and other external visitors. Avoid addressing the site owner, referring to approvals or editorial imports, documenting verification workflows, discussing canonical entries or describing website-building decisions. Keep editorial work history in the contributor documents and project log. Preserve reader-relevant scientific limitations, source attribution, publication status and image provenance in natural, public-facing language.
+
 - Use engaging headlines that express the scientific question or result, not clickbait. The headline may differ from the original journal title, which must remain in the citation.
 - Prefer specific mechanisms and measurable findings to generic praise (e.g. avoid "groundbreaking" or "revolutionary").
 - State whether the work is published, accepted, a preprint, an ongoing project, or an exploratory hypothesis, as applicable. Don't equate these categories.

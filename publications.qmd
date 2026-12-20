@@ -32,9 +32,11 @@ page-layout: full
 toc: false
 ---
 
-Explore the research questions, approaches and implications behind selected publications and ongoing theoretical studies. Published work includes original publication links; unpublished work is identified separately. The arXiv collection is reconciled against [ORCID](https://orcid.org/0000-0002-3272-2193). Journal articles link to their open manuscripts where available; dates for the newly imported records indicate their first arXiv posting, while the journal publication year is given in each article. Every arXiv record has one primary research area and may be linked from additional relevant areas, without creating a second article. This is a selected research collection, not an exhaustive bibliography of all journal work.
+Discover the physics behind our research, from laboratory astrophysics and fusion to computational and fundamental theoretical physics. Each feature introduces the scientific question, explains the approach and findings, and links to the original research.
 
-[University research publications](https://gourdain.pas.rochester.edu/index.php/research/publications)
+Explore the collection by topic or search for a specific paper. Dates refer to the first public release or journal publication; full citations appear in each feature.
+
+[ORCID bibliography](https://orcid.org/0000-0002-3272-2193) · [University of Rochester publication list](https://gourdain.pas.rochester.edu/index.php/research/publications)
 
 
 ## Published papers
@@ -44,16 +46,16 @@ Explore the research questions, approaches and implications behind selected publ
 
 ## Public preprints
 
-These public manuscripts have no verified matching journal DOI as of 20 December 2026. The published and preprint versions of a matched paper share one canonical article above.
+Explore research shared publicly on arXiv for which a journal publication has not been identified.
 
 ::: {#arxiv-preprints}
 :::
 
-[HADES: A platform for probing matter at the extremes](hardware/hades.qmd) — existing hardware feature for arXiv:1705.04411; construction complete, testing underway.
+[HADES: A platform for probing matter at the extremes](hardware/hades.qmd) — original design preprint and current experimental platform; construction complete, testing underway.
 
 ## Research in progress
 
-The following feature discusses an unpublished manuscript; its formal reference will be added when available.
+Explore ongoing theoretical work that has not yet been published.
 
 ::: {#research-in-progress}
 :::
