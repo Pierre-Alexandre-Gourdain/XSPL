@@ -59,9 +59,9 @@ Prefer the ORCID and DOI as identity and work-level identifiers; verify each pub
 
 ## Flagship selections and cover pipeline
 
-- **Laboratory Astrophysics:** owner-selected Hall-effect PRL, DOI [10.1103/PhysRevLett.110.015002](https://doi.org/10.1103/PhysRevLett.110.015002). Its Fig. 4(a) is the reference for the approved editorial jet cover.
+- **Laboratory Astrophysics:** owner-selected Hall-effect PRL, DOI [10.1103/PhysRevLett.110.015002](https://doi.org/10.1103/PhysRevLett.110.015002). It remains a flagship paper; the area cover now draws on Hasson et al., [J. Plasma Phys. 90, 915900601 (2024)](https://doi.org/10.1017/S002237782400134X), Fig. 5(b), with the experimental hooks replaced by an idealized accretion disk.
 - **Fusion Science:** owner-selected high-beta PRL, DOI [10.1103/PhysRevLett.97.055003](https://doi.org/10.1103/PhysRevLett.97.055003), plus magnetized liner fusion on Z. The high-beta Fig. 1(a) is the reference for the approved editorial cover. The 2017 axial-field injection and 2019 mix studies are both relevant linked papers; the precise MagLIF flagship is still to be confirmed.
-- **Other areas:** the owner approved the radial-foil instability, corrected nodal radial basis function and spherical-lattice editorial covers on 2026-12-20. Each is displayed with a source caption and explicit distinction from quantitative results.
+- **Other areas:** the Hall-effect cover derived from Fig. 4(a) of Gourdain and Seyler’s 2013 PRL has moved to Magnetized Plasma Dynamics at the owner's request; the corrected nodal radial basis function and spherical-lattice covers remain unchanged. Each is displayed with a source caption and explicit distinction from quantitative results.
 
 See [RESEARCH_COVER_PROVENANCE.md](RESEARCH_COVER_PROVENANCE.md) for the source and status of each cover.
 
