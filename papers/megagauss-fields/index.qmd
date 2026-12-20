@@ -1,37 +1,58 @@
 ---
-title: "Creating intense magnetic fields in the laboratory"
-description: "A compact approach to producing megagauss-scale magnetic fields for experiments on dense matter."
-date: 2018-09-01
-categories: [Magnetized matter, Experimental physics]
-image: cover.jpg
+title: Creating intense magnetic fields in the laboratory
+description: Magnetic fields hundreds of tesla in strength can modify the motion of charged particles and energy transport
+  in dense matter. This work investigates how fast pulsed-power drivers can generate intense laboratory fields while retaining
+  an experimentally useful magnetized region.
+date: '2018-09-01'
+categories:
+- Magnetized Plasma Dynamics
+- Laboratory Astrophysics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '1805.06008'
+publication-status: Published journal article
+doi: 10.1063/1.5041946
+publication-year: 2018
+primary-research-area: Magnetized Plasma Dynamics
 ---
 
-::: {.paper-meta}
-**Original publication:** P.-A. Gourdain, G. Brent, J. B. Greenly, D. A. Hammer and R. V. Shapovalov, “The generation of mega-gauss fields on the Cornell beam research accelerator,” *Review of Scientific Instruments* **89**, 095102 (2018).
+[← Magnetized Plasma Dynamics](../../research-magnetized-plasma-dynamics.qmd) · [Research publications](../../publications.qmd)
 
-[Read the publication](https://doi.org/10.1063/1.5041946) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/30278768/)
+::: {.paper-meta}
+**Published journal article · 2018**
+
+**arXiv record:** P.-A. Gourdain, G. Brent, J. B. Greenly, D. A. Hammer and R. V. Shapovalov, “Mega-ampère to mega-gauss: the generation of intense magnetic fields using fast pulsed-power drivers,” arXiv:1805.06008 (first posted 2018-05-07). [Preprint and original figures](https://arxiv.org/abs/1805.06008).
+
+**Journal publication:** P.-A. Gourdain, G. Brent, J. B. Greenly, D. A. Hammer and R. V. Shapovalov, “The generation of mega-gauss fields on the Cornell beam research accelerator,” *Review of Scientific Instruments* (2018). [DOI: 10.1063/1.5041946](https://doi.org/10.1063/1.5041946).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date retained from existing XSPL article.
 :::
 
-## In a nutshell
+::: {.lead}
+Magnetic fields hundreds of tesla in strength can modify the motion of charged particles and energy transport in dense matter. This work investigates how fast pulsed-power drivers can generate intense laboratory fields while retaining an experimentally useful magnetized region.
+:::
 
-Strong magnetic fields can profoundly alter the behavior of dense matter. Creating such fields in a controlled laboratory environment is itself an experimental challenge.
+![COBRA two-turn coil and the axial and edge B-dot probes, end-on XUV imaging and side-on laser backlighting. Probe placement is schematic. Original XSPL editorial setup schematic; not to scale or research data. Based on arXiv Fig. 1(a,b) and Sec. 1.](cover.png){width="100%" fig-alt="COBRA two-turn coil and the axial and edge B-dot probes, end-on XUV imaging and side-on laser backlighting. Probe placement is schematic."}
 
-![Illustrative analytical field pattern, not a figure or data from the publication.](cover.jpg)
+## Putting a megagauss in perspective
 
-## Scientific question
+One megagauss equals 100 tesla. For a magnetic field $B$, the energy density in vacuum is $B^2/(2\mu_0)$. A 200 T field has a magnetic energy density of approximately $1.6\times10^{10}$ J/m³. That scale explains why a strong field is challenging even when it lasts for only a tiny fraction of a second.
 
-How can very intense laboratory magnetic fields be produced with a compact experimental configuration and a defined field geometry?
+## The reported research
 
-## Contribution
+The paper reports megagauss-scale fields, above 2 MG in less than 150 ns, in a magnetized region of about half a cubic centimeter. It considers the geometry of the conductors, magnetic insulation and the timing of the pulse. Mechanical inertia is important during rapid energy transfer, so the electromagnetic and material responses cannot be assessed independently at these field strengths. The published and preprint versions are linked below.
 
-The authors report a compact method for obtaining megagauss-scale fields and discuss the importance of conductor geometry, magnetic insulation and the time evolution of the system. The work provides a platform for exploring material properties under large applied magnetic fields.
+## Scientific value and scope
 
-To illustrate the units, the conversion between gauss and tesla is
+The field-generation concept supports research on magnetized high-energy-density matter. A peak field is not by itself a complete specification of a useful experiment: its spatial uniformity, evolution, sample state and diagnostic accessibility also matter. The original experimental and modeled field results should be consulted for their exact conditions and uncertainties. This expanded feature preserves the existing article URL; the editorial cover shows the experimental coil and diagnostics, not research data.
 
-$$
-1\ \mathrm{MG} = 100\ \mathrm{T}.
-$$
+## Original research and further reading
 
-## Source
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/1805.06008)
+- [arXiv PDF](https://arxiv.org/pdf/1805.06008)
+- [Journal version](https://doi.org/10.1063/1.5041946)
 
-This overview is based on the [published abstract](https://pubmed.ncbi.nlm.nih.gov/30278768/). Detailed experimental results, conditions and uncertainties are in the original paper.
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+

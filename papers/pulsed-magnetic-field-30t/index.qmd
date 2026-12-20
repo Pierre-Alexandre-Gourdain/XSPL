@@ -1,0 +1,62 @@
+---
+title: Designing a compact source of strong pulsed magnetic fields
+description: High-energy-density experiments need a controlled applied magnetic field while maintaining diagnostic access.
+  This design study investigates a compact pulsed magnetic-field generator intended to provide a useful magnetized volume
+  for short-duration experiments.
+date: '2018-09-10'
+categories:
+- Magnetized Plasma Dynamics
+- Laboratory Astrophysics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '1809.03278'
+publication-status: Published journal article
+doi: 10.1103/PhysRevAccelBeams.22.080401
+publication-year: 2019
+primary-research-area: Magnetized Plasma Dynamics
+---
+
+[← Magnetized Plasma Dynamics](../../research-magnetized-plasma-dynamics.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Published journal article · 2019**
+
+**arXiv record:** R. V. Shapovalov, R. B. Spielman, G. Brent and P.-A. Gourdain, “The conceptual design of 100-kA pulsed magnetic field generator for magnetized high-energy-density plasma experiments,” arXiv:1809.03278 (first posted 2018-09-10). [Preprint and original figures](https://arxiv.org/abs/1809.03278).
+
+**Journal publication:** R. V. Shapovalov, R. B. Spielman, G. Brent and P.-A. Gourdain, “Design of 30-T pulsed magnetic field generator for magnetized high-energy-density plasma experiments,” *Physical Review Accelerators and Beams* (2019). [DOI: 10.1103/PhysRevAccelBeams.22.080401](https://doi.org/10.1103/PhysRevAccelBeams.22.080401).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+High-energy-density experiments need a controlled applied magnetic field while maintaining diagnostic access. This design study investigates a compact pulsed magnetic-field generator intended to provide a useful magnetized volume for short-duration experiments.
+:::
+
+![Functional schematic of the proposed MIFEDS-III pulser and magnetic coil surrounding the target region. Original XSPL editorial setup schematic; not to scale or research data. Based on arXiv Fig. 1 and the conceptual design discussion.](cover.png){width="100%" fig-alt="Functional schematic of the proposed MIFEDS-III pulser and magnetic coil surrounding the target region."}
+
+## The trade-off between field and stress
+
+A field carries energy and exerts electromagnetic stress. The characteristic vacuum magnetic pressure is
+
+$$p_B=\frac{B^2}{2\mu_0},$$
+
+with $\mu_0$ the vacuum permeability. At 30 T this is approximately 0.36 GPa. This is an energy-density scale, not a complete mechanical stress calculation for a coil. Actual stress depends on geometry, current distribution, supports and material response.
+
+## The result of the design study
+
+The authors use numerical circuit and electromagnetic modeling to evaluate the pulsed-field concept. The reported design prediction is about 32 T over a characteristic microsecond-scale pulse. The peer-reviewed article is identified by its revised 30-T title, and the arXiv version remains available for comparison. This predicted field scale makes the device relevant to pre-magnetizing plasma experiments and to studies of how magnetic fields alter transport.
+
+## What is not demonstrated
+
+A calculated pulse is not a measured field map, and a magnetic pressure calculation is not a structural qualification. Reproducibility, thermal loads, insulation, electromagnetic compatibility and diagnostics must be evaluated experimentally. This page describes the research concept and physical trade-offs; it is not an engineering construction procedure. The cover presents the conceptual device and field region, not measured performance.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/1809.03278)
+- [arXiv PDF](https://arxiv.org/pdf/1809.03278)
+- [Journal version](https://doi.org/10.1103/PhysRevAccelBeams.22.080401)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+

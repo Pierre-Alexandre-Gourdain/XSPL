@@ -26,11 +26,7 @@ High-energy-density physics · warm dense matter · compression · magnetized ma
 
 ## Selected papers
 
-::: {.research-paper-link}
-[Impact of the Hall effect on high-energy-density plasma jets](https://doi.org/10.1103/PhysRevLett.110.015002)
 
-Physical Review Letters 110, 015002 (2013)
-:::
 
 ::: {.research-paper-link}
 [Radial-to-axial flows in a scaled pulsed-power scheme for producing outflows resembling YSO jets](https://doi.org/10.1017/S002237782400134X)
@@ -38,10 +34,20 @@ Physical Review Letters 110, 015002 (2013)
 Journal of Plasma Physics 90, 915900601 (2024)
 :::
 
-::: {.research-paper-link}
-[Generation of strong fields with subcritical density plasmas to study the phase transitions of magnetized warm dense matter](https://doi.org/10.1063/5.0198340)
 
-Physics of Plasmas 32, 042511 (2025)
-:::
+
+## arXiv research collection — primary area
+
+- [Opening an optical window into magnetized warm dense matter](papers/magnetized-wdm-subcritical/index.qmd)
+- [Can magnetic pressure create warm dense matter?](papers/magnetic-anvil-cell/index.qmd)
+- [How electron–ion drift sculpts a plasma jet](papers/hall-effect-plasma-jets/index.qmd)
+- [HADES: A platform for probing matter at the extremes](hardware/hades.qmd) (public preprint)
+
+## Related articles from other research areas
+
+- [Designing a compact source of strong pulsed magnetic fields](papers/pulsed-magnetic-field-30t/index.qmd) — Magnetized Plasma Dynamics
+- [Creating intense magnetic fields in the laboratory](papers/megagauss-fields/index.qmd) — Magnetized Plasma Dynamics
+- [The quiet energy supply behind fast pulsed-power experiments](preprints/pulsed-power-charging/index.qmd) (public preprint) — Magnetized Plasma Dynamics
+- [Keeping a magnetically compressed target uniform](papers/mhd-instabilities-wdm/index.qmd) — Magnetized Plasma Dynamics
 
 [Browse the publication archive →](publications.qmd)

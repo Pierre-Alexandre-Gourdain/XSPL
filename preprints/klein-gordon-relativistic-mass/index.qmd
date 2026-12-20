@@ -1,0 +1,62 @@
+---
+title: A bridge between Schrödinger and Klein–Gordon wave mechanics
+description: Can a relativistic scalar wave equation be written in a form that looks more like the Schrödinger equation? This
+  preprint investigates a reformulation that separates an energy-dependent mass from the wave's slower phase evolution. It
+  also examines a possible interpretation of a conserved density.
+date: '2025-01-13'
+categories:
+- Fundamental Theoretical Physics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '2501.07798'
+publication-status: Preprint
+primary-research-area: Fundamental Theoretical Physics
+---
+
+[← Fundamental Theoretical Physics](../../research-fundamental-theoretical-physics.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Public preprint · no corresponding journal DOI verified**
+
+**arXiv record:** P.-A. Gourdain, “The Klein-Gordon equation with relativistic mass: a relativistic Schrödinger equation,” arXiv:2501.07798 (first posted 2025-01-13). [Preprint and original figures](https://arxiv.org/abs/2501.07798).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+Can a relativistic scalar wave equation be written in a form that looks more like the Schrödinger equation? This preprint investigates a reformulation that separates an energy-dependent mass from the wave's slower phase evolution. It also examines a possible interpretation of a conserved density.
+:::
+
+![Standard free-particle energy branches, normalized by rest energy. Original pedagogical illustration; not data from the paper.](cover.png){width="100%" fig-alt="Standard free-particle energy branches, normalized by rest energy."}
+
+## The physics behind the question
+
+The free relativistic energy–momentum relation is
+
+$$E^2=m_0^2c^4+p^2c^2.$$
+
+Here $m_0$ is rest mass, $c$ the speed of light and $p$ momentum. The Klein–Gordon equation follows by replacing energy and momentum with differential operators. Unlike Schrödinger's equation, it is second order in time, and its usual conserved charge density need not be positive everywhere. Removing the rapid rest-energy oscillation is a familiar route to nonrelativistic quantum mechanics.
+
+## The proposed reformulation
+
+The author investigates a phase redefinition with an effective relativistic mass $\widetilde m$. In the free case, for constant $\widetilde m$, its wave equation takes the form
+
+$$i\hbar\widetilde m\,\partial_t\psi+\frac{\hbar^2}{2}\mathord{\Large\Box}\psi=0,\qquad \mathord{\Large\Box}=\nabla^2-c^{-2}\partial_t^2.$$
+
+Dropping the second time derivative recovers the free Schrödinger structure. Retaining it preserves a second branch of the dispersion relation; it cannot be discarded without specifying the regime and initial data. Writing $\psi=R e^{iS/\hbar}$ also distinguishes amplitude and phase. In the paper's formulation the time component of the conserved current involves $R^2(\widetilde m-c^{-2}\partial_t S)$; the author discusses positivity using energy constraints.
+
+## What is established and what is open?
+
+The preprint works through the mathematical reformulation and electromagnetic coupling. The author argues for unconditional positivity within this reformulation, but also explicitly notes that the transformation loses Lorentz invariance. A positive conserved density is a conditional interpretation, not a proof of positivity for arbitrary solutions of the ordinary Klein–Gordon equation. The model is scalar, not a derivation of spin or the Dirac equation. The free-particle dispersion plot illustrates standard relativistic kinematics, not evidence for the proposed interpretation. Further analysis of covariance, admissible initial data and empirical consequences is needed. The existing XSPL laser–plasma manuscript feature is related but is not the same work.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/2501.07798)
+- [arXiv PDF](https://arxiv.org/pdf/2501.07798)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+
+
+Related XSPL feature: [Collisionless laser–plasma interactions using the Klein–Gordon equation](../../research-klein-gordon-laser-plasma.qmd).

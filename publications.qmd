@@ -12,6 +12,16 @@ listing:
     filter-ui: true
     fields: [image, title, categories, description, date]
     image-height: 210px
+  - id: arxiv-preprints
+    contents: "preprints/*/index.qmd"
+    type: grid
+    grid-columns: 3
+    categories: true
+    sort: "date desc"
+    sort-ui: true
+    filter-ui: true
+    fields: [image, title, categories, description, date]
+    image-height: 210px
   - id: research-in-progress
     contents: research-klein-gordon-laser-plasma.qmd
     type: grid
@@ -22,7 +32,7 @@ page-layout: full
 toc: false
 ---
 
-Explore the research questions, approaches and implications behind selected publications and ongoing theoretical studies. Published work includes original publication links; unpublished work is identified separately. This is a selected collection, not an exhaustive bibliography.
+Explore the research questions, approaches and implications behind selected publications and ongoing theoretical studies. Published work includes original publication links; unpublished work is identified separately. The arXiv collection is reconciled against [ORCID](https://orcid.org/0000-0002-3272-2193). Journal articles link to their open manuscripts where available; dates for the newly imported records indicate their first arXiv posting, while the journal publication year is given in each article. Every arXiv record has one primary research area and may be linked from additional relevant areas, without creating a second article. This is a selected research collection, not an exhaustive bibliography of all journal work.
 
 [University research publications](https://gourdain.pas.rochester.edu/index.php/research/publications)
 
@@ -31,6 +41,15 @@ Explore the research questions, approaches and implications behind selected publ
 
 ::: {#published-papers}
 :::
+
+## Public preprints
+
+These public manuscripts have no verified matching journal DOI as of 20 December 2026. The published and preprint versions of a matched paper share one canonical article above.
+
+::: {#arxiv-preprints}
+:::
+
+[HADES: A platform for probing matter at the extremes](hardware/hades.qmd) — existing hardware feature for arXiv:1705.04411; construction complete, testing underway.
 
 ## Research in progress
 

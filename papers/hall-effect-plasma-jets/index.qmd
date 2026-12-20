@@ -1,0 +1,66 @@
+---
+title: How electron–ion drift sculpts a plasma jet
+description: Collimated plasma jets are common in astrophysics, yet the physics of how they form can be difficult to isolate.
+  In this flagship laboratory study, experiments and simulations explore how the Hall effect affects high-energy-density plasma
+  jets and their density structure.
+date: '2013-01-03'
+categories:
+- Laboratory Astrophysics
+- Magnetized Plasma Dynamics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '1301.0662'
+publication-status: Published journal article
+doi: 10.1103/PhysRevLett.110.015002
+publication-year: 2013
+primary-research-area: Laboratory Astrophysics
+---
+
+[← Laboratory Astrophysics](../../research-laboratory-astrophysics.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Published journal article · 2013**
+
+**arXiv record:** P.-A. Gourdain and C. E. Seyler, “The impact of the Hall effect on high energy density plasma jets,” arXiv:1301.0662 (first posted 2013-01-03). [Preprint and original figures](https://arxiv.org/abs/1301.0662).
+
+**Journal publication:** P.-A. Gourdain and C. E. Seyler, “The impact of the Hall effect on high energy density plasma jets,” *Physical Review Letters* (2013). [DOI: 10.1103/PhysRevLett.110.015002](https://doi.org/10.1103/PhysRevLett.110.015002).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+Collimated plasma jets are common in astrophysics, yet the physics of how they form can be difficult to isolate. In this flagship laboratory study, experiments and simulations explore how the Hall effect affects high-energy-density plasma jets and their density structure.
+:::
+
+![Radial-foil experimental geometry: thin foil, central pin, surrounding ablated plasma, axial jet and optical probing. The depicted plume is schematic, not density data. Original XSPL editorial setup schematic; not to scale or research data. Based on arXiv experimental setup description and Fig. 1.](cover.png){width="100%" fig-alt="Radial-foil experimental geometry: thin foil, central pin, surrounding ablated plasma, axial jet and optical probing. The depicted plume is schematic, not density data."}
+
+## Where single-fluid intuition breaks down
+
+Under quasineutrality for singly charged ions, $\mathbf J=en_e(\mathbf u_i-\mathbf u_e)$. Magnetic flux, in an idealized Hall limit neglecting resistive, electron-pressure and inertia effects, is transported by the electron flow:
+
+$$\partial_t\mathbf B=\nabla\times\left[\left(\mathbf u_i-\frac{\mathbf J}{en_e}\right)\times\mathbf B\right].$$
+
+The drift between ion and electron velocities becomes especially important where density is low or magnetic and current structures vary rapidly. It can modify the field even when most mass moves with the ions.
+
+## Evidence from the jets
+
+The study compares experimental jets and simulations, examining how current polarity changes plasma behavior. The Hall contribution is especially relevant around the less dense jet periphery; it does not have to dominate the dense core to affect the overall jet. The paper reports that the polarity with current directed away from the jet yields a denser jet in the studied configuration. The reported electron density is of order $10^{20}$ cm⁻³, temperature above 50 eV, and flow speed near 100 km/s. The paper estimates a Reynolds number near $10^3$, with magnetic Reynolds and Péclet numbers near unity, indicating that viscous, magnetic and thermal transport do not scale identically.
+
+## Laboratory astrophysics and scope
+
+The experiment isolates an important plasma mechanism relevant to magnetized flows. It is not a direct scale replica of every astrophysical jet; dimensionless parameters and the underlying field configuration must be compared. The authors' spatial simulations in Figure 4 are the source for the already approved XSPL research-area editorial jet image; the full simulation figure and paper should be consulted for quantitative density morphology. This article gives that flagship paper one canonical publication page.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/1301.0662)
+- [arXiv PDF](https://arxiv.org/pdf/1301.0662)
+- [Journal version](https://doi.org/10.1103/PhysRevLett.110.015002)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+
+
+![Previously approved editorial interpretation of Figure 4(a); shapes and colors stylized, not simulation data.](../../assets/research/hall-effect.webp){width="100%"}
+
+[Original Figure 4 and paper](https://arxiv.org/pdf/1301.0662).

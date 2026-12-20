@@ -44,12 +44,10 @@ How does a localized defect release stored electrostatic energy? The Crystal Bal
 [Read the research feature →](papers/spherical-lattice/index.qmd) · [Original publication](https://doi.org/10.1088/1361-648X/adc0d7)
 :::
 
-## Selected papers
+## arXiv research collection — primary area
 
-::: {.research-paper-link}
-[The Klein-Gordon equation with relativistic mass: a relativistic Schrödinger equation](https://arxiv.org/abs/2501.07798)
+- [A bridge between Schrödinger and Klein–Gordon wave mechanics](preprints/klein-gordon-relativistic-mass/index.qmd) (public preprint)
 
-arXiv:2501.07798 (2025 preprint)
-:::
+The Crystal Ball feature above is the other primary article in this collection.
 
 [Browse the publication archive →](publications.qmd)

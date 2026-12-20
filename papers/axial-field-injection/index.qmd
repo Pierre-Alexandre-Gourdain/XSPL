@@ -1,0 +1,62 @@
+---
+title: Getting magnetic flux into an imploding liner
+description: An axial magnetic field can help reduce energy transport out of fusion fuel, but a thick conducting liner can
+  oppose rapid field penetration. This paper investigates whether nonuniform electrical resistivity can enable magnetic flux
+  to enter an imploding liner on the short time scale of magnetized inertial fusion.
+date: '2017-05-11'
+categories:
+- Fusion Science
+- Magnetized Plasma Dynamics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '1705.04417'
+publication-status: Published journal article
+doi: 10.1063/1.4986640
+publication-year: 2017
+primary-research-area: Fusion Science
+---
+
+[← Fusion Science](../../research-fusion-science.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Published journal article · 2017**
+
+**arXiv record:** P.-A. Gourdain, M. B. Adams, J. R. Davies and C. E. Seyler, “Axial magnetic field injection into thick, imploding liners,” arXiv:1705.04417 (first posted 2017-05-11). [Preprint and original figures](https://arxiv.org/abs/1705.04417).
+
+**Journal publication:** P.-A. Gourdain, M. B. Adams, J. R. Davies and C. E. Seyler, “Axial magnetic field injection in magnetized liner inertial fusion,” *Physics of Plasmas* (2017). [DOI: 10.1063/1.4986640](https://doi.org/10.1063/1.4986640).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+An axial magnetic field can help reduce energy transport out of fusion fuel, but a thick conducting liner can oppose rapid field penetration. This paper investigates whether nonuniform electrical resistivity can enable magnetic flux to enter an imploding liner on the short time scale of magnetized inertial fusion.
+:::
+
+![Conceptual axial section of the modeled conducting liner and axial magnetic field; not the full computational domain or a measured implosion. Original XSPL editorial setup schematic; not to scale or research data. Based on arXiv Fig. 3 and three-dimensional simulation discussion.](cover.png){width="100%" fig-alt="Conceptual axial section of the modeled conducting liner and axial magnetic field; not the full computational domain or a measured implosion."}
+
+## More than ordinary diffusion
+
+With electrical resistivity $\eta$ and current density $\mathbf J$, the resistive electric field is $\eta\mathbf J$. Faraday's law gives the contribution
+
+$$\partial_t\mathbf B\big|_\eta=-\nabla\times(\eta\mathbf J)=-\eta\nabla\times\mathbf J-\nabla\eta\times\mathbf J.$$
+
+For uniform resistivity and negligible displacement current, the first term gives magnetic diffusion with diffusivity $\eta/\mu_0$. An inhomogeneous conductor includes the second term, which can alter where field evolves. The gradient can arise from temperature changes during electrical heating.
+
+## Numerical findings
+
+The authors simulate the evolution of the liner and magnetic field. Their modeled cases indicate that fields greater than 30 T can penetrate thick liners on a time scale below 70 ns, under the stated conditions. This is not the same as assuming a constant resistivity or a static skin-depth model. The important contribution is the coupled evolution of electrical heating, resistivity, current and field.
+
+## Implications and qualifications
+
+The result motivates investigations of pre-magnetization and field transport in magnetized liner inertial fusion. Actual fuel confinement and fusion performance additionally depend on compression, mix, instability growth, transport and the state of the fuel. The reported times and fields are simulation results, not general penetration guarantees. The editorial cover depicts the modeled liner concept, not the paper's simulated fields.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/1705.04417)
+- [arXiv PDF](https://arxiv.org/pdf/1705.04417)
+- [Journal version](https://doi.org/10.1063/1.4986640)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+

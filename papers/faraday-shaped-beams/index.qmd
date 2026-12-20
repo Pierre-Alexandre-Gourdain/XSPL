@@ -1,0 +1,62 @@
+---
+title: Making faint magnetic signatures visible with light
+description: A magnetic field rotates the polarization of light traversing an ionized plasma. Measuring a very small rotation
+  against a bright optical background is challenging. This work proposes using optical differentiation and controlled beam
+  shaping to bring weak magnetic signatures into view.
+date: '2023-11-06'
+categories:
+- Fusion Science
+- Magnetized Plasma Dynamics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '2311.03691'
+publication-status: Published journal article
+doi: 10.1109/TPS.2024.3519036
+publication-year: 2024
+primary-research-area: Fusion Science
+---
+
+[← Fusion Science](../../research-fusion-science.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Published journal article · 2024**
+
+**arXiv record:** P.-A. Gourdain, A. Bachmann, I. N. Erez, M. E. Evans, F. Garrett, J. Hraki, H. R. Hasson, S. McGaffigan, I. West-Abdallah and J. R. Young, “Faraday rotation signal amplification using high-power lasers,” arXiv:2311.03691 (first posted 2023-11-06). [Preprint and original figures](https://arxiv.org/abs/2311.03691).
+
+**Journal publication:** P.-A. Gourdain, A. Bachmann, I. N. Erez, F. Garrett, J. Hraki, S. McGaffigan, I. West-Abdallah and J. R. Young, “Faraday Rotation Measurements in High-Energy-Density Plasmas Using Shaped Laser Beams,” *IEEE Transactions on Plasma Science* (2024). [DOI: 10.1109/TPS.2024.3519036](https://doi.org/10.1109/TPS.2024.3519036).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+A magnetic field rotates the polarization of light traversing an ionized plasma. Measuring a very small rotation against a bright optical background is challenging. This work proposes using optical differentiation and controlled beam shaping to bring weak magnetic signatures into view.
+:::
+
+![Proposed two-lens Faraday diagnostic with a magnetized plasma, S-waveplate and radially graded filter at the Fourier plane. Original XSPL editorial setup schematic; not to scale or research data. Based on arXiv Fig. 1 and Sections 2–4.](cover.png){width="100%" fig-alt="Proposed two-lens Faraday diagnostic with a magnetized plasma, S-waveplate and radially graded filter at the Fourier plane."}
+
+## From polarization to magnetism
+
+For a cold, weakly magnetized plasma sufficiently far above its characteristic frequencies, the magnitude of the Faraday angle is
+
+$$\theta_F=\frac{e^3\lambda^2}{8\pi^2\epsilon_0 m_e^2c^3}\int n_e B_\parallel\,dz,$$
+
+up to the polarization and propagation sign convention. The electron density $n_e$ and line-of-sight field $B_\parallel$ are integrated along the optical path. The angle therefore does not independently determine both density and magnetic field. A second diagnostic or model is needed.
+
+## An optical derivative rather than a large carrier
+
+A Fourier-plane filter can give each spatial frequency a weight proportional to its wave number. In the paper an S-waveplate and a radially varying neutral-density filter convert the polarization information into spatial derivatives. With a uniform incident amplitude, the output components are proportional to orthogonal derivatives of the small rotation angle. Shaping the original beam adds controlled amplitude gradients, allowing sensitivity to rotation itself as well as its gradients. This changes how the signal scales when incident laser power is increased.
+
+## What the analysis indicates
+
+The preprint compares analytical predictions with diffraction simulations, including synthetic noisy beams. Spatial filtering suppresses high-frequency noise in the examples. The central proposal is to increase useful signal without increasing the unwanted carrier in the same way. Uniform rotation is invisible to a pure derivative; a shaped probe, calibration and boundary information help recover it. Real-world beam structure, optical imperfections, shot noise and plasma emission still matter. The journal article has a revised title and author list; the two original records are provided separately.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/2311.03691)
+- [arXiv PDF](https://arxiv.org/pdf/2311.03691)
+- [Journal version](https://doi.org/10.1109/TPS.2024.3519036)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+

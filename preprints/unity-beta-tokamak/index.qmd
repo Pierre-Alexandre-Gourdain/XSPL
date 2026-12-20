@@ -1,0 +1,59 @@
+---
+title: Can a tokamak sustain plasma pressure comparable to magnetic pressure?
+description: The pressure achievable in a magnetically confined plasma is central to fusion research. This theoretical preprint
+  explores whether special tokamak equilibrium and profile choices could sustain very high beta without encountering the familiar
+  ideal-MHD stability limits.
+date: '2017-03-03'
+categories:
+- Fusion Science
+- Magnetized Plasma Dynamics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '1703.01354'
+publication-status: Preprint
+primary-research-area: Fusion Science
+---
+
+[← Fusion Science](../../research-fusion-science.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Public preprint · no corresponding journal DOI verified**
+
+**arXiv record:** P.-A. Gourdain, “The stability of unity beta equilibria in tokamaks / Is the Troyon limit a beta limit?,” arXiv:1703.01354 (first posted 2017-03-03). [Preprint and original figures](https://arxiv.org/abs/1703.01354).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+The pressure achievable in a magnetically confined plasma is central to fusion research. This theoretical preprint explores whether special tokamak equilibrium and profile choices could sustain very high beta without encountering the familiar ideal-MHD stability limits.
+:::
+
+![Definition of beta: plasma pressure relative to a fixed reference magnetic pressure. Original pedagogical illustration; not data from the paper.](cover.png){width="100%" fig-alt="Definition of beta: plasma pressure relative to a fixed reference magnetic pressure."}
+
+## Understanding beta
+
+Beta is the ratio of plasma pressure to magnetic pressure,
+
+$$\beta=\frac{2\mu_0\langle p\rangle}{B_{ref}^2}.$$
+
+The reference magnetic field must be specified when comparing configurations. A value near unity means the plasma pressure is comparable to the reference magnetic energy density. The normalized beta used in empirical tokamak performance studies is a different quantity.
+
+## Equilibrium is not stability
+
+An equilibrium solves the force-balance equation $\nabla p=\mathbf J\times\mathbf B$. Stability asks whether small perturbations grow around that equilibrium. Ideal MHD stability criteria depend not only on beta, but also on magnetic shear, geometry, pressure gradient and current distribution.
+
+The preprint examines high-beta equilibria with tailored profiles and analyzes ideal-MHD stability, including external kink behavior. Its question is whether the conventional interpretation of a beta limit can be modified for these particular configurations. The proposed equilibria motivate studying which profiles are needed and which modes constrain them.
+
+## What remains open
+
+A theoretical equilibrium that meets selected ideal criteria is not an experimental demonstration of sustained unity beta. Resistive and kinetic instabilities, transport, current drive, profile formation and operational access remain critical. No journal DOI matching this exact arXiv work was identified. The previously published high-beta PRL is related work, not asserted to be the same article. The cover compares normalized pressure scales, not stability boundaries.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/1703.01354)
+- [arXiv PDF](https://arxiv.org/pdf/1703.01354)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+
