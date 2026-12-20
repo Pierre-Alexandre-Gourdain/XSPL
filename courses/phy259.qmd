@@ -1,13 +1,95 @@
 ---
-title: "Plasma Physics: Astronomy to Z-Pinch"
-subtitle: "PHY 259 · Advanced undergraduate · University of Rochester"
-toc: false
+title: "Plasma Physics: from Astronomy to Z-pinches"
+subtitle: "PHY 259 · Undergraduate · University of Rochester"
+toc: true
 ---
 
-[Back to course portfolio](../teaching.qmd#course-portfolio)
+[Teaching](../teaching.qmd) · [Computational Physics Resources](../computational-physics.qmd)
 
-## Course overview
+How can the same physical principles describe the solar corona, accretion disks, laboratory fusion experiments and Z-pinches? This course, developed by Pierre-Alexandre Gourdain, introduces plasma physics by building models from individual particle motion to kinetic theory, fluid dynamics and magnetohydrodynamics (MHD). Python is used as a scientific instrument: derive, compute, visualize, compare with analytical results and assess the numerical error.
 
-Plasma physics through Python-based computational experimentation, connecting fundamental processes with astrophysics and fusion energy.
+These are permanent self-paced educational materials based on the original PHY 259 course. A background in classical mechanics, electromagnetism and mathematical physics is useful; prior expertise in plasma physics is not required. The [high school teachers summer school](../outreach/summer-school/index.qmd) is an accessible introduction to Python.
+
+## Explore the five chapters
+
+:::: {.education-grid}
+::: {.education-card}
+### [1 · Plasma physics and physical scales](phy259/01-introduction.qmd)
+
+Collective behavior, Debye length, plasma frequency, magnetization and plasma beta. When is each model appropriate?
+:::
+::: {.education-card}
+### [2 · Single-particle motion](phy259/02-particle-motion.qmd)
+
+Gravity, electric and magnetic forces, Larmor motion, crossed fields, numerical integration and guiding centers.
+:::
+::: {.education-card}
+### [3 · Collisions and collective effects](phy259/03-collisions.qmd)
+
+Coulomb collisions, plasma oscillations, shielding, Poisson solvers and particle-in-cell methods.
+:::
+::: {.education-card}
+### [4 · Kinetic theory and conservation laws](phy259/04-conservation.qmd)
+
+Velocity distributions, fluid moments, conservative fluxes, hydrodynamics and shock waves.
+:::
+::: {.education-card}
+### [5 · Magnetohydrodynamics](phy259/05-mhd.qmd)
+
+Generalized Ohm's law, Alfvén waves, magnetic diffusion and cylindrical Z-pinch equilibrium.
+:::
+::::
+
+## Work with the notebooks
+
+Each chapter contains short explanations and editable Python laboratories that run directly in the browser. The new computational companion notebooks are independently runnable using Python, NumPy and Matplotlib. They are not replacements for the longer original lecture notes, derivations or research-oriented code.
+
+<a href="../assets/phy259/phy259-companion-notebooks.zip" download>Download all five modern companion notebooks (ZIP)</a>
+
+For local use, install Python and JupyterLab in an environment:
+
+```bash
+python -m venv .venv
+# Linux / macOS: source .venv/bin/activate
+# PowerShell: .venv\Scripts\Activate.ps1
+python -m pip install jupyterlab numpy matplotlib
+jupyter lab
+```
+
+Open any notebook with a Python 3 kernel. The original notebooks may require SciPy, PyAMG, Numba, Plotly and IPyWidgets in addition; historical code and setup instructions are preserved but not fully retested. Avoid installing legacy versions or disabling Jupyter authentication.
+
+## Original lecture and computational materials
+
+| Original course material | Download |
+|---|---|
+| Course overview (Word) | <a href="../documents/phy259/overview.docx" download>Overview</a> |
+| Course information | <a href="../documents/phy259/Notebooks/Info.ipynb" download>Notebook</a> |
+| Introduction | <a href="../documents/phy259/Notebooks/Ch01-Introduction.ipynb" download>Notebook</a> |
+| Single-particle motion | <a href="../documents/phy259/Notebooks/Ch02-Single_particle_motion.ipynb" download>Notebook</a> |
+| Collisions in plasma | <a href="../documents/phy259/Notebooks/Ch03-Collisions_in_plasma.ipynb" download>Notebook</a> |
+| Conservation laws | <a href="../documents/phy259/Notebooks/Ch04-Conservation_laws.ipynb" download>Notebook</a> |
+| Magnetohydrodynamics | <a href="../documents/phy259/Notebooks/Ch05-Magnetohydrodynamics.ipynb" download>Notebook</a> |
+| Poisson solver (PyAMG) | <a href="../documents/phy259/Notebooks/Poisson.ipynb" download>Notebook</a> |
+| Perseus (advanced axisymmetric solver) | <a href="../documents/phy259/Notebooks/Perseus.ipynb" download>Notebook</a> |
+| Resistivity gradients | <a href="../documents/phy259/Notebooks/resistivity%20gradients.ipynb" download>Notebook</a> |
+| Brownian motion | <a href="../documents/phy259/Notebooks/examples/Brownian%20motion.ipynb" download>Notebook</a> |
+| Multiple plots | <a href="../documents/phy259/Notebooks/examples/multiple%20plots.ipynb" download>Notebook</a> |
+| Chapter 3 and 4 diagrams | <a href="../documents/phy259/Notebooks/ch03%20figures.pptx" download>Chapter 3</a> · <a href="../documents/phy259/Notebooks/ch04%20figures.pptx" download>Chapter 4</a> |
+
+## Historical homework {#historical-homework}
+
+The original 2018 homework notebooks include historical problem statements and worked solutions. They are intended here for independent study, not as current assignments or course deadlines. Attempt the problems before reading their solutions.
+
+| Homework | Topics | Original notebook |
+|---|---|---|
+| 1 | ODE convergence, electrostatic deflection, electric field | <a href="../documents/phy259/homeworks/HW01.ipynb" download>HW01</a> |
+| 2 | Larmor radius, exponential integration, crossed fields | <a href="../documents/phy259/homeworks/HW02.ipynb" download>HW02</a> |
+| 3 | Many-particle Coulomb collisions and plasma oscillations | <a href="../documents/phy259/homeworks/HW03.ipynb" download>HW03</a> |
+| 4 | Collision frequencies and Debye shielding | <a href="../documents/phy259/homeworks/HW04.ipynb" download>HW04</a> |
+| 5 | Particle velocity distributions and moments | <a href="../documents/phy259/homeworks/HW05.ipynb" download>HW05</a> |
+| 6 | Incompressibility and grid-based electric forces | <a href="../documents/phy259/homeworks/HW06.ipynb" download>HW06</a> |
+| 7 | Fluid simulations, Mach number and flow diagnostics | <a href="../documents/phy259/homeworks/HW07.ipynb" download>HW07</a> |
+
+The teaching materials are free to use for educational purposes; please credit the original course and XSPL, University of Rochester, and respect the rights of third-party material.
 
 [Department of Physics and Astronomy](https://www.sas.rochester.edu/pas/)

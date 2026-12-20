@@ -5,10 +5,16 @@ project:
     - assets/
     - "documents/high_school_teachers_summer_school/*.ipynb"
     - "documents/high_school_teachers_summer_school/figures.pptx"
+    - "documents/phy259/overview.docx"
+    - "documents/phy259/Notebooks/*.ipynb"
+    - "documents/phy259/Notebooks/*.pptx"
+    - "documents/phy259/Notebooks/examples/*.ipynb"
+    - "documents/phy259/homeworks/*.ipynb"
   render:
     - "*.qmd"
     - "papers/**/index.qmd"
     - "courses/*.qmd"
+    - "courses/phy259/*.qmd"
     - "ai-education/*.qmd"
     - "outreach/summer-school/*.qmd"
 
@@ -56,4 +62,5 @@ format:
 
 execute:
   freeze: auto
+
 

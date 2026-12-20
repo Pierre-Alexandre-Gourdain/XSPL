@@ -1,0 +1,114 @@
+---
+title: "Single-particle motion"
+subtitle: "PHY 259 · Chapter 2 — Plasma Physics"
+toc: true
+---
+
+[Course overview](../phy259.qmd) · [Computational Physics Resources](../../computational-physics.qmd)
+
+The original chapter progresses from gravity and electrostatic motion to magnetic gyration, crossed fields, relativistic exponential integration and guiding centers. Here we test the numerical methods against exact trajectories before applying them to more complex fields.
+
+<a href="../../documents/phy259/Notebooks/Ch02-Single_particle_motion.ipynb" download>Original chapter notebook</a> · <a href="../../assets/phy259/notebooks/02-particle-motion.ipynb" download>Download modern companion notebook</a>
+
+Each laboratory is self-contained. Edit the parameters or code and select **Run Python**. The first run loads Python and its scientific libraries; offline use is possible in Jupyter with the downloaded notebook.
+
+## Physical regimes
+
+Gravity and electrostatic forces can be treated with Newton's law when speeds are small compared with the speed of light. In a magnetic field the gyrofrequency and gyroradius set the time and length scales, and a guiding-center model averages over the gyro-orbit when fields vary slowly across it. For relativistic motion one instead evolves momentum $\mathbf p=\gamma m\mathbf v$, with $\gamma=(1-v^2/c^2)^{-1/2}$; the original notebook develops a field-tensor formulation. The examples below isolate nonrelativistic methods and their verification.
+
+## ODE integration and convergence {#ode-convergence}
+
+For constant acceleration $a=qE/m$, $x=x_0+v_0t+at^2/2$. Explicit Euler advances position with the old velocity; velocity Verlet is exact for constant acceleration. A refinement study separates discretization error from physical effects.
+
+![Default output of the ode integration and convergence classroom example; calculated from the code below.](../../assets/phy259/02-particle-motion-preview.png)
+
+<div class="school-lab">
+<label for="phy-lab-1">Python code — editable</label>
+<textarea id="phy-lab-1" class="school-code" rows="16" spellcheck="false" aria-label="ODE integration and convergence Python code">import numpy as np
+import matplotlib.pyplot as plt
+a,T=2.,1.  # normalized acceleration and time
+Ns=np.array([10,20,40,80,160,320])
+err=[]
+for N in Ns:
+    h=T/N; x=v=0.
+    for _ in range(N):
+        x+=h*v
+        v+=h*a
+    err.append(abs(x-.5*a*T*T))
+plt.loglog(T/Ns,err,&quot;o-&quot;,label=&quot;Euler error&quot;)
+plt.loglog(T/Ns,.5*a*T*(T/Ns),&quot;--&quot;,label=&quot;First-order reference&quot;)
+plt.xlabel(&quot;Time step&quot;); plt.ylabel(&quot;Absolute position error&quot;); plt.legend(); plt.show()
+print(&quot;Measured order:&quot;,np.polyfit(np.log(T/Ns),np.log(err),1)[0])
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Investigate.** Change Euler to a second-order update and compare with the analytical solution. Explain why a log-log slope estimates convergence order.
+
+## Gyromotion and the Boris pusher {#boris}
+
+For nonrelativistic motion, $\dot{\mathbf v}=(q/m)(\mathbf E+\mathbf v\times\mathbf B)$. A magnetic field does no work. The Boris rotation splits electric kicks and magnetic rotation, preserving speed for $\mathbf E=0$. In constant fields the exact perpendicular drift is $\mathbf E\times\mathbf B/B^2$. Here all quantities are normalized with $q/m=1$; the original notebook also develops relativistic field-tensor exponential integrators.
+
+<div class="school-lab">
+<label for="phy-lab-2">Python code — editable</label>
+<textarea id="phy-lab-2" class="school-code" rows="20" spellcheck="false" aria-label="Gyromotion and the Boris pusher Python code">import numpy as np
+import matplotlib.pyplot as plt
+E=np.array([.2,0.,0.]); B=np.array([0.,0.,1.])
+dt,steps=.05,1200
+r=np.zeros(3); v=np.array([.6,0.,0.])
+drift=np.cross(E,B)/np.dot(B,B)
+traj=[r.copy()]; speeds=[]
+for _ in range(steps):
+    vm=v+E*dt/2
+    t=B*dt/2; s=2*t/(1+np.dot(t,t))
+    vp=vm+np.cross(vm,t)
+    v=vm+np.cross(vp,s)+E*dt/2
+    r+=v*dt
+    traj.append(r.copy()); speeds.append(np.linalg.norm(v-drift))
+traj=np.array(traj)
+plt.plot(traj[:,0],traj[:,1]); plt.axis(&quot;equal&quot;)
+plt.xlabel(&quot;x (normalized)&quot;); plt.ylabel(&quot;y (normalized)&quot;); plt.show()
+print(&quot;Expected drift:&quot;,drift,&quot;Measured:&quot;,traj[-1]/(steps*dt))
+print(&quot;Range of drift-frame speed:&quot;,np.ptp(speeds))
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Investigate.** Set E to zero, verify speed conservation, then change dt. Compare the Larmor radius and the drift with their analytical values.
+
+## Matrix-exponential integration {#exponential}
+
+For constant $B_z$ and zero electric field, the velocity satisfies $\dot{\mathbf v}=A\mathbf v$ with $A=\Omega\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ and $\Omega=qB_z/m$. Since $A^2=-\Omega^2I$, $e^{A\Delta t}=I\cos(\Omega\Delta t)+(A/\Omega)\sin(\Omega\Delta t)$. This is an exact velocity update in this special case. The original chapter generalizes the exponential to the relativistic four-velocity and field tensor; the following comparison isolates the integrator principle.
+
+<div class="school-lab">
+<label for="phy-lab-3">Python code — editable</label>
+<textarea id="phy-lab-3" class="school-code" rows="15" spellcheck="false" aria-label="Matrix-exponential integration Python code">import numpy as np
+import matplotlib.pyplot as plt
+omega,dt=1.,.15
+A=omega*np.array([[0.,1.],[-1.,0.]])
+M=np.cos(omega*dt)*np.eye(2)+np.sin(omega*dt)*A/omega
+vE=vX=np.array([1.,0.])
+euler=[1.]; exact=[1.]
+for _ in range(120):
+    vE=vE+dt*(A@vE); vX=M@vX
+    euler.append(np.dot(vE,vE)); exact.append(np.dot(vX,vX))
+plt.plot(np.arange(121)*dt,euler,label=&quot;Euler&quot;)
+plt.plot(np.arange(121)*dt,exact,label=&quot;Exponential&quot;)
+plt.xlabel(&quot;Time&quot;); plt.ylabel(&quot;Kinetic energy / initial energy&quot;)
+plt.legend(); plt.show()
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Investigate.** Compare the energy error as dt decreases. Explain why a skew-symmetric continuous generator produces a rotation rather than amplification.
+
+## Going further
+
+For the relativistic Lorentz factor, electromagnetic field tensor and exponential integration with matrix exponentials, consult the original chapter and [Historical assignments 1–2](../phy259.qmd#historical-homework).
+
+**Next:** [Chapter 3 — Collisions and collective effects](03-collisions.qmd)
+
+<script defer src="../../assets/summer-school/labs.js"></script>
