@@ -125,23 +125,31 @@ The five covers are AI-assisted editorial interpretations of research figures, n
 **2025**
 
 [Flux compression for magnetized warm dense matter](https://hdl.handle.net/1802/38781)
+
+Laser-driven magnetic flux compression for studies of strongly magnetized warm dense matter.
 :::
 
 ::: {.xspl-thesis-card}
 **2025**
 
 [Laser X-pinch triggering: theory, computation and diagnostic applications](https://hdl.handle.net/1802/38719)
+
+The formation, triggering and evolution of X-pinches as soft X-ray sources.
 :::
 
 ::: {.xspl-thesis-card}
 **2023**
 
 [A novel pulsed-power experiment for exploring the effect of magnetic field geometry and flow rotation on plasmas emulating protostellar jets](https://hdl.handle.net/1802/37723)
+
+Scaled laboratory experiments and simulations exploring the role of axial magnetic fields and rotation in protostellar jet analogues.
 :::
 
 ::: {.xspl-thesis-card}
 **2022**
 
 [Elucidation of magnetic field generation via laser-target illumination in the magnetohydrodynamic framework](https://hdl.handle.net/1802/37081)
+
+Magnetic-field generation in laser-driven plasmas, including the Biermann battery mechanism.
 :::
 ::::
