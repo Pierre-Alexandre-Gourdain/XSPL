@@ -106,3 +106,8 @@ Added seven labeled vector concept maps with matching standalone TikZ sources un
 ### Complete concept map set
 
 Owner requested all ten individual maps plus overview and removal of TikZ download links. Added inference, creativity, internalization and assessment SVGs and parallel TikZ sources. Embedded at corresponding headings and removed download links on all four pages. Retained source files in repository for maintenance. Changes committed directly to main; build and visual verification pending.
+
+
+### AI framework PDF
+
+Linked owner-uploaded assets/education/AI_framework_concept_maps.pdf directly below the overview diagram on ai-education.qmd. Committed to main; deployment verification pending.
