@@ -31,6 +31,7 @@ Theory, experiment, computation, diagnostics, applied mathematics and scientific
 ## Future website organization
 
 - Each approved research area gets an overview page introducing its scientific questions, active projects, relevant illustrations, associated publications, methods and open questions.
+- Give each research area a distinctive cover derived from the best approved scientific data or figures in the relevant papers, as specified in the editorial guide. Establish the cover selection and its provenance with the owner. Do not make generic illustrations the permanent area imagery.
 - Each paper summary remains in one location. Area listings can display the same article via shared metadata.
 - Keep a separate searchable publication archive; an article should carry explicit publication status and source metadata.
 - Only describe active research programs and personnel when confirmed by the owner or verified authoritative sources.

@@ -49,3 +49,7 @@ The owner confirmed the merger of Extreme States of Matter into Laboratory Astro
 ## 2026-12-19 — Magnetized Plasma Dynamics confirmed
 
 The owner confirmed that Magnetized Plasma Dynamics should remain an independent research area, not be absorbed into Laboratory Astrophysics or Fusion Science. The research framework has been updated; other taxonomy decisions and public site changes are pending.
+
+## 2026-12-19 — Data-driven research-area imagery
+
+The owner confirmed that the best data from the papers will be used to create the research-area pictures. Added the requirement to the editorial guide and research framework; covers are to be selected for their scientific representativeness and visual quality, with figure/DOI or dataset provenance, faithful rendering and appropriate permission. Actual covers will be created after selecting and reviewing relevant publications and source data with the owner. No visuals or public pages changed in this commit.

@@ -64,6 +64,8 @@ Aim for one strong visual at the top and additional meaningful illustrations as 
 - For any figure whose rights are uncertain, link to the source rather than reproduce it. Do not commit sensitive files or unapproved manuscripts.
 - Existing starter covers and hero art are explicitly analytical illustrations; replace them over time with owner-approved research imagery.
 
+**Research-area covers (owner-confirmed):** Build each area’s signature image from the strongest scientifically representative data and figures in approved research papers. Select imagery for physical relevance, quality, legibility and distinctiveness—not merely visual spectacle or selectively favorable results. When original numerical or experimental data is available, replot it faithfully with consistent editorial styling and retain the physical meaning, units and scale; when only a published figure is available, use an authorized reproduction or a clearly attributed, appropriately permitted crop. Do not invent missing data or turn schematic art into evidence. Preserve the source paper/DOI, figure or dataset identifier, type of evidence, processing performed (if any), and permission/provenance in a record alongside the asset. For stylized covers, link to the full uncropped figure or source paper, with a readable caption identifying what is shown. If approved imagery is unavailable, leave the cover undecided or use a clearly labeled temporary illustration for review—never substitute a generic image as if it were laboratory data.
+
 **Core rule:** Never allow attractive imagery to be mistaken for quantitative or experimental evidence.
 
 ## 6. Mathematics must convey insight
