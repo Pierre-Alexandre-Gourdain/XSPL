@@ -10,6 +10,10 @@ Computational physics connects mathematical models to the behavior of physical s
 :::
 
 
+```{=html}
+<figure class="research-hero-figure"><img src="assets/research/nodal-rbf.webp" alt="Offset curves representing nodal basis functions, with paired peaks approaching a single central peak" width="1500" height="1000"><figcaption>AI-assisted editorial adaptation of Figure 6 from the nodal radial basis-function study. The number, spacing and shape of curves have been stylized; the single central peak is retained. This illustration is not a quantitative basis-function plot. <a href="https://www.math.ualberta.ca/ijnam/Volume-20-2023/No-3-23/2023-03-07.pdf">Original figure and paper</a>.</figcaption></figure>
+```
+
 ## Scientific questions
 
 - How can numerical methods resolve strongly coupled physical processes across spatial and temporal scales?

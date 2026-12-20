@@ -10,6 +10,10 @@ Magnetic fields can profoundly influence the collective behavior of plasmas. Thi
 :::
 
 
+```{=html}
+<figure class="research-hero-figure"><img src="assets/research/radial-foil-kink.webp" alt="Stylized radial foil simulation showing a kink in the central narrow plasma column and curved flow lines" width="1500" height="1000"><figcaption>AI-assisted editorial adaptation of Figure 4(c) of Gourdain et al., illustrating the kinked plasma column and surrounding flows in a radial-foil simulation. Surface and flow-line geometry and colors have been stylized; the image is not numerical data. <a href="https://doi.org/10.1063/1.3677887">Original figure and paper</a>.</figcaption></figure>
+```
+
 ## Scientific questions
 
 - What determines the stability of a magnetized plasma?

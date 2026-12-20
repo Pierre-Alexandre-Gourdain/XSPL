@@ -30,7 +30,10 @@ Hall effects in plasma jets · Extreme states of matter
 ::::
 :::::
 
-::::: {.research-area-card}
+::::: {.research-area-card .has-cover}
+```{=html}
+<a class="research-card-media" href="research-magnetized-plasma-dynamics.html" aria-label="Explore Magnetized Plasma Dynamics"><img src="assets/research/radial-foil-kink.webp" alt="Stylized radial foil simulation showing a kink in the central narrow plasma column and curved flow lines" width="1500" height="1000"></a>
+```
 
 :::: {.research-card-copy}
 ## [Magnetized Plasma Dynamics](research-magnetized-plasma-dynamics.qmd)
@@ -67,7 +70,10 @@ High-beta equilibria · MagLIF on Z
 ::::
 :::::
 
-::::: {.research-area-card}
+::::: {.research-area-card .has-cover}
+```{=html}
+<a class="research-card-media" href="research-computational-physics.html" aria-label="Explore Computational Physics"><img src="assets/research/nodal-rbf.webp" alt="Offset curves representing nodal basis functions, with paired peaks approaching a single central peak" width="1500" height="1000"></a>
+```
 
 :::: {.research-card-copy}
 ## [Computational Physics](research-computational-physics.qmd)
@@ -84,7 +90,10 @@ Nodal radial basis functions · Numerical equilibria
 ::::
 :::::
 
-::::: {.research-area-card}
+::::: {.research-area-card .has-cover}
+```{=html}
+<a class="research-card-media" href="research-fundamental-theoretical-physics.html" aria-label="Explore Fundamental Theoretical Physics"><img src="assets/research/spherical-lattice.webp" alt="A spherical shell with a roughly uniform distribution of small points on its surface" width="1500" height="1000"></a>
+```
 
 :::: {.research-card-copy}
 ## [Fundamental Theoretical Physics](research-fundamental-theoretical-physics.qmd)
@@ -103,7 +112,7 @@ Spherical lattices · Relativistic wave physics
 ::::::
 
 ::: {.research-caption-note}
-Cover imagery is an AI-assisted editorial interpretation of figures from scientific papers; Source papers are linked from the corresponding research areas.
+Cover imagery is an AI-assisted editorial interpretation of figures from scientific papers. Source papers are linked from the corresponding research areas.
 :::
 
 [Browse selected publications →](publications.qmd)

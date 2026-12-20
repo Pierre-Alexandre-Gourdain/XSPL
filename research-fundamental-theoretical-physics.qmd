@@ -10,6 +10,10 @@ Fundamental theoretical physics seeks to understand the principles governing mat
 :::
 
 
+```{=html}
+<figure class="research-hero-figure"><img src="assets/research/spherical-lattice.webp" alt="A spherical shell with a roughly uniform distribution of small points on its surface" width="1500" height="1000"><figcaption>AI-assisted editorial interpretation of Figure 1 in the spherical-lattice study, representing point nuclei constrained to a spherical surface. Point locations, color and count are illustrative; colors do not denote different species or measured values. <a href="https://arxiv.org/abs/2410.04311">Original figure and paper</a>.</figcaption></figure>
+```
+
 ## Scientific questions
 
 - What physical principles and mathematical structures govern the coupled dynamics of matter and fields?
