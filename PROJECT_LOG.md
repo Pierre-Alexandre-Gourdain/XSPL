@@ -101,3 +101,8 @@ Adapted owner-provided AI_concept_maps_extended(2).pdf (21 pages, ten maps) into
 ### Concept map revision
 
 Added seven labeled vector concept maps with matching standalone TikZ sources under assets/education. Replaced overview Mermaid with SVG and embedded six chapter figures at corresponding headings. SVGs and TikZ are parallel representations of the source map data, not compiled TikZ output. Build, TikZ compilation and visual inspection pending. PR #3 remains draft, as requested before publication.
+
+
+### Complete concept map set
+
+Owner requested all ten individual maps plus overview and removal of TikZ download links. Added inference, creativity, internalization and assessment SVGs and parallel TikZ sources. Embedded at corresponding headings and removed download links on all four pages. Retained source files in repository for maintenance. Changes committed directly to main; build and visual verification pending.
