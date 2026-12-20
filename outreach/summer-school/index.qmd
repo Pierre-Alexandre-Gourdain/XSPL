@@ -1,0 +1,103 @@
+---
+title: "High School Teachers Summer School"
+subtitle: "Python programming for STEM education"
+toc: true
+---
+
+[Outreach](../../outreach.qmd)
+
+Scientific computing allows teachers and students to explore mathematical ideas, test predictions and investigate physical systems that would be difficult to reproduce in a classroom. This beginner-oriented summer school, developed by Pierre Gourdain at the University of Rochester, starts with a few lines of Python and progresses to a computational plasma model.
+
+You do not need to become a professional programmer to use these materials. Start with the problems that interest you, change a parameter, look at the results and discuss the underlying science.
+
+The original summer-school syllabus acknowledges support from the National Science Foundation and the Physics Frontier Center for Matter at Atomic Pressures. This page is a permanent self-paced teaching resource, not an announcement of an upcoming event.
+
+## Explore the course
+
+::: {.summer-school-grid}
+::: {.outreach-feature}
+### [Day 1 · Morning](day-1-morning.qmd)
+
+**Python fundamentals**
+
+Variables, decisions, functions, baseball statistics and the gravitational force.
+
+[Open lessons and run Python](day-1-morning.qmd)
+:::
+::: {.outreach-feature}
+### [Day 1 · Afternoon](day-1-afternoon.qmd)
+
+**Arrays, plots and motion**
+
+NumPy, Matplotlib, Newton's laws, numerical integration and trajectories.
+
+[Open lessons and run Python](day-1-afternoon.qmd)
+:::
+::: {.outreach-feature}
+### [Day 2 · Morning](day-2-morning.qmd)
+
+**Geometry and electrostatics**
+
+Parametric curves, fractals, 2D plotting, Coulomb's law and particle motion.
+
+[Open lessons and run Python](day-2-morning.qmd)
+:::
+::: {.outreach-feature}
+### [Day 2 · Afternoon](day-2-afternoon.qmd)
+
+**Interactive models and plasma physics**
+
+Waves, charge deposition, grids, Poisson's equation and a small particle-in-cell simulation.
+
+[Open lessons and run Python](day-2-afternoon.qmd)
+:::
+:::
+
+### Day 3 — Proposed advanced sessions
+
+The original three-day syllabus plans advanced NumPy and Matplotlib, gravitational systems, smoothed particle hydrodynamics (SPH), star formation and a project on planetary formation. The corresponding session notebooks are not included in the source collection; these topics are listed for context, not offered as completed lessons.
+
+## Using these materials
+
+Each online lesson contains a short explanation, editable Python code and a classroom question. Run the example, make a prediction and change parameters. No account or local installation is required for the browser exercises, but the browser must be able to download the Python runtime and scientific packages. The first run may take a little time.
+
+For a full classroom session, download the notebook and use Jupyter. The modern companion notebooks use Python, NumPy and Matplotlib; the optional notebook widget example uses IPyWidgets.
+
+```bash
+python -m venv .venv
+# macOS / Linux:
+source .venv/bin/activate
+# Windows PowerShell: .venv\Scripts\Activate.ps1
+python -m pip install jupyterlab numpy matplotlib ipywidgets
+jupyter lab
+```
+
+Open a downloaded notebook and select a Python 3 kernel. Run the cells from top to bottom. Keep a separate copy for each experiment. The notebook server's normal authentication should remain enabled.
+
+## Download the classroom editions
+
+These are updated companions to the original notebooks: short, independently runnable examples, with classroom activities. Participant editions include blank cells for explorations; instructor editions include discussion prompts. Both include the runnable starting examples.
+
+| Session | Instructor | Participant |
+|---|---|---|
+| Python fundamentals | <a href="../../assets/summer-school/notebooks/day-1-morning-instructor.ipynb" download>Notebook</a> | <a href="../../assets/summer-school/notebooks/day-1-morning-participant.ipynb" download>Notebook</a> |
+| Arrays and motion | <a href="../../assets/summer-school/notebooks/day-1-afternoon-instructor.ipynb" download>Notebook</a> | <a href="../../assets/summer-school/notebooks/day-1-afternoon-participant.ipynb" download>Notebook</a> |
+| Geometry and electrostatics | <a href="../../assets/summer-school/notebooks/day-2-morning-instructor.ipynb" download>Notebook</a> | <a href="../../assets/summer-school/notebooks/day-2-morning-participant.ipynb" download>Notebook</a> |
+| Interactive models and PIC | <a href="../../assets/summer-school/notebooks/day-2-afternoon-instructor.ipynb" download>Notebook</a> | <a href="../../assets/summer-school/notebooks/day-2-afternoon-participant.ipynb" download>Notebook</a> |
+
+<a href="../../assets/summer-school/classroom-notebooks.zip" download>Download all eight classroom notebooks (ZIP)</a>
+
+## Original summer school materials
+
+The original syllabus and notebooks retain the original instruction, exercises, solutions, figures and more advanced examples. These historical materials may require additional dependencies (such as PyAMG and EinsteinPy), and some cells need updating for modern Python environments. The participant originals intentionally contain unfinished exercises. For a first experience, use the classroom editions above.
+
+| Session | Instructor original | Participant original |
+|---|---|---|
+| Day 1 · Morning | <a href="../../documents/high_school_teachers_summer_school/Day%201%20-%20Morning.ipynb" download>Download</a> | <a href="../../documents/high_school_teachers_summer_school/Sharing%20-%20Day%201%20-%20Morning.ipynb" download>Download</a> |
+| Day 1 · Afternoon | <a href="../../documents/high_school_teachers_summer_school/Day%201%20-%20Afternoon.ipynb" download>Download</a> | <a href="../../documents/high_school_teachers_summer_school/Sharing%20-%20Day%201%20-%20Afternoon.ipynb" download>Download</a> |
+| Day 2 · Morning | <a href="../../documents/high_school_teachers_summer_school/Day%202%20-%20Morning.ipynb" download>Download</a> | <a href="../../documents/high_school_teachers_summer_school/Sharing%20-%20Day%202%20-%20Morning.ipynb" download>Download</a> |
+| Day 2 · Afternoon | <a href="../../documents/high_school_teachers_summer_school/Day%202%20-%20Afternoon.ipynb" download>Download</a> | <a href="../../documents/high_school_teachers_summer_school/Sharing%20-%20Day%202%20-%20Afternoon.ipynb" download>Download</a> |
+
+<a href="../../documents/high_school_teachers_summer_school/Syllabus.ipynb" download>Original syllabus notebook</a> · <a href="../../documents/high_school_teachers_summer_school/figures.pptx" download>Original vector diagrams (PowerPoint)</a>
+
+The educational materials are provided free of charge for use and adaptation in teaching. Please credit Pierre Gourdain and XSPL, University of Rochester, when sharing adapted versions; respect any third-party material's original attribution and permissions.

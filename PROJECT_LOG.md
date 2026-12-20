@@ -111,3 +111,9 @@ Owner requested all ten individual maps plus overview and removal of TikZ downlo
 ### AI framework PDF
 
 Linked owner-uploaded assets/education/AI_framework_concept_maps.pdf directly below the overview diagram on ai-education.qmd. Committed to main; deployment verification pending.
+
+
+## 2026-12-19 — High School Teachers Summer School
+
+Owner approved a permanent, freely usable outreach resource. Added a program landing page and four session pages derived from the syllabus and instructor/participant notebooks in documents/high_school_teachers_summer_school. Added 13 independent editable Python examples, eight modern classroom notebooks and ZIP, and links to all original notebooks and figures. Examples tested independently with local Python, NumPy and Matplotlib; gravitational integration labeled semi-implicit Euler or velocity Verlet correctly, simplified electrostatic PIC is a dimensionless periodic CIC/FFT model, not the original PyAMG implementation. Original Day 3 sessions absent; syllabus only. Original notebooks unchanged and not revalidated; old authentication-disabled setup notes excluded. Pinned browser worker uses Pyodide 0.27.7; JavaScript syntax checked, actual browser execution and Quarto deployment require verification. Added explicit render scope for summer-school, course and AI-education pages and original resource patterns. Preserve original source and maintain companion/simplified distinction.
+

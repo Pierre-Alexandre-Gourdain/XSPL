@@ -1,0 +1,110 @@
+---
+title: "Python fundamentals"
+subtitle: "Day 1 · Morning — High School Teachers Summer School"
+toc: true
+---
+
+[Outreach](../../outreach.qmd) / [Summer school](index.qmd)
+
+No prior programming experience required. Use Python as a calculator, then turn a calculation into a reusable scientific function.
+
+<a href="../../assets/summer-school/notebooks/day-1-morning-instructor.ipynb" download>Download worked notebook</a> · <a href="../../assets/summer-school/notebooks/day-1-morning-participant.ipynb" download>Download participant notebook</a>
+
+Each example is independent. Edit the Python code, select **Run Python**, and compare the result with your prediction. The first run downloads the Python runtime; a school network may block it. You can always download the notebook instead.
+
+## Variables and decisions
+
+Python names store values: numbers, strings, lists and Boolean values. A loop repeats an operation; an `if` statement makes a decision. Predict the result before running the code.
+
+<div class="school-lab">
+<label for="lab-1">Python code — editable</label>
+<textarea id="lab-1" class="school-code" rows="7" spellcheck="false" aria-label="Variables and decisions Python code">temperature_C = [12, 18, 21, 25, 29]
+for value in temperature_C:
+    if value &gt;= 20:
+        print(value, &quot;degrees C: warm&quot;)
+    else:
+        print(value, &quot;degrees C: cool&quot;)
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Classroom activity.** Change the threshold to 25 °C. How many observations are classified as warm?
+
+::: {.callout-tip collapse="true"}
+## Hint
+Change only the number in the if statement.
+:::
+
+## Data and histograms
+
+The original school introduced statistics with a list of fictional baseball players. Here a reproducible set of synthetic batting averages illustrates the distinction between individual observations and a distribution. A histogram groups values into intervals.
+
+![Synthetic baseball batting averages, using the example seed.](../../assets/summer-school/day-1-morning-preview.png){width="85%"}
+
+<div class="school-lab">
+<label for="lab-2">Python code — editable</label>
+<textarea id="lab-2" class="school-code" rows="11" spellcheck="false" aria-label="Data and histograms Python code">import numpy as np
+import matplotlib.pyplot as plt
+rng = np.random.default_rng(42)
+averages = np.clip(rng.normal(0.27, 0.035, 40), 0, 1)
+print(&quot;Mean batting average:&quot;, round(averages.mean(), 3))
+plt.hist(averages, bins=8, edgecolor=&quot;white&quot;)
+plt.xlabel(&quot;Batting average&quot;)
+plt.ylabel(&quot;Number of players&quot;)
+plt.title(&quot;Synthetic baseball data&quot;)
+plt.show()
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Classroom activity.** Compare 4, 8 and 16 bins. Does the mean change?
+
+::: {.callout-tip collapse="true"}
+## Hint
+Change bins but keep the same random seed.
+:::
+
+## A function for gravity
+
+The magnitude of the gravitational force between two point masses is
+
+$$F=G\frac{m_1m_2}{r^2}.$$
+
+Use SI units: masses in kilograms, separation in meters and force in newtons. A function makes this physical law reusable. A check prevents a zero separation.
+
+<div class="school-lab">
+<label for="lab-3">Python code — editable</label>
+<textarea id="lab-3" class="school-code" rows="14" spellcheck="false" aria-label="A function for gravity Python code">def gravitational_force(m1, m2, r):
+    if r &lt;= 0 or m1 &lt; 0 or m2 &lt; 0:
+        raise ValueError(&quot;Use nonnegative masses and positive separation.&quot;)
+    G = 6.67430e-11
+    return G * m1 * m2 / r**2
+
+earth = 5.972e24
+moon = 7.342e22
+distance = 384400e3
+print(f&quot;Earth–Moon force: {gravitational_force(earth, moon, distance):.3e} N&quot;)
+print(&quot;Ratio at twice the distance:&quot;,
+      gravitational_force(earth, moon, 2*distance) /
+      gravitational_force(earth, moon, distance))
+</textarea>
+<div class="school-lab-actions"><button type="button" class="school-run">Run Python</button><button type="button" class="school-stop" disabled>Stop</button><button type="button" class="school-reset">Reset code</button></div>
+<div class="school-output" aria-live="polite"></div>
+</div>
+
+**Classroom activity.** What happens if the separation is tripled? Test your prediction and try an invalid distance.
+
+::: {.callout-tip collapse="true"}
+## Hint
+The force varies as the inverse square of distance.
+:::
+
+## Teaching in the classroom
+
+Teaching connection: convert familiar algebraic expressions into functions. Ask students to explain their predictions before they execute code.
+
+**Continue:** [Day 1 · Afternoon — Arrays, plots and motion](day-1-afternoon.qmd)
+
+<script defer src="../../assets/summer-school/labs.js"></script>

@@ -12,3 +12,13 @@ toc: false
 A mathematics program for high school students. Its focus is mathematical thinking and problem solving.
 :::
 
+::: {.outreach-feature}
+<div class="eyebrow">RESOURCES FOR STEM TEACHERS</div>
+
+## High School Teachers Summer School
+
+Explore Python programming for STEM education, from mathematical functions and gravitational motion to electrostatics and computational plasma physics. Free, self-paced lessons include editable Python examples and downloadable classroom and original notebooks.
+
+[Explore the summer school](outreach/summer-school/index.qmd){.xspl-button}
+:::
+

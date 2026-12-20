@@ -3,9 +3,14 @@ project:
   output-dir: _site
   resources:
     - assets/
+    - "documents/high_school_teachers_summer_school/*.ipynb"
+    - "documents/high_school_teachers_summer_school/figures.pptx"
   render:
     - "*.qmd"
     - "papers/**/index.qmd"
+    - "courses/*.qmd"
+    - "ai-education/*.qmd"
+    - "outreach/summer-school/*.qmd"
 
 website:
   title: "XSPL"
@@ -51,3 +56,4 @@ format:
 
 execute:
   freeze: auto
+

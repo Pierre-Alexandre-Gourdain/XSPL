@@ -94,3 +94,23 @@ figcaption { color:var(--xspl-muted); font-size:.85rem; }
 .research-paper-link p:first-child { font:600 1.18rem/1.4 Georgia,serif; margin-bottom:.3rem; }
 .research-paper-link p:last-child { font-size:.88rem; color:var(--xspl-muted); }
 @media(max-width:700px) { .research-area-grid { grid-template-columns:1fr; gap:1.2rem; } .research-area-card.has-cover:last-child { display:flex; } }
+
+/* Summer school teaching cards and independent Python laboratories */
+.summer-school-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:1.5rem 0; }
+.summer-school-grid .outreach-feature { margin:0; padding:1.3rem; }
+.summer-school-grid .outreach-feature h3 { margin-top:0; font-size:1.35rem; }
+.summer-school-grid .outreach-feature a { color:#ffc18a; }
+.summer-school-grid .outreach-feature p { font-size:1rem; }
+.school-lab { margin:1.2rem 0; background:#fff; border:1px solid var(--xspl-rule); border-top:3px solid var(--xspl-copper); padding:1rem; min-width:0; }
+.school-lab label { display:block; font-weight:600; font-size:.9rem; margin-bottom:.5rem; }
+.school-code { width:100%; min-width:0; box-sizing:border-box; font: .87rem/1.5 monospace; color:#102337; background:#f8f6f0; border:1px solid #bab8b2; resize:vertical; padding:.75rem; white-space:pre; overflow:auto; tab-size:4; display:block; }
+.school-lab-actions { display:flex; flex-wrap:wrap; gap:.5rem; margin:.75rem 0; }
+.school-lab-actions button { border:1px solid #102337; padding:.5rem .8rem; background:#fff; color:#102337; border-radius:3px; font-size:.9rem; }
+.school-lab-actions .school-run { background:#102337; color:#fff; font-weight:700; }
+.school-lab-actions button:disabled { opacity:.48; cursor:not-allowed; }
+.school-output:empty { display:none; }
+.school-output { border-top:1px solid var(--xspl-rule); padding:.75rem 0 0; overflow-wrap:anywhere; font-size:.9rem; }
+.school-output pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+.school-output img { display:block; max-width:100%; height:auto; margin:.75rem auto; }
+@media(max-width:680px) { .summer-school-grid{grid-template-columns:1fr;} .school-lab{padding:.65rem;} }
+

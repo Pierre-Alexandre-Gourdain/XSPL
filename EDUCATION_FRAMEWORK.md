@@ -12,6 +12,7 @@ Teaching develops scientific understanding and expertise. Outreach aims to inspi
 ## Outreach
 
 - **Mathletes** — the owner-confirmed name of a high-school mathematics program. Mathletes belongs in Outreach, not Teaching. The initial page describes it only at a high level; confirm actual program purpose, activities, format, eligibility, materials, contact information, scheduling, and any application procedure before adding particulars. Do not invent details or imply active enrollment.
+- **High School Teachers Summer School** — a permanent, freely accessible Python/STEM resource with four documented sessions, companion browser laboratories, original and modern classroom notebooks, and a clearly labeled Day 3 planned syllabus. Preserve the original notebooks; clearly distinguish simplified teaching models from research simulations.
 - Potential further outreach categories, still to be reviewed: accessible physics explanations, scientific demonstrations, and public engagement. Do not advertise actual events or opportunities until confirmed.
 
 ## Presentation and material rules
@@ -21,3 +22,4 @@ Teaching develops scientific understanding and expertise. Outreach aims to inspi
 - For high-school audiences, communicate mathematical and scientific ideas at an appropriate level; use relevant challenges and demonstrations when the owner confirms the program's format.
 - Never publish student-specific information, images of minors, or restricted course materials without proper authorization. Do not claim registrations, dates or events that have not been confirmed.
 - Establish substantive, approved resources progressively. Avoid links to nonexistent pages and avoid presenting planned content as available.
+
