@@ -1,0 +1,22 @@
+---
+title: "Magnetized Plasma Dynamics"
+toc: false
+---
+
+[← All research areas](research.qmd)
+
+::: {.lead}
+Magnetic fields can profoundly influence the collective behavior of plasmas. This research area focuses on the dynamics of magnetized plasmas themselves, from the evolution of flows and currents to the interaction between plasma motion and magnetic structure.
+:::
+
+## Scientific questions
+
+- What determines the stability of a magnetized plasma?
+- How do magnetic topology, plasma flows and instabilities affect transport and energy exchange?
+- How do reconnection, jets and vortices organize plasma motion?
+
+## Research themes
+
+Magnetohydrodynamics · plasma instabilities · reconnection · magnetized flows · jets · vortex dynamics
+
+[Browse the publication archive →](publications.qmd)

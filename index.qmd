@@ -31,7 +31,7 @@ listing:
 <div class="eyebrow">EXTREME STATE PHYSICS LABORATORY</div>
 ## From fundamental physics to extreme environments
 
-The laboratory explores magnetized high-energy-density matter, plasma dynamics and transport, and the physical processes underlying fusion and laboratory astrophysics.
+The laboratory explores extreme-state matter, astrophysical phenomena, magnetized plasma dynamics and fusion, alongside computational methods and the fundamental physics of matter and fields.
 :::
 
 ::: {.section-heading}
@@ -47,9 +47,11 @@ The laboratory explores magnetized high-energy-density matter, plasma dynamics a
 ## Research directions
 
 <div class="direction-grid">
-<div><h3>High-energy-density physics</h3><p>Transport, compression and intense magnetic fields in matter at extreme conditions.</p></div>
-<div><h3>Plasma dynamics</h3><p>Magnetic topology, transport and collective processes in strongly driven plasmas.</p></div>
-<div><h3>Computational physics</h3><p>Numerical models and scientific software for multiscale physical systems.</p></div>
+<div><h3><a href="research-laboratory-astrophysics.html">Laboratory Astrophysics</a></h3><p>Matter and plasmas under extreme conditions, and laboratory models of astrophysical phenomena.</p></div>
+<div><h3><a href="research-magnetized-plasma-dynamics.html">Magnetized Plasma Dynamics</a></h3><p>The structure, stability and evolution of plasmas in magnetic fields.</p></div>
+<div><h3><a href="research-fusion-science.html">Fusion Science</a></h3><p>Plasma confinement, transport and diagnostics for fusion-relevant conditions.</p></div>
+<div><h3><a href="research-computational-physics.html">Computational Physics</a></h3><p>Numerical methods and computational models for challenging multiscale physics.</p></div>
+<div><h3><a href="research-fundamental-theoretical-physics.html">Fundamental Theoretical Physics</a></h3><p>Mathematical models and physical principles underlying the behavior of matter and fields.</p></div>
 </div>
 
 [Discover the laboratory's research →](research.qmd)

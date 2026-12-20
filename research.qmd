@@ -1,25 +1,46 @@
 ---
 title: Research
+subtitle: "Five connected scientific directions"
+page-layout: full
+toc: false
 ---
 
 ::: {.lead}
-We investigate the physical behavior of matter and fields in extreme environments, connecting experiments with theory and computational models.
+We investigate the behavior of matter and fields under extreme conditions, combining experiment, theory and computation. Our research spans five complementary areas, from laboratory models of astrophysical phenomena to the fundamental equations of physics.
 :::
 
-## High-energy-density physics
+:::: {.research-area-grid}
 
-Intense compression and magnetic fields create laboratory conditions relevant to warm dense matter and energetic astrophysical systems. Key questions concern energy transport, material response and diagnostics.
+::: {.research-area-card}
+## [Laboratory Astrophysics](research-laboratory-astrophysics.qmd)
 
-## Magnetized plasma dynamics
+Matter and plasmas under extreme conditions, and laboratory models of astrophysical phenomena.
+:::
 
-Magnetic fields shape the structure, stability and transport of plasmas. Magnetohydrodynamic models and laboratory experiments provide complementary ways to investigate these effects.
+::: {.research-area-card}
+## [Magnetized Plasma Dynamics](research-magnetized-plasma-dynamics.qmd)
 
-## Plasma diagnostics and fusion science
+The structure, stability and evolution of plasmas in magnetic fields.
+:::
 
-Measurements and physical models help explain how energy and particles move through compressed and magnetically confined plasmas. We are interested in diagnostic methods and their applications to fusion.
+::: {.research-area-card}
+## [Fusion Science](research-fusion-science.qmd)
 
-## Scientific computing
+Plasma confinement, transport and diagnostics for fusion-relevant conditions.
+:::
 
-Computational physics offers a way to connect multiscale models to measurements, explore parameter dependence and test theoretical assumptions.
+::: {.research-area-card}
+## [Computational Physics](research-computational-physics.qmd)
 
-[Explore selected papers →](publications.qmd)
+Numerical methods and computational models for challenging multiscale physics.
+:::
+
+::: {.research-area-card}
+## [Fundamental Theoretical Physics](research-fundamental-theoretical-physics.qmd)
+
+Mathematical models and physical principles underlying the behavior of matter and fields.
+:::
+
+::::
+
+[Browse selected publications →](publications.qmd)

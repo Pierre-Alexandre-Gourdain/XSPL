@@ -1,0 +1,22 @@
+---
+title: "Laboratory Astrophysics"
+toc: false
+---
+
+[← All research areas](research.qmd)
+
+::: {.lead}
+Laboratory astrophysics brings the physics of extreme environments into the laboratory. By connecting high-energy-density experiments, theory and computation, we can investigate physical processes that are difficult to isolate in astronomical observations.
+:::
+
+## Scientific questions
+
+- How do intense compression and magnetic fields change the behavior of matter and plasmas?
+- How do energy and momentum move through strongly driven, high-energy-density systems?
+- Which physical regimes can be reproduced in laboratory experiments to illuminate astrophysical phenomena?
+
+## Research themes
+
+High-energy-density physics · warm dense matter · compression · magnetized matter · transport · laboratory astrophysical models
+
+[Browse the publication archive →](publications.qmd)

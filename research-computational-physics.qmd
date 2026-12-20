@@ -1,0 +1,22 @@
+---
+title: "Computational Physics"
+toc: false
+---
+
+[← All research areas](research.qmd)
+
+::: {.lead}
+Computational physics connects mathematical models to the behavior of physical systems. It is both a research area in its own right and a tool linking the laboratory's other areas, with particular emphasis on robust models and reliable numerical solutions.
+:::
+
+## Scientific questions
+
+- How can numerical methods resolve strongly coupled physical processes across spatial and temporal scales?
+- How can electromagnetic and plasma solvers be designed to preserve essential physical constraints?
+- How can adaptive mesh refinement, convergence studies and benchmarking establish the reliability of simulations?
+
+## Research themes
+
+Numerical methods · electromagnetic solvers · adaptive mesh refinement · multiscale modeling · verification and validation
+
+[Browse the publication archive →](publications.qmd) · [Scientific software →](software.qmd)

@@ -25,9 +25,9 @@ This file is the durable project context. Read it together with [EDITORIAL_GUIDE
 | --- | --- |
 | `_quarto.yml` | Website config, Quarto render scope, navigation, shared formatting and MathJax |
 | `index.qmd` | Magazine-style landing page; selected research listing automatically pulls the latest three articles by date |
-| `research.qmd` | Research directions |
+| `research.qmd`, `research-*.qmd` | Approved research-area index and five introductory research overview pages |
 | `publications.qmd` | Searchable/filterable article grid |
-| `people.qmd`, `teaching.qmd`, `software.qmd` | Supporting sections |
+| `people.qmd`, `teaching.qmd`, `outreach.qmd`, `software.qmd` | Supporting sections |
 | `styles.css` | Shared custom visual identity |
 | `assets/`, `papers/<slug>/cover.jpg` | Site and article imagery |
 | `papers/<slug>/index.qmd` | Individual science summary |
