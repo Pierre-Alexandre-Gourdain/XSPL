@@ -11,7 +11,7 @@ Fusion science connects the behavior of confined plasmas with the broader challe
 
 
 ```{=html}
-<figure class="research-hero-figure"><img src="assets/research/maglif-axial-field-fig5b.jpg" alt="Three-dimensional simulation of an imploding liner and tilted return-current posts, showing current density on the left and axial magnetic field magnitude on the right" width="1296" height="652"><figcaption>Self-magnetization of a MagLIF liner: three-dimensional simulation at the onset of liner motion, 30 ns before peak current. The left half shows the logarithm of current density magnitude; the right half shows the logarithm of axial magnetic field magnitude. Tilted current-return posts generate an axial field. Original numerical visualization from Gourdain et al. (2017), <a href="https://arxiv.org/pdf/1705.04417#page=18">author preprint, Fig. 5(b)</a>; <a href="https://doi.org/10.1063/1.4986640">published paper</a>. No AI modification.</figcaption></figure>
+<figure class="research-hero-figure"><img src="assets/research/maglif-mirrored-field.webp" alt="Mirrored editorial interpretation of axial magnetic field magnitude in an imploding MagLIF liner with conceptual magnetic field lines" width="1536" height="1024"></figure>
 ```
 
 ## Scientific questions
@@ -25,6 +25,12 @@ Fusion science connects the behavior of confined plasmas with the broader challe
 Fusion plasmas · confinement · energy and particle transport · plasma diagnostics · reflectometry
 
 ## Selected papers
+
+::: {.research-paper-link}
+[Axial magnetic field injection in magnetized liner inertial fusion](https://doi.org/10.1063/1.4986640)
+
+Physics of Plasmas (2017) · [Original simulation, Fig. 5(b)](https://arxiv.org/pdf/1705.04417#page=18). The cover is an AI-assisted mirror of the axial-field magnitude panel, with conceptual field lines rather than calculated field trajectories.
+:::
 
 ::: {.research-paper-link}
 [Stability of Highly Shifted Equilibria in a Large-Aspect-Ratio Tokamak](https://doi.org/10.1103/PhysRevLett.97.055003)

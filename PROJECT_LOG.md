@@ -172,3 +172,7 @@ Owner approved a restrained editorial accretion-disk illustration derived from H
 ## 2026-12-20 — MagLIF fusion cover and bibliography link
 
 At the owner's request, replaced the high-beta editorial Fusion Science cover with the original three-dimensional self-magnetizing liner simulation, Fig. 5(b) of Gourdain et al., arXiv:1705.04417, DOI 10.1063/1.4986640. Extracted the author-preprint JPEG unchanged, preserving the two quantitative color scales and 1296 × 652 aspect ratio. Updated both research-area views, caption and provenance; archived rather than removed the high-beta cover. Removed the retired University of Rochester publication-list URL from the public publications index and contributor framework, retaining the verified ORCID record. Verify Actions build and deployment.
+
+## 2026-12-20 — Approved mirrored MagLIF editorial cover
+
+Owner approved the mirrored axial-field-magnitude visualization based on the right half of arXiv:1705.04417 Fig. 5(b). The AI-assisted artwork removes legends, mirrors the cutaway, and introduces conceptual magnetic field lines (not reconstructed vector fields); uses the navy palette and native 3:2 proportions. Replaced both Fusion Science area-cover instances; kept the original unmodified quantitative panel as an archived asset. At the owner's request, the cover is caption-free, with source and material editorial changes noted under the corresponding selected paper. Updated provenance and framework; other area covers unchanged. Verify Actions build and deploy.
