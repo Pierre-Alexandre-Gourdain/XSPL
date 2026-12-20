@@ -189,3 +189,7 @@ Added a public Site Methodology page after Outreach explaining source-driven sci
 ## 2026-12-20 — Chemistry graduate researcher
 
 Added Rahul Chourasiya to the People page as Graduate Student · Chemistry, verified against the [University of Rochester Chemistry graduate directory](https://www.sas.rochester.edu/chm/people/students/index.html), which lists him in the Gourdain Group. No portrait is present in the directory entry; use a neutral initials placeholder until a verified portrait is available. Preserved the other team cards and existing responsive grid. Prior Site Methodology deployment succeeded (run 50677645588). Verify the new deployment after the People update.
+
+## 2026-12-20 — Homepage scientific panorama
+
+Owner approved the five-area editorial composite based on the existing approved covers. Published as `assets/research-panorama.webp` at native 1536 × 1024 aspect ratio, replacing the original hero background while retaining the old asset. Homepage text and image now use adjacent columns on desktop and stack on mobile, without text overlays or image cropping. Added a visible editorial caption linking to Research and recorded provenance. No research-area figures or scientific articles changed. Prior People update deployed successfully (run 50685046343); confirm this new build and deployment.

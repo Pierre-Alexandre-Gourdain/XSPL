@@ -17,3 +17,7 @@ The previous radial-foil kink cover (assets/research/radial-foil-kink.webp, base
 The former Fusion Science cover (assets/research/high-beta.webp), derived from Fig. 1(a) of [Phys. Rev. Lett. 97, 055003 (2006)](https://doi.org/10.1103/PhysRevLett.97.055003), is retained as an archived asset.
 
 The unchanged original author-preprint MagLIF Fig. 5(b) panel (assets/research/maglif-axial-field-fig5b.jpg, 1296 × 652) is retained with both color scales. The editorial cover links to the full figure and journal source on the area page.
+
+## Homepage composite
+
+Owner approved the composite on 2026-12-20. Asset: `assets/research-panorama.webp` (1536 × 1024). Generated using all five approved cover images above as visual references, with blended dark backgrounds, repositioned motifs and harmonized colors. The five elements represent separate research directions rather than a single physical system. The illustration is not a faithful replot, measured image, or simulation output; the individual area covers and their links to primary sources remain unchanged. The homepage displays the complete image at native aspect ratio and identifies it as AI-assisted editorial artwork. The previous analytical homepage image remains archived at `assets/hero.jpg`.

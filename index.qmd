@@ -24,7 +24,10 @@ listing:
   <p>Understanding matter, fields and plasmas under extraordinary conditions through experiment, theory and computation.</p>
   <a class="xspl-button" href="research.html">Explore our research <span aria-hidden="true">→</span></a>
 </div>
-<div class="hero-caption">Analytical field visualization · illustrative, not simulation data</div>
+<figure class="hero-artwork">
+  <img src="assets/research-panorama.webp" width="1536" height="1024" alt="Editorial composite of a luminous accretion-disk jet, Hall-effect plasma flow, magnetized liner cutaway, nodal basis-function curves and spherical particle lattice" fetchpriority="high">
+  <figcaption class="hero-caption">AI-assisted editorial composite of five <a href="research.html">research areas</a> · not quantitative data</figcaption>
+</figure>
 :::
 
 ::: {.editorial-intro}
