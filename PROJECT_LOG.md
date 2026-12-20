@@ -33,3 +33,7 @@ Append an entry for each substantive work session. This is a project record, not
 
 **Next session:** Read these files and inspect the current repository and Actions runs. Continue from the published revision, not from a prior conversation. The handover-only commit does not intentionally modify the website content or design; verify its workflow if it triggers a deployment.
 
+
+## 2026-12-19 — Explicit agent entry point
+
+Added START_HERE.md in the root and linked it prominently from README.md. AGENTS.md remains the single authoritative project instruction file. No website content or design changed.
