@@ -32,6 +32,8 @@ Developing the expertise to formulate scientific questions, derive models, condu
 ## Physics Education in the Era of AI
 
 Exploring how AI can amplify scientific understanding when grounded in mathematical fluency, physical intuition, critical thinking and independent reasoning.
+
+[Explore the educational framework](ai-education.qmd)
 :::
 
 ::::

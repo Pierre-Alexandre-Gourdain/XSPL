@@ -1,0 +1,47 @@
+---
+title: "The purpose of scientific education"
+subtitle: "Learning physics in the age of AI"
+toc: true
+---
+
+[Back to the AI education framework](../ai-education.qmd)
+
+## 01 · Educational objective
+
+![01 · Educational objective](../assets/education/objective.svg){width=100%}
+
+[Download TikZ source](../assets/education/objective.tex)
+
+Montaigne’s Essays I.26 distinguishes the accumulation of knowledge from the cultivation of judgment. Facts, formulas and procedures provide the material of reasoning; organized understanding makes that material usable beyond the original example. Scientific judgment means selecting models, assessing assumptions, recognizing uncertainty and justifying decisions. Intellectual autonomy means using external resources without surrendering responsibility for conclusions.
+
+::: {.education-card}
+**Conceptual relationship**
+
+Accumulated knowledge → organized understanding → scientific judgment → intellectual autonomy
+:::
+
+*Further reading:* Montaigne, Essays I.26 (1580); Edgar Morin, La Tête bien faite (1999).
+
+## 02 · Knowledge, inference and judgment
+
+Asimov’s Elijah Baley, R. Daneel Olivaw and Golan Trevize illustrate complementary faculties: abductive inference, analytical rigor and judgment under uncertainty. Abduction generates candidate explanations; deduction and consistency checks constrain them; judgment selects a defensible course when evidence is incomplete. These fictional examples are not evidence of a fixed human–machine division.
+
+::: {.education-card}
+**Conceptual relationship**
+
+Abductive inference + analytical rigor + judgment under uncertainty → scientific judgment
+:::
+
+*Further reading:* Isaac Asimov, The Caves of Steel (1954), Robots and Empire (1985), Foundation’s Edge (1982), Foundation and Earth (1986).
+
+## 03 · Creativity and creation
+
+The open mode permits play and provisional impossible ideas that expand the hypothesis space. The closed mode demands rigorous construction and independent verification. A false intermediate idea can inspire a valid insight without becoming a premise of its proof. Scientific discovery requires justification; failed checks can restart exploration.
+
+::: {.education-card}
+**Conceptual relationship**
+
+Open mode → expanded hypothesis space → closed mode → independent verification
+:::
+
+*Further reading:* John Cleese, Creativity in Management (1991); Hans Reichenbach, Experience and Prediction (1938); Edward de Bono, Lateral Thinking (1970).

@@ -1,0 +1,20 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{navy}{HTML}{102337}
+\definecolor{copper}{HTML}{B86F3C}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm, every node/.style={font=\sffamily}, box/.style={draw=navy,fill=navy,text=white,rounded corners,align=center,text width=3.1cm,minimum height=0.9cm}, link/.style={-{Stealth},draw=copper,thick}]
+\node[box] (n0) at (2.42,-0.89) {Strongly coupled system};
+\node[box] (n1) at (12.42,-0.89) {Selective cognitive offloading};
+\node[box] (n2) at (2.42,-3.06) {Preserved systemic complexity};
+\node[box] (n3) at (12.42,-3.06) {Reduced operational burden};
+\node[box] (n4) at (7.42,-5.24) {Focused practical exploration};
+\node[box] (n5) at (7.42,-7.42) {Complex-skill acquisition};
+\draw[link] (n0) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {requires} (n2);
+\draw[link] (n1) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {reduces} (n3);
+\draw[link] (n2) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {provides context for} (n4);
+\draw[link] (n3) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {makes tractable} (n4);
+\draw[link] (n4) -- node[midway,fill=white,inner sep=1pt,font=\scriptsize] {can accelerate} (n5);
+\end{tikzpicture}
+\end{document}
