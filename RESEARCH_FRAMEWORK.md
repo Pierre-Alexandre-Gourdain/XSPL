@@ -37,7 +37,7 @@ Public identifiers and starting points:
 - [ORCID 0000-0002-3272-2193](https://orcid.org/0000-0002-3272-2193) — verified against the public profile and the author record for [the nodal radial-basis-function advection paper](https://doi.org/10.4208/ijnam2023-1018).
 - [Scopus author ID 6507531122](https://www.scopus.com/authid/detail.uri?authorId=6507531122) — listed on the verified ORCID profile.
 - [Google Scholar profile SD5IOiAAAAAJ](https://scholar.google.com/citations?user=SD5IOiAAAAAJ&hl=en) — owner-provided; automated access was blocked during this session.
-- [University of Rochester publication list](https://gourdain.pas.rochester.edu/index.php/research/publications) — historical source; supplement with ORCID, publisher and institutional records.
+- The former University of Rochester publication list is no longer available; use ORCID and publisher records instead.
 
 Prefer the ORCID and DOI as identity and work-level identifiers; verify each publication's actual authorship, institutional context and research subject against publisher or repository metadata. Do not reject valid collaborative papers solely because of affiliation variation. ORCID listed 238 work records when checked on 2026-12-19, including journal articles, preprints, proceedings and possible duplicate versions. This is a discovery pool, not a count of unique peer-reviewed publications. Deduplicate versions and retain the publication date, publication type, DOI, original title, source, and proposed primary and secondary research areas. Do not publish tentative classifications or claim access to full paper text when only metadata is available.
 
@@ -60,7 +60,7 @@ Prefer the ORCID and DOI as identity and work-level identifiers; verify each pub
 ## Flagship selections and cover pipeline
 
 - **Laboratory Astrophysics:** owner-selected Hall-effect PRL, DOI [10.1103/PhysRevLett.110.015002](https://doi.org/10.1103/PhysRevLett.110.015002). It remains a flagship paper; the area cover now draws on Hasson et al., [J. Plasma Phys. 90, 915900601 (2024)](https://doi.org/10.1017/S002237782400134X), Fig. 5(b), with the experimental hooks replaced by an idealized accretion disk.
-- **Fusion Science:** owner-selected high-beta PRL, DOI [10.1103/PhysRevLett.97.055003](https://doi.org/10.1103/PhysRevLett.97.055003), plus magnetized liner fusion on Z. The high-beta Fig. 1(a) is the reference for the approved editorial cover. The 2017 axial-field injection and 2019 mix studies are both relevant linked papers; the precise MagLIF flagship is still to be confirmed.
+- **Fusion Science:** owner-selected high-beta PRL, DOI [10.1103/PhysRevLett.97.055003](https://doi.org/10.1103/PhysRevLett.97.055003), plus magnetized liner fusion on Z. At the owner's request, the area cover now uses the original 3D self-magnetizing liner simulation in the 2017 axial-field injection paper, arXiv:1705.04417 Fig. 5(b), DOI [10.1063/1.4986640](https://doi.org/10.1063/1.4986640). The earlier high-beta editorial cover is retained as an archived asset; the high-beta PRL and 2019 MagLIF mix papers remain linked.
 - **Other areas:** the Hall-effect cover derived from Fig. 4(a) of Gourdain and Seyler’s 2013 PRL has moved to Magnetized Plasma Dynamics at the owner's request; the corrected nodal radial basis function and spherical-lattice covers remain unchanged. Each is displayed with a source caption and explicit distinction from quantitative results.
 
 See [RESEARCH_COVER_PROVENANCE.md](RESEARCH_COVER_PROVENANCE.md) for the source and status of each cover.

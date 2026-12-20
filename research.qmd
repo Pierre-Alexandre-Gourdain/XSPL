@@ -52,7 +52,7 @@ Hall effects · Kink instabilities · Extended magnetohydrodynamics
 
 ::::: {.research-area-card .has-cover}
 ```{=html}
-<a class="research-card-media" href="research-fusion-science.html" aria-label="Explore Fusion Science"><img src="assets/research/high-beta.webp" alt="Two stylized cross-sections of toroidal magnetic flux surfaces, illustrating different shifts of the magnetic axis" width="1500" height="1000"></a>
+<a class="research-card-media" href="research-fusion-science.html" aria-label="Explore Fusion Science"><img src="assets/research/maglif-axial-field-fig5b.jpg" alt="Three-dimensional simulation of an imploding liner and tilted return-current posts, showing current density on the left and axial magnetic field magnitude on the right" width="1296" height="652"></a>
 ```
 
 :::: {.research-card-copy}
@@ -112,7 +112,7 @@ Spherical lattices · Relativistic wave physics
 ::::::
 
 ::: {.research-caption-note}
-The cover illustrations evoke physical structures studied in the linked research papers. They are AI-assisted editorial art, not experimental measurements or simulation data.
+The Fusion Science cover shows an original numerical simulation. The other four covers are AI-assisted editorial interpretations of research figures, not experimental measurements or numerical data. Sources and figure details appear on each research-area page.
 :::
 
 [Browse selected publications →](publications.qmd)

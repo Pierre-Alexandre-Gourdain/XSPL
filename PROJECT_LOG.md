@@ -168,3 +168,7 @@ Owner requested removal of internal site-building language from public pages. Au
 ## 2026-12-20 — Differentiate the jet research covers
 
 Owner approved a restrained editorial accretion-disk illustration derived from Hasson et al. (2024), Fig. 5(b), the optical-emission image from shot 6720. Replaced the experimental load overlay in the editorial interpretation with a conceptual accretion disk; caption distinguishes the artistic additions from measured data and credits the CC BY 4.0 source. Reassigned the existing Hall-effect image to Magnetized Plasma Dynamics on the research landing and area pages; retained original paper cross-links and the previous radial-foil cover as an archived asset. Other three research covers unchanged. Updated cover provenance and framework. Verify Actions build and deployment.
+
+## 2026-12-20 — MagLIF fusion cover and bibliography link
+
+At the owner's request, replaced the high-beta editorial Fusion Science cover with the original three-dimensional self-magnetizing liner simulation, Fig. 5(b) of Gourdain et al., arXiv:1705.04417, DOI 10.1063/1.4986640. Extracted the author-preprint JPEG unchanged, preserving the two quantitative color scales and 1296 × 652 aspect ratio. Updated both research-area views, caption and provenance; archived rather than removed the high-beta cover. Removed the retired University of Rochester publication-list URL from the public publications index and contributor framework, retaining the verified ORCID record. Verify Actions build and deployment.

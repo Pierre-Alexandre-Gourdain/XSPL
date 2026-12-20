@@ -11,7 +11,7 @@ Fusion science connects the behavior of confined plasmas with the broader challe
 
 
 ```{=html}
-<figure class="research-hero-figure"><img src="assets/research/high-beta.webp" alt="Two stylized cross-sections of toroidal magnetic flux surfaces, illustrating different shifts of the magnetic axis" width="1500" height="1000"><figcaption>AI-assisted editorial interpretation of the distinct tokamak equilibria in Figure 1(a) of Gourdain et al. The contours have been stylized: they evoke the contrast in magnetic-axis shift, but are not reconstructed equilibria or evidence of instability. <a href="https://doi.org/10.1103/PhysRevLett.97.055003">Original figure and paper</a>.</figcaption></figure>
+<figure class="research-hero-figure"><img src="assets/research/maglif-axial-field-fig5b.jpg" alt="Three-dimensional simulation of an imploding liner and tilted return-current posts, showing current density on the left and axial magnetic field magnitude on the right" width="1296" height="652"><figcaption>Self-magnetization of a MagLIF liner: three-dimensional simulation at the onset of liner motion, 30 ns before peak current. The left half shows the logarithm of current density magnitude; the right half shows the logarithm of axial magnetic field magnitude. Tilted current-return posts generate an axial field. Original numerical visualization from Gourdain et al. (2017), <a href="https://arxiv.org/pdf/1705.04417#page=18">author preprint, Fig. 5(b)</a>; <a href="https://doi.org/10.1063/1.4986640">published paper</a>. No AI modification.</figcaption></figure>
 ```
 
 ## Scientific questions
