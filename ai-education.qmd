@@ -14,6 +14,10 @@ The educational objective is autonomous scientific judgment. AI can extend the r
 
 ![AI-assisted scientific formation](assets/education/overview.svg){width=100%}
 
+**[Download the complete concept map framework (PDF)](assets/education/AI_framework_concept_maps.pdf)**
+
+21 pages — overview, ten concept maps, detailed concept definitions and reading references.
+
 
 ## Explore the framework
 
