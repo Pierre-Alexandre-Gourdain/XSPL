@@ -8,6 +8,10 @@ toc: true
 
 ## 04 · Acquisition of complex skills
 
+![04 · Acquisition of complex skills](../assets/education/complex.svg){width=100%}
+
+[Download TikZ source](../assets/education/complex.tex)
+
 Authentic scientific problems contain strongly coupled parameters, algorithms, boundary conditions and implementation choices. Selective cognitive offloading can reduce operational burden while preserving systemic complexity. The learner predicts and investigates one concept in context, checks delegated work and progressively reduces assistance. Accelerated mastery is a hypothesis to evaluate, not an established outcome.
 
 ::: {.education-card}
@@ -19,6 +23,10 @@ Preserved systemic complexity + selective offloading → focused practical explo
 *Further reading:* John Sweller, Cognitive Science 12, 257–285 (1988); van Merriënboer and Kirschner, Ten Steps to Complex Learning (2018).
 
 ## 05 · Bayesian teaching and cognitive background
+
+![05 · Bayesian teaching and cognitive background](../assets/education/bayesian.svg){width=100%}
+
+[Download TikZ source](../assets/education/bayesian.tex)
 
 Cognitive background comprises internalized concepts, experience, reasoning methods and representational resources, including possible misconceptions. Predictions, explanations, questions and errors provide incomplete evidence that updates a revisable estimate of learner understanding. Bayesian teaching uses that estimate to adapt representations, practical tasks and support. Learning enriches the background that informs the next teaching decision.
 
