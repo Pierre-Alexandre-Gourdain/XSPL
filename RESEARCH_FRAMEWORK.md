@@ -16,11 +16,13 @@ Organize the website around durable scientific questions and research areas rath
 | Computational Physics | Development and validation of numerical methods and computational models, including electromagnetic solvers, adaptive mesh refinement and multiscale algorithms. |
 | Fundamental Theoretical Physics | Fundamental physical mechanisms and theoretical models, including relativistic wave physics where appropriate. |
 
-### Owner-confirmed decision
+### Owner-confirmed decisions
 
 **Do not retain Extreme States of Matter as a separate top-level research area.** Merge its former scope into **Laboratory Astrophysics**, including warm dense matter and other extreme-state material research where relevant. The laboratory's name and overarching interest in extreme states remain unchanged.
 
-The remaining area names, scopes and order are proposals, not confirmed. In particular, Computational Physics can be both a research area when novel computational methodology is the scientific contribution and a cross-cutting approach for work in other areas. The owner will determine whether it should remain a top-level area.
+**Retain Magnetized Plasma Dynamics as a standalone top-level research area.** It addresses plasma dynamics as a scientific subject in its own right, even where the same processes are relevant to laboratory astrophysics or fusion science. Cross-link related articles rather than merging the area into either application domain.
+
+The other area names, detailed scopes and order are proposals, not confirmed. In particular, Computational Physics can be both a research area when novel computational methodology is the scientific contribution and a cross-cutting approach for work in other areas. The owner will determine whether it should remain a top-level area.
 
 ## Cross-cutting approaches
 
@@ -37,3 +39,4 @@ Theory, experiment, computation, diagnostics, applied mathematics and scientific
 ## Decision history
 
 - 2026-12-19: owner requested merging Extreme States of Matter into Laboratory Astrophysics as a research-area classification. Other proposed areas remain open to refinement.
+- 2026-12-19: owner confirmed Magnetized Plasma Dynamics remains a standalone research area.

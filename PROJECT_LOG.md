@@ -45,3 +45,7 @@ The owner agreed to the proposed editorial guide: three levels of scientific rea
 ## 2026-12-19 — Working research taxonomy
 
 The owner confirmed the merger of Extreme States of Matter into Laboratory Astrophysics rather than keeping a separate research area. Added RESEARCH_FRAMEWORK.md to capture the working five-area proposal, distinguishing confirmed decisions from outstanding taxonomy choices. Updated guide links. No live research pages or publication classifications changed yet; finalize the complete taxonomy with the owner first.
+
+## 2026-12-19 — Magnetized Plasma Dynamics confirmed
+
+The owner confirmed that Magnetized Plasma Dynamics should remain an independent research area, not be absorbed into Laboratory Astrophysics or Fusion Science. The research framework has been updated; other taxonomy decisions and public site changes are pending.
