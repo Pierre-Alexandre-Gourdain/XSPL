@@ -144,3 +144,7 @@ Owner requested a Hardware section alongside Software in the main navigation. Ad
 ## 2026-12-20 — HADES hardware entry
 
 Added the owner-supplied HADES preprint bibliographic record (arXiv:1705.04411) alongside LASSIE, identifying HADES as a proposed experimental platform rather than an operational facility. No PDF, figures, or new technical summary published. Verify build and deploy.
+
+## 2026-12-20 — HADES status correction
+
+Owner confirmed that HADES is built and now in testing. Updated hardware.qmd to reflect construction complete and testing underway; the 2017 preprint remains the historical design reference. No claims about commissioning results or achieved performance.
