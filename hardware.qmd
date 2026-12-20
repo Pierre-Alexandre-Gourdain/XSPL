@@ -1,0 +1,23 @@
+---
+title: Scientific hardware
+toc: false
+---
+
+::: {.lead}
+Experimental platforms and scientific instrumentation complement numerical models and enable the study of matter and plasmas under extreme conditions.
+:::
+
+## Experimental platforms
+
+### LASSIE
+
+**Low Amperage System for Small Implosion Experiments**
+
+- M. Evans, J. R. Young, A. Bachmann, R. Shapovalov and P.-A. Gourdain, “LASSIE: A Low Amperage System for Small Implosion Experiments,” *IEEE Transactions on Plasma Science*, vol. 52, no. 2 (2024).
+- [Original publication](https://doi.org/10.1109/TPS.2024.3363638)
+
+## Related resources
+
+- [Laboratory Astrophysics](research-laboratory-astrophysics.qmd)
+- [Magnetized Plasma Dynamics](research-magnetized-plasma-dynamics.qmd)
+- [Scientific software](software.qmd)

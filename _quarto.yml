@@ -35,6 +35,8 @@ website:
         text: Publications
       - href: software.qmd
         text: Software
+      - href: hardware.qmd
+        text: Hardware
       - href: people.qmd
         text: People
       - href: teaching.qmd

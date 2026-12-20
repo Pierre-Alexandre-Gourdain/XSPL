@@ -14,3 +14,5 @@ Computational tools connect theory and experiment and make physical models repro
 - [Explore repositories on GitHub](https://github.com/Pierre-Alexandre-Gourdain)
 
 Repository links are provided for reference; access and documentation may vary.
+
+See also [Scientific hardware](hardware.qmd) for experimental platforms and instrumentation.
