@@ -1,0 +1,66 @@
+---
+title: "Physics Education in the Era of AI"
+subtitle: "Learning physics in the age of AI"
+toc: false
+---
+
+[Back to Teaching](teaching.qmd)
+
+## AI-assisted scientific formation
+
+Foundational competence expands intellectual intentions; AI amplifies their realization; learning feeds back into competence.
+
+The educational objective is autonomous scientific judgment. AI can extend the range of investigations a student can undertake, but assisted performance is not equivalent to acquired competence. This framework proposes ways to preserve disciplinary depth while expanding practical experience.
+
+```{mermaid}
+flowchart TD
+ A["01 Educational objective"] --> B["02 Knowledge and judgment"]
+ B --> C["03 Creativity and creation"]
+ A --> H["08 Cognitive amplification"]
+ H --> D["04 Complex-skill acquisition"]
+ H --> I["09 Disciplinary dialogue"]
+ I --> J["10 Structured intent language"]
+ J --> E["05 Bayesian teaching"]
+ E --> D
+ E --> F["06 Knowledge internalization"]
+ D --> G["Autonomous scientific judgment"]
+ F --> K["07 Scientific assessment"]
+ K --> G
+ G --> H
+```
+
+## Explore the framework
+
+:::: {.education-grid}
+
+::: {.education-card}
+### [I. The purpose of scientific education](ai-education/purpose.qmd)
+
+Montaigne, Asimov and Cleese: organized understanding, complementary intellectual faculties and the distinction between creative exploration and rigorous construction.
+
+Concepts 01–03.
+:::
+
+::: {.education-card}
+### [II. How we learn with AI](ai-education/learning.qmd)
+
+Complex-skill acquisition, Bayesian teaching and cognitive background, structured reconstruction, internalization and independent assessment.
+
+Concepts 04–07.
+:::
+
+::: {.education-card}
+### [III. AI as a cognitive amplifier](ai-education/amplification.qmd)
+
+Foundational skills, conversation as programming by intent, and a proposed structured intent language for controlled delegation.
+
+Concepts 08–10.
+:::
+
+::::
+
+## The educational test
+
+The ultimate measure is not the quality of an AI-generated artifact but the learner's ability to formulate, verify and defend scientific conclusions, including in unfamiliar problems without generative assistance.
+
+*This is a proposed educational framework, adapted from the ten concept maps in Learning Physics in the Age of AI. Its pedagogical hypotheses require empirical evaluation.*
