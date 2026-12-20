@@ -41,6 +41,10 @@ Public identifiers and starting points:
 
 Prefer the ORCID and DOI as identity and work-level identifiers; verify each publication's actual authorship, institutional context and research subject against publisher or repository metadata. Do not reject valid collaborative papers solely because of affiliation variation. ORCID listed 238 work records when checked on 2026-12-19, including journal articles, preprints, proceedings and possible duplicate versions. This is a discovery pool, not a count of unique peer-reviewed publications. Deduplicate versions and retain the publication date, publication type, DOI, original title, source, and proposed primary and secondary research areas. Do not publish tentative classifications or claim access to full paper text when only metadata is available.
 
+## Bibliography checkpoint
+
+The review-only working bibliography is in [bibliography/README.md](bibliography/README.md), with every discovered ORCID record preserved in a source inventory, a candidate canonical catalog, source mapping and a merge audit trail. See [bibliography/REVIEW.md](bibliography/REVIEW.md) for provisional classifications and candidate papers for research-area visuals. The catalog must not be presented as an authoritative publication list before citation, authorship and area review, and it remains outside Quarto's render scope.
+
 ## Website organization and next steps
 
 - Each approved research area gets an overview page introducing its scientific questions, active projects, relevant illustrations, associated publications, methods and open questions.
