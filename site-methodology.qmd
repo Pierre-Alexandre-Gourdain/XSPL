@@ -1,0 +1,188 @@
+---
+title: "Site Methodology"
+subtitle: "Science-fed · AI-generated"
+toc: true
+---
+
+::: {.lead}
+Can artificial intelligence help scientists communicate their research without compromising its scientific integrity? XSPL explores this question through a source-driven, human-supervised editorial process and an open, reproducible website architecture.
+:::
+
+## Science is the input, not the output of the AI
+
+The scientific foundations of this website are research papers, experimental observations, numerical simulations, mathematical models and teaching materials. AI assists with their presentation: organizing information, explaining physical mechanisms, drafting text, preparing illustrations and implementing the website. It is not an independent authority on the validity of the research.
+
+The objective is to amplify scientific expertise, not replace it. The scientist supplies the questions, evidence, context and judgment; the AI helps turn these into accessible resources. Human review is required by our editorial policy before publishing new scientific summaries and artwork. This process is not an independent peer review or a guarantee that every explanation is error-free.
+
+## Scientific and editorial rules
+
+### Evidence before narrative
+
+- Begin with an identifiable primary source: a paper, dataset, thesis, laboratory photograph or authorized teaching material.
+- Verify bibliographic information, equations, definitions, numerical values, units and the scope of each conclusion. Link to the original publication or repository.
+- Distinguish measured results, simulations, analytical predictions, hypotheses and explanatory examples.
+- Clearly identify published work, preprints and ongoing research. If only an abstract is available, disclose that limitation rather than inventing technical details.
+- Preserve assumptions, uncertainty and limitations. Do not make a claim stronger than its evidence.
+
+### Write for several levels of understanding
+
+A scientific website can be both a magazine and a technical resource. Our editorial guide defines three reading levels:
+
+| Level | Reading time | Objective |
+|---|---|---|
+| Curiosity | About 30 seconds | A compelling visual and the central scientific question |
+| Understanding | About 3 minutes | Physical mechanism, approach, evidence and significance |
+| Technical depth | 10 minutes or more, when warranted | Equations, methodology, quantitative results and limitations |
+
+Lead with the phenomenon and the scientific problem. Introduce mathematical notation when it helps explain the physics, define the symbols, and connect equations to physical meaning. Write for the external reader rather than the person directing the AI.
+
+### Two kinds of scientific imagery
+
+**Scientific figures** are evidence. Preserve the relevant data, scales, axes, units, legends, uncertainty and physical geometry. A replot from original data is acceptable only when its scientific equivalence has been checked.
+
+**Editorial figures** invite readers to explore the science. They may be artistic interpretations of genuine research images, with a different composition, palette or conceptual additions. They must not be presented as measured or computed results. An AI-generated rendering is not a quantitative reconstruction, even when it uses a real figure as a reference.
+
+For example, the Fusion Science cover draws on a three-dimensional MagLIF simulation. The mirrored geometry and added magnetic field lines are editorial choices, not calculated field trajectories. The original simulation remains accessible through the [source paper](https://doi.org/10.1063/1.4986640).
+
+Preserve image aspect ratios, provide attribution and alternative text, and respect reproduction rights. If permission is uncertain, link to the original rather than republishing it. Record the source and material transformations of each editorial cover.
+
+### Organize knowledge, not just publications
+
+Research themes provide durable scientific context. Individual papers have a single canonical article, linked from relevant themes rather than duplicated. A searchable archive complements the thematic organization. Teaching resources should distinguish original course material from new explanatory examples and identify the assumptions of simplified models.
+
+## How the website works
+
+The site is a static website built with [Quarto](https://quarto.org/) and hosted through [GitHub Pages](https://pages.github.com/). No separate content management system or database is required.
+
+```{mermaid}
+flowchart TD
+  A[Scientific sources] --> B[AI-assisted draft]
+  R[Persistent editorial rules] --> B
+  B --> C[Scientist review]
+  C -->|Revise| B
+  C -->|Approve| D[Quarto source files in GitHub]
+  D --> E[GitHub Actions: quarto render]
+  E --> F[Static HTML in _site]
+  F --> G[GitHub Pages]
+  G --> H[Check live website]
+  H --> I[Update project log]
+  I --> R
+```
+
+Quarto converts Markdown-based source files into HTML, handles navigation, mathematical typesetting, search and article listings. GitHub stores the editable source and version history. GitHub Actions installs Quarto, renders the website and deploys the resulting static files to GitHub Pages.
+
+AI operates during authoring and maintenance, not as a requirement for visitors to read the generated pages. Some educational resources have their own browser-based computational tools.
+
+### Repository structure
+
+| File or directory | Responsibility |
+|---|---|
+| `_quarto.yml` | Website configuration, navigation, render scope and resources |
+| `*.qmd` | Editable pages written in Quarto Markdown |
+| `papers/<slug>/index.qmd` | Individual research articles |
+| `assets/` | Images and supporting resources |
+| `styles.css` | Shared typography, palette and responsive layout |
+| `.github/workflows/pages.yml` | Automated build and deployment |
+| `_site/` | Generated website; not committed to Git |
+| `AGENTS.md` | Persistent instructions for contributors and AI |
+| `EDITORIAL_GUIDE.md` | Scientific and editorial standards |
+| `PROJECT_LOG.md` | Decisions, checkpoints and remaining work |
+
+## Reproducing this approach
+
+### 1. Establish the infrastructure
+
+Create a GitHub repository and a Quarto website project. You can use a local Quarto installation, or edit source files directly through GitHub and let GitHub Actions perform the rendering. Configure Settings → Pages → Build and deployment → Source to use GitHub Actions.
+
+A minimal starting configuration is:
+
+```yaml
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "My Research Laboratory"
+  search: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+
+format:
+  html:
+    theme: cosmo
+    html-math-method: mathjax
+    toc: true
+```
+
+Create an `index.qmd` with a title and introductory Markdown text. Add `_site/` and `.quarto/` to `.gitignore`. Use a deployment workflow such as the [XSPL Pages workflow](https://github.com/Pierre-Alexandre-Gourdain/XSPL/blob/main/.github/workflows/pages.yml), which checks out sources, installs Quarto, runs `quarto render`, uploads `_site` and deploys it. Adapt repository names, navigation and URLs to your own project. See the [Quarto GitHub Pages documentation](https://quarto.org/docs/publishing/github-pages.html).
+
+For optional local development, run:
+
+```bash
+quarto preview
+quarto render
+```
+
+### 2. Program the AI through persistent instructions
+
+The important step is not choosing a single clever prompt. It is establishing a durable specification for how the AI should work. Natural-language instructions define the goals and constraints; Markdown, YAML, CSS, LaTeX and executable code provide precise representations of content and behavior.
+
+Store the rules in the repository rather than relying on the memory of a conversation. Separate operational instructions, editorial standards, scientific taxonomy and the development log. Give an AI assistant access only to the repository and tools it needs; keep credentials outside the source files.
+
+A reusable starting instruction for an AI assistant is:
+
+```text
+You are the editorial and technical assistant for a scientific website.
+
+Before editing, read AGENTS.md, EDITORIAL_GUIDE.md,
+the project log and the current Quarto configuration.
+Inspect the current branch and build status.
+
+Use authorized primary scientific sources.
+Verify claims, equations, units, references and publication status.
+Do not invent data, results, affiliations or missing information.
+Separate scientific evidence from conceptual and AI-generated imagery.
+Write for external readers at accessible and technical levels.
+Preserve the established design and existing content.
+Present new scientific articles and imagery for human review.
+After approval, commit the relevant source files and assets.
+Check the build, deployment and rendered pages.
+Record changes, decisions and unresolved issues in the project log.
+Never expose private material or credentials.
+```
+
+Adapt these rules to your discipline and review requirements. The assistant needs appropriate GitHub permissions to make changes; otherwise it can prepare source files for a human contributor to commit.
+
+### 3. Establish a repeatable editorial cycle
+
+Provide the AI with a source paper and the intended audience. Ask it to identify the scientific question, extract supported findings and limitations, propose an article and distinguish source figures from proposed illustrations. Review the actual draft before publication.
+
+Use a consistent article template and metadata so Quarto can build listings automatically. Check for an existing article using DOI or other stable identifiers before adding another. Preserve references and the original publication title even if the editorial headline differs.
+
+### 4. Verify and maintain
+
+A successful Git commit does not establish that a website is live. Check the rendering job and deployment job separately, then inspect the public pages. Check links, equations, image proportions, mobile readability and listings. Test executable educational examples independently where possible.
+
+Keep a concise log of changes, decisions and outstanding work. A new AI session should be able to resume from the repository without access to earlier conversations. Use branches and pull requests for substantial or uncertain changes, and retain Git history for auditing and rollback.
+
+## Transparency and limitations
+
+AI can misread a paper, introduce a mathematical error, omit an important qualification or create a convincing but physically incorrect illustration. Source attribution, explicit figure provenance and human review reduce these risks but do not eliminate them. The original scientific publications remain the authoritative references for their reported results.
+
+Public source files and deployed resources must be treated as public disclosures. Do not upload confidential data, unpublished manuscripts without authorization, private correspondence or credentials. Review image rights and personal information before publication.
+
+## Explore the implementation
+
+The actual XSPL rules and source files are available as references for adapting this methodology:
+
+- [Start here](https://github.com/Pierre-Alexandre-Gourdain/XSPL/blob/main/START_HERE.md) — entry point for a new contributor or AI session.
+- [Agent instructions](https://github.com/Pierre-Alexandre-Gourdain/XSPL/blob/main/AGENTS.md) — operational rules.
+- [Scientific and editorial guide](https://github.com/Pierre-Alexandre-Gourdain/XSPL/blob/main/EDITORIAL_GUIDE.md) — writing, figures, mathematics and review.
+- [Research framework](https://github.com/Pierre-Alexandre-Gourdain/XSPL/blob/main/RESEARCH_FRAMEWORK.md) — scientific organization.
+- [Cover provenance](https://github.com/Pierre-Alexandre-Gourdain/XSPL/blob/main/RESEARCH_COVER_PROVENANCE.md) — examples of source attribution and editorial transformations.
+- [Article template](https://github.com/Pierre-Alexandre-Gourdain/XSPL/blob/main/templates/paper.qmd) — reusable Quarto structure.
+- [Quarto configuration](https://github.com/Pierre-Alexandre-Gourdain/XSPL/blob/main/_quarto.yml) and [deployment workflow](https://github.com/Pierre-Alexandre-Gourdain/XSPL/blob/main/.github/workflows/pages.yml) — technical implementation.
+
+The guiding principle is simple: make scientific knowledge more accessible without confusing the presentation of science with the production of scientific evidence.

@@ -45,6 +45,8 @@ website:
         text: Teaching
       - href: outreach.qmd
         text: Outreach
+      - href: site-methodology.qmd
+        text: Site Methodology
   page-footer:
     left: "XSPL · eXtreme State Physics Laboratory"
     center: "Science-fed · AI-generated"

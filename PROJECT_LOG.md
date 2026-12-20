@@ -180,3 +180,8 @@ Owner approved the mirrored axial-field-magnitude visualization based on the rig
 ## 2026-12-20 — People and PhD dissertations
 
 Rebuilt People with the faculty director, Daniel F. Mager (Senior Laboratory Engineer), James Selvaraj (postdoctoral associate, owner-confirmed; directory lists Raja S, James), and PAS-listed graduate students Jenna Hraki, Yanxi Li and Matthew Evans (older PAS listing, status retained as directory-listed). Portraits use verified direct PAS image URLs at their native proportions; the originals remain hosted by the university. Added a PhD theses section to Research with the four theses listed on the UR Research advisor record (personNameId=20177): Erez and Young (2025), Hasson (2023), Adams (2022). Verified each repository record, author, degree year, co-advisors where listed, and persistent handles; all four handles resolved to official UR Research records. Linked from People; no additional research areas or paper summaries created. Note: confirm Matthew's current status with the owner if needed. Verify Actions build and deployment.
+
+
+## 2026-12-20 — Site methodology
+
+Added a public Site Methodology page after Outreach explaining source-driven scientific communication, editorial versus scientific imagery, persistent AI instructions, Quarto/GitHub Pages architecture, reproducible setup and human review. Linked actual repository guides and workflow. No existing scientific content changed. Build and deployment verification pending.
