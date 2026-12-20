@@ -1,0 +1,94 @@
+---
+title: "LASSIE: Bringing extreme-state experiments to X-ray light sources"
+subtitle: "Low Amperage System for Small Implosion Experiments"
+description: "A compact pulsed-power research platform characterized with three experimental loads and integrated into a high-power laser facility."
+toc: true
+toc-depth: 2
+page-layout: article
+---
+
+[← Scientific hardware](../hardware.qmd)
+
+::: {.paper-meta}
+**Experimental platform · Peer-reviewed characterization (2024)**
+
+M. Evans, J. R. Young, A. Bachmann, R. Shapovalov and P.-A. Gourdain, “LASSIE: A Low Amperage System for Small Implosion Experiments,” *IEEE Transactions on Plasma Science* **52**, 431–438 (2024). [DOI: 10.1109/TPS.2024.3363638](https://doi.org/10.1109/TPS.2024.3363638).
+:::
+
+::: {.lead}
+How can we study a tiny piece of matter while it is being compressed by intense magnetic forces? A pulsed-power driver produces the rapidly changing electromagnetic fields; a bright X-ray source provides a window into the evolving material. LASSIE brings these two capabilities together by making the driver compact enough to transport to another experimental facility.
+:::
+
+## The big picture
+
+Warm dense matter sits between ordinary condensed matter and a dilute, hot plasma. Its electrons and ions interact strongly, and conventional descriptions of solids or ideal plasmas may no longer suffice. Researchers want to determine how its density, temperature, electronic structure and transport properties change during compression.
+
+Laser heating and magnetic compression offer different thermodynamic paths. Rapid heating at approximately constant volume is not the same as compression with little entropy production. In practice, neither is an exact idealization over the entire experiment: electrical heating, instabilities and shocks can alter the evolving material. Comparing these paths requires measurements, not just an assumption that both produce equivalent states.
+
+LASSIE was developed at XSPL to bring a pulsed-power experiment to facilities that already provide sophisticated X-ray diagnostics. Rather than attempting to reproduce an entire light source in a plasma laboratory, the experiment can travel to the diagnostic facility.
+
+## What the instrument does
+
+LASSIE is a compact, coreless linear transformer driver (LTD). Its nominal design current is 250 kA with a 200 ns rise time for a specified low-inductance load. These are design objectives, not a claim that every experimental load achieves those values.
+
+A pulsed-power source transfers stored electrical energy to an experiment over a short interval. The target and the driver are coupled electromagnetically, so the current waveform depends on the target's changing electrical and plasma properties. The compact platform was designed with transport, diagnostic access and compatibility with a host facility in mind.
+
+The paper's Figure 1 shows the original machine cross-section; see the [published article](https://doi.org/10.1109/TPS.2024.3363638) for the engineering illustration.
+
+## From electrical current to compressed matter
+
+The force density on a conducting plasma is
+
+$$
+\mathbf f = \mathbf J \times \mathbf B,
+$$
+
+where $\mathbf J$ is the current density and $\mathbf B$ is the magnetic field. In a Z-pinch, an axial current generates an azimuthal magnetic field. The magnetic force can point radially inward, while thermal pressure and material motion oppose or modify compression.
+
+The magnetic contribution to pressure has the scale
+
+$$
+p_B = \frac{B^2}{2\mu_0},
+$$
+
+where $\mu_0$ is the permeability of free space. Magnetic pressure is not by itself the full material pressure or a prediction of the compression history. A realistic description includes material strength, resistive energy deposition, plasma dynamics and geometry.
+
+X-ray radiography can reveal changes in the object's projected density, while fast visible imaging provides evidence of luminous plasma formation and evolving instabilities. These measurements are complementary rather than interchangeable.
+
+## How the machine was characterized
+
+The 2024 study compared three load types to assess how strongly electrical behavior depends on the experiment connected to the driver. The short-circuit and resistor tests provide electrical benchmarks, while the wire test introduces an evolving plasma.
+
+| Load | Reported peak current | Time to peak | Model peak current | Model time to peak |
+|---|---:|---:|---:|---:|
+| Short circuit | 169 kA | 157 ns | 170 kA | 174 ns |
+| Resistive load | 166 kA | 198 ns | 165 kA | 160 ns |
+| Aluminum wire | 144 kA | 205 ns | 145 kA | 187 ns |
+
+Values are the particular shots in Figure 8 and the associated simulations in Section IV.C of Evans et al. (2024), not statistical averages or measurements taken under identical electrical conditions.
+
+![Comparison of reported measured and modeled peak current and time to peak. Original XSPL plot of numerical values reported in Evans et al. (2024), Figure 8 and Section IV.C; no experimental waveforms are reconstructed.](lassie-comparison.png){fig-alt="Two grouped bar charts comparing measured and modeled peak current and time to peak for the short circuit, resistor and wire loads."}
+
+The peak current agrees closely with the model in these examples. Timing agreement is less uniform, particularly for the resistive load. The authors caution that model parameters are not uniquely constrained by matching these observables. The measurements also showed that electrical breakdown, plasma formation and the condition of electrical contacts can influence the result.
+
+In the wire experiments fast optical imaging revealed instabilities and plasma expansion. In the resistive experiments, surface breakdown interfered with the later part of the current diagnostic and eventually degraded the load. Consequently, the early current peak and later waveform should not be given the same confidence.
+
+## Why comparison with a model matters
+
+Pulsed-power experiments couple electromagnetic fields, material response and the driver circuit. At a general level, electrical power delivered across a diagnostic boundary can be written as $P(t)=V(t)I(t)$, with $V$ the voltage and $I$ the current. The time integral gives electrical energy crossing that boundary, not necessarily energy converted into compression or heat in the target.
+
+The paper coupled a circuit representation to a finite-element electromagnetic model. It compared observable current peaks and rise times rather than treating the simulated waveform as a direct measurement. A repeatable model helps identify which discrepancies deserve further experiments, but agreement in a few summary quantities cannot demonstrate that all local fields or material properties are correct.
+
+## An experiment that can travel
+
+The publication reports that LASSIE was shipped to the Advanced Beam Laboratory at Colorado State University and integrated with the ALEPH laser target chamber. The experimental campaign used X-rays to backlight imploding aluminum wires. This demonstrated physical integration into a high-power laser environment; it does not establish that every proposed light source is already compatible.
+
+The broader motivation is to make magnetic compression and advanced diagnostics available together for warm dense matter research. Future scientific interpretation depends on the quality of the X-ray measurements, the evolution of the target and the reproducibility of the pulse.
+
+## Explore further
+
+- [Original peer-reviewed paper and figures](https://doi.org/10.1109/TPS.2024.3363638)
+- [HADES: a complementary extreme-state research platform](hades.qmd)
+- [Laboratory Astrophysics](../research-laboratory-astrophysics.qmd)
+- [Magnetized Plasma Dynamics](../research-magnetized-plasma-dynamics.qmd)
+- [PHY 259: plasma physics](../courses/phy259.qmd)

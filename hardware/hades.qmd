@@ -1,0 +1,89 @@
+---
+title: "HADES: A platform for probing matter at the extremes"
+subtitle: "High Amperage Driver for Extreme States"
+description: "A compact, modular pulsed-power research platform, now built and undergoing testing at XSPL."
+toc: true
+toc-depth: 2
+page-layout: article
+---
+
+[← Scientific hardware](../hardware.qmd)
+
+::: {.paper-meta}
+**Facility status (December 2026): Construction complete; testing underway.**
+
+Original design reference: P.-A. Gourdain, M. Evans, B. Foy, D. Mager, R. McBride and R. Spielman, “HADES: a High Amperage Driver for Extreme States,” arXiv:1705.04411 (2017). [Original preprint and figures](https://arxiv.org/abs/1705.04411).
+:::
+
+::: {.lead}
+What would it take to study extreme states of matter using both intense magnetic compression and sophisticated X-ray diagnostics? HADES was designed to bring a powerful pulsed-power research platform into a comparatively compact, accessible experimental environment. The machine has now been built and is in its testing phase.
+:::
+
+## The big picture
+
+Conditions in stellar interiors, giant planets and compressed laboratory materials can involve pressures, densities and electromagnetic fields difficult to reproduce in an ordinary experiment. Pulsed-power facilities allow physicists to investigate some of these regimes on short time scales.
+
+The central idea of HADES is to combine an intense electrical pulse with a platform that can accommodate different diagnostic approaches. An experiment must do more than generate an extreme state: it must measure that state reliably enough to distinguish between competing physical models.
+
+HADES extends the transportable-driver philosophy also pursued with LASSIE. The 2017 design sought a compact, modular instrument with access for diagnostic views both across and along the experimental axis. The intended applications span high-energy-density physics, warm dense matter, magnetized plasmas and laboratory astrophysics.
+
+## What the original design proposed
+
+The 2017 preprint describes a linear transformer driver (LTD) system assembled from modular stages. Its published goals included a nominal megaampere-class current on a submicrosecond time scale, a compact footprint and compatibility with advanced diagnostic facilities. These were engineering design objectives.
+
+Modularity separates the overall research concept from a single fixed experimental configuration. Diagnostic access matters because time-resolved optical and X-ray observations can complement electrical measurements. The original paper describes the intended platform geometry and gives a numerical circuit study; consult its [design figures and discussion](https://arxiv.org/abs/1705.04411) for the historical record.
+
+**The distinction is important:** the original article predates the completed construction. As of December 2026, the owner confirms that HADES has been built and is undergoing testing. No commissioning waveform, achieved current, experimental repetition rate or validated performance data have been supplied for this feature.
+
+## The physics: fields, forces and energy conservation
+
+A pulsed-power experiment transfers electrical energy to electromagnetic fields and matter. The electromagnetic energy density in vacuum is
+
+$$
+u_{\mathrm{EM}}=\frac{\epsilon_0 E^2}{2}+\frac{B^2}{2\mu_0},
+$$
+
+where $E$ and $B$ are the electric and magnetic field magnitudes, $\epsilon_0$ is the vacuum permittivity and $\mu_0$ is the vacuum permeability.
+
+Poynting's theorem expresses the local exchange of energy:
+
+$$
+\frac{\partial u_{\mathrm{EM}}}{\partial t}+\nabla\cdot\mathbf S=-\mathbf J\cdot\mathbf E,
+\qquad
+\mathbf S=\frac{\mathbf E\times\mathbf B}{\mu_0}.
+$$
+
+The Poynting vector $\mathbf S$ describes electromagnetic energy flux. The term $\mathbf J\cdot\mathbf E$ describes energy transferred between the electromagnetic field and charged matter. In material systems one must also account for material response, energy storage and dissipation; the vacuum expression alone does not predict the material state.
+
+Magnetic stresses can accelerate and compress conducting matter, whereas resistive processes heat it. Understanding how these channels share the energy is central to interpreting a high-energy-density experiment.
+
+## From a design model to a physical machine
+
+The original preprint employed a lumped electrical model to study the time evolution of the current and voltage. Its Figure 5 is a circuit simulation, not a recorded experimental pulse. In particular, the modeled target electrical properties are fixed, whereas an actual plasma target can change rapidly.
+
+There is therefore a difference between three stages of evidence:
+
+| Stage | What it establishes | HADES status |
+|---|---|---|
+| Design and modeling | A documented proposed architecture and predicted behavior | Described in the 2017 preprint |
+| Construction | A physical research instrument has been assembled | Complete, as confirmed by XSPL |
+| Testing and experimental validation | Measured behavior, reproducibility and diagnostic performance | Underway; results not yet reported here |
+
+A successful test program can constrain how faithfully a model describes the physical facility. Until measured results are available, simulated quantities remain predictions.
+
+## What HADES could help investigate
+
+- **Warm dense matter:** how matter responds to compression and how its thermodynamic and transport properties evolve.
+- **Magnetized plasma dynamics:** the interplay of electromagnetic forces, bulk flows and instabilities.
+- **Laboratory astrophysics:** controlled experiments on selected physical mechanisms relevant to extreme astrophysical environments.
+- **Diagnostic science:** connecting time-resolved images and electrical signals to models of the evolving plasma.
+
+These are research directions, not claims that specific HADES campaigns or scientific results have already been completed. The experimental regime and diagnostic interpretation must be established separately for each study.
+
+## Explore further
+
+- [2017 original design preprint and figures](https://arxiv.org/abs/1705.04411)
+- [LASSIE: published experimental characterization](lassie.qmd)
+- [Laboratory Astrophysics](../research-laboratory-astrophysics.qmd)
+- [Magnetized Plasma Dynamics](../research-magnetized-plasma-dynamics.qmd)
+- [PHY 259: plasma physics](../courses/phy259.qmd)
