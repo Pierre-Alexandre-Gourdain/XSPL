@@ -1,0 +1,35 @@
+---
+title: "Accessible title for the paper"
+description: "One or two sentences describing the core research question."
+date: "YYYY-MM-DD"
+categories: [Research topic]
+image: cover.jpg
+---
+
+## Original publication
+
+Full bibliographic citation and DOI.
+
+## In a nutshell
+
+A concise, accessible summary for a general scientific audience.
+
+## Scientific question
+
+What problem is addressed?
+
+## Approach
+
+Explain the methods, assumptions and relevant physics.
+
+## Key results
+
+Present the main findings, with uncertainty and limitations. Add figures with accurate captions and permission to reproduce them.
+
+## Implications
+
+Describe the significance and next questions.
+
+## References
+
+Link to the publication and public supplementary data or code.

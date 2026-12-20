@@ -1,0 +1,20 @@
+---
+title: "Research publications"
+subtitle: "Selected published work, explained"
+listing:
+  contents: "papers/*/index.qmd"
+  type: grid
+  grid-columns: 3
+  categories: true
+  sort: "date desc"
+  sort-ui: true
+  filter-ui: true
+  fields: [image, title, categories, description, date]
+  image-height: 210px
+page-layout: full
+toc: false
+---
+
+Explore the research questions, approaches and implications behind selected publications. Each article includes the original publication link. This is a selected collection, not an exhaustive bibliography.
+
+[University research publications](https://gourdain.pas.rochester.edu/index.php/research/publications)

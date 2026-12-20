@@ -1,0 +1,14 @@
+---
+title: Teaching
+toc: false
+---
+
+The laboratory's research connects the foundations of electromagnetism and plasma physics with scientific computing and experimental methods.
+
+## Topics
+
+- Electromagnetism and Maxwell's equations
+- Plasma physics and magnetohydrodynamics
+- Numerical methods and reproducible scientific computing
+
+For departmental course and program information, visit the [University of Rochester Department of Physics and Astronomy](https://www.sas.rochester.edu/pas/).

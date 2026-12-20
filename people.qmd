@@ -1,0 +1,12 @@
+---
+title: People
+toc: false
+---
+
+## Pierre-Alexandre Gourdain
+
+Department of Physics and Astronomy · University of Rochester
+
+Research interests include high-energy-density physics, magnetized matter, plasma dynamics, diagnostics and computational modeling.
+
+[University faculty profile](https://www.pas.rochester.edu/people/faculty/gourdain_pierre/index.html) · [GitHub](https://github.com/Pierre-Alexandre-Gourdain)

@@ -1,0 +1,35 @@
+---
+title: "Following fast electrons through compressed plasmas"
+description: "Measurements and multi-stage modeling examine how magnetization influences energetic-electron transport and deposition during an implosion."
+date: 2021-01-25
+categories: [Plasma transport, High-energy-density physics]
+image: cover.jpg
+---
+
+::: {.paper-meta}
+**Original publication:** D. Kawahito et al., “Fast electron transport dynamics and energy deposition in magnetized, imploded cylindrical plasma,” *Philosophical Transactions of the Royal Society A* **379**, 20200052 (2021).
+
+[Read the publication](https://doi.org/10.1098/rsta.2020.0052) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/33280559/)
+:::
+
+## In a nutshell
+
+Understanding where energetic electrons deposit energy is central to interpreting compressed plasma experiments. This collaborative study combined diagnostics and multiple simulation stages to investigate electron motion in a magnetized cylindrical implosion.
+
+![Illustrative analytical field pattern, not a figure or data from the publication.](cover.jpg)
+
+## Scientific question
+
+How do the evolving conditions of an implosion and an applied magnetic field influence the paths of laser-generated energetic electrons?
+
+## Approach
+
+The experiment used a compressed cylindrical foam plasma with an externally applied coaxial magnetic field. The investigators combined experimental observations with computational models of the evolving plasma and electron transport.
+
+## Contribution
+
+The analysis connected electron trajectories and the distribution of deposited energy to different stages of the compression. These insights help assess how magnetic fields affect energy delivery in high-energy-density experiments.
+
+## Source
+
+This introductory summary is based on the [published abstract and bibliographic record](https://pubmed.ncbi.nlm.nih.gov/33280559/); consult the paper for detailed results and limitations.

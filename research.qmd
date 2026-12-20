@@ -1,0 +1,25 @@
+---
+title: Research
+---
+
+::: {.lead}
+We investigate the physical behavior of matter and fields in extreme environments, connecting experiments with theory and computational models.
+:::
+
+## High-energy-density physics
+
+Intense compression and magnetic fields create laboratory conditions relevant to warm dense matter and energetic astrophysical systems. Key questions concern energy transport, material response and diagnostics.
+
+## Magnetized plasma dynamics
+
+Magnetic fields shape the structure, stability and transport of plasmas. Magnetohydrodynamic models and laboratory experiments provide complementary ways to investigate these effects.
+
+## Plasma diagnostics and fusion science
+
+Measurements and physical models help explain how energy and particles move through compressed and magnetically confined plasmas. We are interested in diagnostic methods and their applications to fusion.
+
+## Scientific computing
+
+Computational physics offers a way to connect multiscale models to measurements, explore parameter dependence and test theoretical assumptions.
+
+[Explore selected papers →](publications.qmd)

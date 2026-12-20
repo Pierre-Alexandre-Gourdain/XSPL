@@ -1,0 +1,56 @@
+---
+title: "eXtreme State Physics Laboratory"
+pagetitle: "XSPL | eXtreme State Physics Laboratory"
+title-block-banner: false
+title-block-style: none
+page-layout: full
+toc: false
+listing:
+  - id: selected-papers
+    contents: "papers/*/index.qmd"
+    type: grid
+    grid-columns: 3
+    sort: "date desc"
+    max-items: 3
+    fields: [image, title, categories, description, date]
+    image-height: 210px
+    categories: false
+---
+
+::: {.xspl-hero}
+<div class="hero-copy">
+  <div class="hero-kicker">UNIVERSITY OF ROCHESTER · PHYSICS &amp; ASTRONOMY</div>
+  <h1>Physics at the<br>extremes.</h1>
+  <p>Understanding matter, fields and plasmas under extraordinary conditions through experiment, theory and computation.</p>
+  <a class="xspl-button" href="research.html">Explore our research <span aria-hidden="true">→</span></a>
+</div>
+<div class="hero-caption">Analytical field visualization · illustrative, not simulation data</div>
+:::
+
+::: {.editorial-intro}
+<div class="eyebrow">EXTREME STATE PHYSICS LABORATORY</div>
+## From fundamental physics to extreme environments
+
+The laboratory explores magnetized high-energy-density matter, plasma dynamics and transport, and the physical processes underlying fusion and laboratory astrophysics.
+:::
+
+::: {.section-heading}
+## Selected research
+
+[Browse all publications →](publications.qmd)
+:::
+
+::: {#selected-papers}
+:::
+
+::: {.research-band}
+## Research directions
+
+<div class="direction-grid">
+<div><h3>High-energy-density physics</h3><p>Transport, compression and intense magnetic fields in matter at extreme conditions.</p></div>
+<div><h3>Plasma dynamics</h3><p>Magnetic topology, transport and collective processes in strongly driven plasmas.</p></div>
+<div><h3>Computational physics</h3><p>Numerical models and scientific software for multiscale physical systems.</p></div>
+</div>
+
+[Discover the laboratory's research →](research.qmd)
+:::

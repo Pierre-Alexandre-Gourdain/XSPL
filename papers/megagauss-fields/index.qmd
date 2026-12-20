@@ -1,0 +1,37 @@
+---
+title: "Creating intense magnetic fields in the laboratory"
+description: "A compact approach to producing megagauss-scale magnetic fields for experiments on dense matter."
+date: 2018-09-01
+categories: [Magnetized matter, Experimental physics]
+image: cover.jpg
+---
+
+::: {.paper-meta}
+**Original publication:** P.-A. Gourdain, G. Brent, J. B. Greenly, D. A. Hammer and R. V. Shapovalov, “The generation of mega-gauss fields on the Cornell beam research accelerator,” *Review of Scientific Instruments* **89**, 095102 (2018).
+
+[Read the publication](https://doi.org/10.1063/1.5041946) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/30278768/)
+:::
+
+## In a nutshell
+
+Strong magnetic fields can profoundly alter the behavior of dense matter. Creating such fields in a controlled laboratory environment is itself an experimental challenge.
+
+![Illustrative analytical field pattern, not a figure or data from the publication.](cover.jpg)
+
+## Scientific question
+
+How can very intense laboratory magnetic fields be produced with a compact experimental configuration and a defined field geometry?
+
+## Contribution
+
+The authors report a compact method for obtaining megagauss-scale fields and discuss the importance of conductor geometry, magnetic insulation and the time evolution of the system. The work provides a platform for exploring material properties under large applied magnetic fields.
+
+To illustrate the units, the conversion between gauss and tesla is
+
+$$
+1\ \mathrm{MG} = 100\ \mathrm{T}.
+$$
+
+## Source
+
+This overview is based on the [published abstract](https://pubmed.ncbi.nlm.nih.gov/30278768/). Detailed experimental results, conditions and uncertainties are in the original paper.

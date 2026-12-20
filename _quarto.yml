@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/
+  render:
+    - "*.qmd"
+    - "papers/**/index.qmd"
+
+website:
+  title: "XSPL"
+  description: "eXtreme State Physics Laboratory — University of Rochester"
+  site-url: https://pierre-alexandre-gourdain.github.io/XSPL/
+  search: true
+  navbar:
+    background: "#102337"
+    foreground: "#f5f2ea"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: software.qmd
+        text: Software
+      - href: people.qmd
+        text: People
+      - href: teaching.qmd
+        text: Teaching
+  page-footer:
+    left: "XSPL · eXtreme State Physics Laboratory"
+    right:
+      - text: University of Rochester
+        href: https://www.rochester.edu/
+      - text: GitHub
+        href: https://github.com/Pierre-Alexandre-Gourdain/XSPL
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    html-math-method: mathjax
+    toc: true
+    date-format: "YYYY"
+    smooth-scroll: true
+    code-copy: true
+
+execute:
+  freeze: auto
