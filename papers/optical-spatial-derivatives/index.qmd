@@ -1,0 +1,62 @@
+---
+title: Taking a derivative with a lens
+description: 'A lens can do more than form an image: it can transform a field into its spatial-frequency spectrum. This paper
+  combines a vortex plate with an optical filter to calculate spatial derivatives directly, converting otherwise invisible
+  density gradients into measurable brightness patterns.'
+date: '2022-11-06'
+categories:
+- Fusion Science
+- Computational Physics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '2211.03141'
+publication-status: Published journal article
+doi: 10.1364/OPTCON.481196
+publication-year: 2023
+primary-research-area: Fusion Science
+---
+
+[← Fusion Science](../../research-fusion-science.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Published journal article · 2023**
+
+**arXiv record:** P.-A. Gourdain, I. N. Erez, M. E. Evans, H. R. Hasson, J. Nagasako, J. R. Young and I. West-Abdallah, “True optical spacial derivatives for plasma density measurements,” arXiv:2211.03141 (first posted 2022-11-06). [Preprint and original figures](https://arxiv.org/abs/2211.03141).
+
+**Journal publication:** P.-A. Gourdain, I. N. Erez, M. E. Evans, H. R. Hasson, J. Nagasako, J. R. Young and I. West-Abdallah, “True optical spatial derivatives for plasma density measurements,” *Optics Continuum* (2023). [DOI: 10.1364/OPTCON.481196](https://doi.org/10.1364/OPTCON.481196).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+A lens can do more than form an image: it can transform a field into its spatial-frequency spectrum. This paper combines a vortex plate with an optical filter to calculate spatial derivatives directly, converting otherwise invisible density gradients into measurable brightness patterns.
+:::
+
+![Proposed two-lens optical differentiation system, with a vortex plate and radially graded filter at the common Fourier plane. Original XSPL editorial setup schematic; not to scale or research data. Based on arXiv Fig. 1 and Sec. 2.1.](cover.png){width="100%" fig-alt="Proposed two-lens optical differentiation system, with a vortex plate and radially graded filter at the common Fourier plane."}
+
+## Fourier optics in one equation
+
+With the convention $\widehat E(\mathbf k)=\int E(\mathbf x)e^{-i\mathbf k\cdot\mathbf x}d\mathbf x$, differentiation multiplies the spectrum by a spatial frequency. A transfer function proportional to $i(k_x+i k_y)$ produces, up to an overall constant,
+
+$$E_{out}\propto(\partial_x+i\partial_y)E.$$
+
+For an incident beam of constant amplitude $A$ with phase $\phi$, $E=Ae^{i\phi}$; hence $|E_{out}|^2\propto A^2|\nabla\phi|^2$. The detector measures a squared gradient magnitude, not the signed phase.
+
+## The experimental concept and numerical evidence
+
+A vortex phase plate gives the angular dependence of the Fourier filter and a radially graded neutral-density filter gives the required radial weighting. Their combination suppresses the central zero-frequency component. In the numerical examples, density changes and multiple spatial modes become visible; the paper compares spectra with and without filtering, demonstrating how the central peak can obscure low-wave-number information.
+
+## From optical signal to density
+
+For weakly refracting plasma, the optical phase shift is proportional to the line-integrated electron density. A gradient image can highlight a shock or a density structure, but does not uniquely give absolute density without calibration and suitable sign/boundary constraints. Nonuniform illumination and speckle can be amplified by differentiation; real plasma self-emission can also corrupt a measurement. The demonstrated result is analytical and numerical, not a universal experimental calibration. See the original Figures 6–7 for the actual Fourier-plane comparisons.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/2211.03141)
+- [arXiv PDF](https://arxiv.org/pdf/2211.03141)
+- [Journal version](https://doi.org/10.1364/OPTCON.481196)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+

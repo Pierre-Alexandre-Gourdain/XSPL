@@ -1,0 +1,66 @@
+---
+title: When electron inertia changes laser absorption
+description: Laser heating depends on how electrons respond to a rapidly changing electromagnetic field. This study examines
+  the importance of electron inertia for describing collisional absorption within a fluid model of high-energy-density plasmas.
+date: '2023-10-03'
+categories:
+- Fusion Science
+- Computational Physics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '2310.02415'
+publication-status: Published journal article
+doi: 10.1063/5.0237787
+publication-year: 2024
+primary-research-area: Fusion Science
+---
+
+[← Fusion Science](../../research-fusion-science.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Published journal article · 2024**
+
+**arXiv record:** J. R. Young and P.-A. Gourdain, “The impact of electron inertia on collisional laser absorption for high energy density plasmas,” arXiv:2310.02415 (first posted 2023-10-03). [Preprint and original figures](https://arxiv.org/abs/2310.02415).
+
+**Journal publication:** J. R. Young and P.-A. Gourdain, “The impact of electron inertia on collisional laser absorption for high energy density plasmas,” *Physics of Plasmas* (2024). [DOI: 10.1063/5.0237787](https://doi.org/10.1063/5.0237787).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+Laser heating depends on how electrons respond to a rapidly changing electromagnetic field. This study examines the importance of electron inertia for describing collisional absorption within a fluid model of high-energy-density plasmas.
+:::
+
+![Normalized dissipative conductivity of the elementary cold electron response. Original pedagogical illustration; not data from the paper.](cover.png){width="100%" fig-alt="Normalized dissipative conductivity of the elementary cold electron response."}
+
+## Why collisions heat a plasma
+
+In a spatially uniform cold electron fluid with stationary ions, a simple momentum model reads
+
+$$m_e(\partial_t+\nu)\mathbf v_e=-e\mathbf E.$$
+
+Here $\nu$ is the electron momentum-relaxation frequency. For harmonic time dependence $e^{-i\omega t}$, the complex conductivity is
+
+$$\sigma(\omega)=\frac{n_e e^2}{m_e(\nu-i\omega)},\qquad
+\langle P\rangle=\tfrac12\operatorname{Re}(\sigma)|E_0|^2.$$
+
+The dissipative conductivity is proportional to $\nu/(\nu^2+\omega^2)$. Neglecting inertia replaces this frequency-dependent response by a purely resistive approximation, which can be unsuitable at optical frequencies. The equation is an introductory limiting model, not the paper's full closure.
+
+## A fluid description of absorption
+
+The paper studies collisional laser absorption using extended MHD and compares predictions with the expected absorption physics. Inertia is retained in the electrical response so that the rapidly oscillating laser current and its energy transfer to the fluid can be represented. This is particularly important when different regions of dense matter have different densities, temperatures and collision rates. The study distinguishes dissipative heating from energy temporarily stored in coherent electron motion. Figure 5 compares the computed Poynting flux with inverse-bremsstrahlung attenuation estimates: one low-intensity comparison agrees closely, while at higher intensity the reactive electron kinetic energy makes the simple attenuation picture less accurate.
+
+## Why it matters
+
+A fluid approach that captures wave-scale electrical response can connect laser propagation and deposition to hydrodynamic evolution without automatically resorting to particle-in-cell simulation. Its validity depends on the collision model, numerical resolution of relevant waves and fluid closure. Kinetic and resonant absorption processes cannot automatically be inferred from a collisional model. The original article supplies the quantitative comparisons; the cover only shows the textbook frequency response.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/2310.02415)
+- [arXiv PDF](https://arxiv.org/pdf/2310.02415)
+- [Journal version](https://doi.org/10.1063/5.0237787)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+

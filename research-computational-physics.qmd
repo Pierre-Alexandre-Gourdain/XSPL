@@ -22,16 +22,24 @@ Numerical methods · electromagnetic solvers · adaptive mesh refinement · mult
 
 ## Selected papers
 
-::: {.research-paper-link}
-[A Fully Implicit Method Using Nodal Radial Basis Functions to Solve the Linear Advection Equation](https://doi.org/10.4208/ijnam2023-1018)
 
-International Journal of Numerical Analysis and Modeling 20, 437–458 (2023)
-:::
 
 ::: {.research-paper-link}
 [High-resolution magnetohydrodynamic equilibrium code for unity beta plasmas](https://doi.org/10.1016/j.jcp.2005.12.005)
 
 Journal of Computational Physics 216, 275–299 (2006)
 :::
+
+## arXiv research collection — primary area
+
+- [How laser fields reshape a plasma](papers/ponderomotive-extended-mhd/index.qmd)
+- [Making radial basis functions behave like grid points](papers/nodal-rbf-advection/index.qmd)
+- [Recovering plasma density when interference fringes disappear](papers/phase-unwrapping-rbf/index.qmd)
+- [Finding a better way to illuminate a cylindrical fusion target](papers/cylindrical-laser-illumination/index.qmd)
+
+## Related articles from other research areas
+
+- [When electron inertia changes laser absorption](papers/electron-inertia-absorption/index.qmd) — Fusion Science
+- [Taking a derivative with a lens](papers/optical-spatial-derivatives/index.qmd) — Fusion Science
 
 [Browse the publication archive →](publications.qmd) · [Scientific software →](software.qmd)

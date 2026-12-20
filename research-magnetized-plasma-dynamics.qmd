@@ -28,10 +28,26 @@ Magnetohydrodynamics · plasma instabilities · reconnection · magnetized flows
 Physics of Plasmas 19, 022701 (2012)
 :::
 
-::: {.research-paper-link}
-[Ponderomotive electron physics captured in a single-fluid extended magnetohydrodynamics model](https://doi.org/10.1063/5.0265951)
 
-Physics of Plasmas (2025)
-:::
+
+## arXiv research collection — primary area
+
+- [Designing a compact source of strong pulsed magnetic fields](papers/pulsed-magnetic-field-30t/index.qmd)
+- [Creating intense magnetic fields in the laboratory](papers/megagauss-fields/index.qmd)
+- [The quiet energy supply behind fast pulsed-power experiments](preprints/pulsed-power-charging/index.qmd) (public preprint)
+- [When the Hall term matters in a tokamak](preprints/hall-tokamak/index.qmd) (public preprint)
+- [Keeping a magnetically compressed target uniform](papers/mhd-instabilities-wdm/index.qmd)
+
+## Related articles from other research areas
+
+- [How laser fields reshape a plasma](papers/ponderomotive-extended-mhd/index.qmd) — Computational Physics
+- [Making faint magnetic signatures visible with light](papers/faraday-shaped-beams/index.qmd) — Fusion Science
+- [Opening an optical window into magnetized warm dense matter](papers/magnetized-wdm-subcritical/index.qmd) — Laboratory Astrophysics
+- [Can magnetic pressure create warm dense matter?](papers/magnetic-anvil-cell/index.qmd) — Laboratory Astrophysics
+- [Getting magnetic flux into an imploding liner](papers/axial-field-injection/index.qmd) — Fusion Science
+- [Can a tokamak sustain plasma pressure comparable to magnetic pressure?](preprints/unity-beta-tokamak/index.qmd) (public preprint) — Fusion Science
+- [How electron–ion drift sculpts a plasma jet](papers/hall-effect-plasma-jets/index.qmd) — Laboratory Astrophysics
+- [Two magnetic equilibria inside one tokamak](papers/dual-tokamak-equilibrium/index.qmd) — Fusion Science
+- [HADES: A platform for probing matter at the extremes](hardware/hades.qmd) (public preprint) — Laboratory Astrophysics
 
 [Browse the publication archive →](publications.qmd)

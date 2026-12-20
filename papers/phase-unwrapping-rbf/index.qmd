@@ -1,0 +1,62 @@
+---
+title: Recovering plasma density when interference fringes disappear
+description: When interference fringes are too closely spaced for a camera to resolve, a standard phase-unwrapping procedure
+  may interpret the data incorrectly. This paper uses radial basis function neural networks to exploit the structure of continuous
+  phase fields, rather than treating each fringe jump independently.
+date: '2022-10-19'
+categories:
+- Computational Physics
+- Fusion Science
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '2210.10541'
+publication-status: Published journal article
+doi: 10.1109/TPS.2024.3519032
+publication-year: 2024
+primary-research-area: Computational Physics
+---
+
+[← Computational Physics](../../research-computational-physics.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Published journal article · 2024**
+
+**arXiv record:** P.-A. Gourdain and A. Bachmann, “The phase unwrapping of under-sampled interferograms using radial basis function neural networks,” arXiv:2210.10541 (first posted 2022-10-19). [Preprint and original figures](https://arxiv.org/abs/2210.10541).
+
+**Journal publication:** P.-A. Gourdain and A. Bachmann, “Neural Network Reconstruction of the Electron Density of High Energy Density Plasmas From Under-Resolved Interferograms,” *IEEE Transactions on Plasma Science* (2024). [DOI: 10.1109/TPS.2024.3519032](https://doi.org/10.1109/TPS.2024.3519032).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+When interference fringes are too closely spaced for a camera to resolve, a standard phase-unwrapping procedure may interpret the data incorrectly. This paper uses radial basis function neural networks to exploit the structure of continuous phase fields, rather than treating each fringe jump independently.
+:::
+
+![A hypothetical continuous phase and the same phase wrapped into the principal interval. Original pedagogical illustration; not data from the paper.](cover.png){width="100%" fig-alt="A hypothetical continuous phase and the same phase wrapped into the principal interval."}
+
+## Why phase wrapping is difficult
+
+A phase camera effectively observes a periodic function of the phase. Define the wrapping operator
+
+$$W(\phi)=\arg(e^{i\phi})\in(-\pi,\pi].$$
+
+A true phase change larger than $\pi$ between samples may be indistinguishable from a smaller change in wrapped measurements. Aliasing makes the inversion nonunique without further assumptions.
+
+## Learning a physically smooth field
+
+The method represents phase with localized radial basis functions and uses periodic representations of phase and its derivatives in an optimization problem. The sine and cosine components are unaffected by adding $2\pi$ to phase. For instance, matching $\cos\phi$ and $\sin\phi$ is equivalent to minimizing a circular discrepancy. The paper uses gradient-based training in stages, with domain decomposition to handle image size and synchronization between adjacent patches. The accompanying code is available in the author's [phase-unwrapping repository](https://github.com/Pierre-Alexandre-Gourdain/Phase-unwrapping).
+
+## Evidence and identifiability
+
+The paper studies noise, undersampling and two-dimensional phase reconstruction. Imposing spatial regularity can allow recovery in cases where conventional local unwrapping struggles. This does not remove the information-theoretic ambiguity of all undersampled signals: success depends on signal structure, noise, model capacity and optimization. When converting phase into line-integrated plasma density, calibration and an absolute phase reference are required. The cover demonstrates wrapping of a known hypothetical phase, not a recovered experimental image.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/2210.10541)
+- [arXiv PDF](https://arxiv.org/pdf/2210.10541)
+- [Journal version](https://doi.org/10.1109/TPS.2024.3519032)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+

@@ -4,6 +4,7 @@ subtitle: "How a defect in a spherical lattice converts electrostatic potential 
 description: "The Crystal Ball model turns the Thomson problem into a dynamical experiment: removing a small cluster of charges drives a rapid rearrangement and can dramatically increase the fastest particle's kinetic energy."
 date: "2025-04-07"
 categories: [Fundamental Theoretical Physics, Classical Mechanics, Coulomb Systems]
+primary-research-area: Fundamental Theoretical Physics
 image: figure-1.jpeg
 toc: true
 toc-depth: 2
@@ -15,7 +16,7 @@ page-layout: article
 ::: {.paper-meta}
 **Peer-reviewed research · Published 7 April 2025**
 
-Aidan M. Bachmann, P.-A. Gourdain and Eric G. Blackman, “Particle acceleration during classical phase transitions on a spherical lattice,” *Journal of Physics: Condensed Matter* **37**, 195401 (2025). [DOI: 10.1088/1361-648X/adc0d7](https://doi.org/10.1088/1361-648X/adc0d7) · [Open research code and data](https://github.com/AidanBachmann/Crystal-Ball-Public).
+Aidan M. Bachmann, P.-A. Gourdain and Eric G. Blackman, “Particle acceleration during classical phase transitions on a spherical lattice,” *Journal of Physics: Condensed Matter* **37**, 195401 (2025). [DOI: 10.1088/1361-648X/adc0d7](https://doi.org/10.1088/1361-648X/adc0d7) · [arXiv:2410.04311 — Crystal Ball preprint](https://arxiv.org/abs/2410.04311) · [Open research code and data](https://github.com/AidanBachmann/Crystal-Ball-Public).
 :::
 
 ![A spherical lattice of repelling particles with the local polar and azimuthal directions indicated. Original Figure 1 of Bachmann, Gourdain and Blackman (2025); reproduced without changing the geometry under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).](figure-1.jpeg){fig-alt="Particles distributed on a spherical shell, with tangent unit vectors indicated." width="75%"}

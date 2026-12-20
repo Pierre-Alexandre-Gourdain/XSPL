@@ -64,3 +64,7 @@ Prefer the ORCID and DOI as identity and work-level identifiers; verify each pub
 - **Other areas:** the radial-foil instability paper (2012), nodal radial basis function paper (2023) and spherical-lattice paper (2025) are proposed cover sources; verify the actual visuals and owner approval before displaying them. Area pages link selected relevant literature rather than claiming a definitive bibliography or publishing unreviewed article summaries.
 
 See [RESEARCH_COVER_PROVENANCE.md](RESEARCH_COVER_PROVENANCE.md) for the source and status of each cover.
+
+## Approved arXiv collection — 2026-12-20
+
+Owner approved the 21-record mapping in [ARXIV_INVENTORY.csv](ARXIV_INVENTORY.csv), with a single primary area per paper and secondary cross-links to the same canonical page. Published journal matches and public preprints are listed separately. Preserve the existing selected flagship papers and all approved area covers. [ARXIV_FIGURE_PROVENANCE.md](ARXIV_FIGURE_PROVENANCE.md) documents original setup schematics and explanatory illustrations. This arXiv inventory is not the full ORCID bibliography; extend it using canonical identifiers and reviewed content, not duplicates.

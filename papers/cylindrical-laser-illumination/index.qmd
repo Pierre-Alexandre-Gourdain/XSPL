@@ -1,0 +1,62 @@
+---
+title: Finding a better way to illuminate a cylindrical fusion target
+description: Laser systems are often arranged to illuminate spherical targets, but cylindrical targets are useful for studying
+  convergent plasma flows. This paper develops an optimization method inspired by physical force laws to improve illumination
+  using a fixed laser facility geometry.
+date: '2017-03-01'
+categories:
+- Computational Physics
+- Fusion Science
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '1703.00587'
+publication-status: Published journal article
+doi: 10.1063/1.4979932
+publication-year: 2017
+primary-research-area: Computational Physics
+---
+
+[← Computational Physics](../../research-computational-physics.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Published journal article · 2017**
+
+**arXiv record:** P.-A. Gourdain, “A physics-based solver to improve the illumination of cylindrical targets using spherically-distributed high power laser systems,” arXiv:1703.00587 (first posted 2017-03-01). [Preprint and original figures](https://arxiv.org/abs/1703.00587).
+
+**Journal publication:** P.-A. Gourdain, “A physics-based solver to optimize the illumination of cylindrical targets in spherically distributed high power laser systems,” *Review of Scientific Instruments* (2017). [DOI: 10.1063/1.4979932](https://doi.org/10.1063/1.4979932).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+Laser systems are often arranged to illuminate spherical targets, but cylindrical targets are useful for studying convergent plasma flows. This paper develops an optimization method inspired by physical force laws to improve illumination using a fixed laser facility geometry.
+:::
+
+![Schematic of the cylindrical OMEGA target and four rings of nine pointing locations; only representative rays are drawn. Original XSPL editorial setup schematic; not to scale or research data. Based on arXiv Fig. 1(a) and experimental discussion.](cover.png){width="100%" fig-alt="Schematic of the cylindrical OMEGA target and four rings of nine pointing locations; only representative rays are drawn."}
+
+## The optimization problem
+
+If the contribution from beam $j$ to the target is $I_j(\mathbf x)$, then total illumination is $I(\mathbf x)=\sum_j I_j(\mathbf x)$. One possible uniformity measure is
+
+$$\delta_I=\frac{\sqrt{\langle(I-\langle I\rangle)^2\rangle}}{\langle I\rangle}.$$
+
+This is an explanatory metric rather than a statement of the exact objective used in the paper. Beam positions and physical access constrain how small nonuniformity can become.
+
+## Optimization by virtual forces
+
+The author represents adjustable positions by virtual particles and uses repulsive and attractive interactions to guide them toward a suitable illumination arrangement. Numerical relaxation of the artificial dynamics supplies a search method. These forces belong to the algorithm; they are not physical forces acting on the plasma. The method addresses the mismatch between spherically distributed beam directions and a cylindrical experimental target.
+
+## Connection to experiments
+
+The work presents an optimized configuration and reports an OMEGA experimental application showing an axisymmetric implosion in the demonstrated case. This provides a connection between illumination design and an observable physical outcome. A single design and demonstration do not prove an optimum for every target or ensure absence of three-dimensional instability. The editorial cover shows the four-ring target illumination geometry, not the measured laser deposition or target image.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/1703.00587)
+- [arXiv PDF](https://arxiv.org/pdf/1703.00587)
+- [Journal version](https://doi.org/10.1063/1.4979932)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+

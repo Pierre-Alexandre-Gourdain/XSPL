@@ -1,0 +1,62 @@
+---
+title: Keeping a magnetically compressed target uniform
+description: A high-current plasma compression can generate the pressures needed to study warm dense matter, but instabilities
+  can destroy the uniformity needed for a meaningful thermodynamic measurement. This paper uses three-dimensional MHD simulations
+  to investigate the influence of instability growth on that goal.
+date: '2017-03-01'
+categories:
+- Magnetized Plasma Dynamics
+- Laboratory Astrophysics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '1703.00588'
+publication-status: Published journal article
+doi: 10.1016/j.hedp.2017.07.001
+publication-year: 2017
+primary-research-area: Magnetized Plasma Dynamics
+---
+
+[← Magnetized Plasma Dynamics](../../research-magnetized-plasma-dynamics.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Published journal article · 2017**
+
+**arXiv record:** P.-A. Gourdain and C. E. Seyler, “The impact of three dimensional MHD instabilities on the generation of warm dense matter using a MA-class linear transformer driver,” arXiv:1703.00588 (first posted 2017-03-01). [Preprint and original figures](https://arxiv.org/abs/1703.00588).
+
+**Journal publication:** P.-A. Gourdain and C. E. Seyler, “The impact of three dimensional MHD instabilities on the generation of warm dense matter using a MA-class linear transformer driver,” *High Energy Density Physics* (2017). [DOI: 10.1016/j.hedp.2017.07.001](https://doi.org/10.1016/j.hedp.2017.07.001).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+A high-current plasma compression can generate the pressures needed to study warm dense matter, but instabilities can destroy the uniformity needed for a meaningful thermodynamic measurement. This paper uses three-dimensional MHD simulations to investigate the influence of instability growth on that goal.
+:::
+
+![Conceptual axial section of the simulated coaxial gas plasma and central material rod; not an experimentally validated target design. Original XSPL editorial setup schematic; not to scale or research data. Based on arXiv Fig. 1 and simulation discussion.](cover.png){width="100%" fig-alt="Conceptual axial section of the simulated coaxial gas plasma and central material rod; not an experimentally validated target design."}
+
+## Why a compressed interface becomes unstable
+
+The Rayleigh–Taylor instability occurs when acceleration places a dense fluid in an unstable relation to a lighter one. In an idealized planar, inviscid, incompressible case, the classical growth rate is
+
+$$\gamma=\sqrt{Akg},\qquad A=\frac{\rho_h-\rho_l}{\rho_h+\rho_l}.$$
+
+Here $k$ is wave number, $g$ the effective acceleration and $A$ the Atwood number. Magnetic tension can modify the growth for modes that bend field lines. Cylindrical, resistive, compressible plasma requires a more complete model.
+
+## Evidence from three dimensions
+
+The study examines a pulsed-power configuration with a gas-plasma opening switch and numerical simulations of target compression. The reported simulations indicate that the tested low-prefill regime mitigates disruptive instability growth, and discuss a substantially faster current rise. The three-dimensional calculations are particularly important because disturbances can grow in directions inaccessible to an axisymmetric simulation.
+
+## What matters for warm dense matter
+
+An experimental target must attain not just high pressure but a sufficiently interpretable density and temperature distribution. Instability growth, current redistribution, heating and finite spatial resolution can compromise that aim. The work reports simulation-dependent findings; it is not a demonstration that all perturbations are eliminated. The cover shows the modeled coaxial plasma and sample; the original paper contains the actual MHD figures.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/1703.00588)
+- [arXiv PDF](https://arxiv.org/pdf/1703.00588)
+- [Journal version](https://doi.org/10.1016/j.hedp.2017.07.001)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+

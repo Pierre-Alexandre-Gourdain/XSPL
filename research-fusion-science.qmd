@@ -32,16 +32,28 @@ Fusion plasmas · confinement · energy and particle transport · plasma diagnos
 Physical Review Letters 97, 055003 (2006)
 :::
 
-::: {.research-paper-link}
-[Axial magnetic field injection in magnetized liner inertial fusion](https://doi.org/10.1063/1.4986640)
 
-Physics of Plasmas 24, 102712 (2017)
-:::
 
 ::: {.research-paper-link}
 [Origins and effects of mix on magnetized liner inertial fusion target performance](https://doi.org/10.1063/1.5064548)
 
 Physics of Plasmas (2019)
 :::
+
+## arXiv research collection — primary area
+
+- [Making faint magnetic signatures visible with light](papers/faraday-shaped-beams/index.qmd)
+- [When electron inertia changes laser absorption](papers/electron-inertia-absorption/index.qmd)
+- [Taking a derivative with a lens](papers/optical-spatial-derivatives/index.qmd)
+- [Getting magnetic flux into an imploding liner](papers/axial-field-injection/index.qmd)
+- [Can a tokamak sustain plasma pressure comparable to magnetic pressure?](preprints/unity-beta-tokamak/index.qmd) (public preprint)
+- [Two magnetic equilibria inside one tokamak](papers/dual-tokamak-equilibrium/index.qmd)
+
+## Related articles from other research areas
+
+- [How laser fields reshape a plasma](papers/ponderomotive-extended-mhd/index.qmd) — Computational Physics
+- [Recovering plasma density when interference fringes disappear](papers/phase-unwrapping-rbf/index.qmd) — Computational Physics
+- [When the Hall term matters in a tokamak](preprints/hall-tokamak/index.qmd) (public preprint) — Magnetized Plasma Dynamics
+- [Finding a better way to illuminate a cylindrical fusion target](papers/cylindrical-laser-illumination/index.qmd) — Computational Physics
 
 [Browse the publication archive →](publications.qmd)

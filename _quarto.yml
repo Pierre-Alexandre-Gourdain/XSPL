@@ -13,6 +13,7 @@ project:
   render:
     - "*.qmd"
     - "papers/**/index.qmd"
+    - "preprints/**/index.qmd"
     - "hardware/*.qmd"
     - "courses/*.qmd"
     - "courses/phy259/*.qmd"

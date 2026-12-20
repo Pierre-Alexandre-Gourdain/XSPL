@@ -1,0 +1,67 @@
+---
+title: How laser fields reshape a plasma
+description: An oscillating electric field can exert a steady force on electrons if its amplitude varies across space. Young
+  and Gourdain show how a single-fluid extended magnetohydrodynamic (XMHD) model can capture this nonlinear effect, providing
+  an alternative to treating every electron as a computational particle.
+date: '2024-05-29'
+categories:
+- Computational Physics
+- Fusion Science
+- Magnetized Plasma Dynamics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '2405.18759'
+publication-status: Published journal article
+doi: 10.1063/5.0265951
+publication-year: 2025
+primary-research-area: Computational Physics
+---
+
+[← Computational Physics](../../research-computational-physics.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Published journal article · 2025**
+
+**arXiv record:** J. R. Young and P.-A. Gourdain, “Ponderomotive electron physics captured in a single-fluid extended MHD model,” arXiv:2405.18759 (first posted 2024-05-29). [Preprint and original figures](https://arxiv.org/abs/2405.18759).
+
+**Journal publication:** J. R. Young and P.-A. Gourdain, “Ponderomotive electron physics captured in a single-fluid extended magnetohydrodynamics model,” *Physics of Plasmas* (2025). [DOI: 10.1063/5.0265951](https://doi.org/10.1063/5.0265951).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+An oscillating electric field can exert a steady force on electrons if its amplitude varies across space. Young and Gourdain show how a single-fluid extended magnetohydrodynamic (XMHD) model can capture this nonlinear effect, providing an alternative to treating every electron as a computational particle.
+:::
+
+![Analytical sinusoidal intensity and scaled ponderomotive force. Original pedagogical illustration; not data from the paper.](cover.png){width="100%" fig-alt="Analytical sinusoidal intensity and scaled ponderomotive force."}
+
+## Why the average force is not zero
+
+In the nonrelativistic, collisionless, slowly varying envelope limit for a monochromatic field of peak amplitude $E_0$, the ponderomotive potential and force on an electron are
+
+$$U_p=\frac{e^2|E_0|^2}{4m_e\omega^2},\qquad \mathbf F_p=-\nabla U_p.$$
+
+The electron charge magnitude is $e$, its mass is $m_e$, and $\omega$ is angular frequency. The electron oscillates rapidly but tends to drift away from intense regions. Intersecting beams create a spatial intensity modulation, so their interaction can create periodic density structures.
+
+## From electron dynamics to one fluid
+
+Conventional ideal MHD neglects electron inertia. The authors retain electron-inertia terms in the generalized Ohm law, including nonlinear current transport. A useful vector identity, for divergence-free current, is
+
+$$\nabla\cdot(\mathbf J\mathbf J)=\tfrac12\nabla J^2-\mathbf J\times(\nabla\times\mathbf J).$$
+
+Because the current oscillates at the laser frequency, products of currents can have nonzero cycle averages. The model resolves the fields and fluid response rather than imposing the cycle-averaged force as an unrelated external source.
+
+## Evidence and limitations
+
+In Figure 2 the cycle-averaged electromagnetic force calculated with PERSEUS agrees with the analytical standing-wave prediction. The density develops closely spaced peaks; Figure 3 compares the ion motion with the analytical estimate, while Figure 4 follows a reflected laser at a density ramp. Resistive heating enhances the steepening in the reported simulations, and pressure gradients eventually oppose the ion motion. The paper discusses applications to laser self-focusing, stimulated Brillouin scattering and crossed-beam energy transfer. These are mechanisms the method can help model, not a general validation of every instability. Quasineutral single-fluid closure limits the description of charge-separation effects and kinetic resonances. The original paper's numerical density and field figures are linked below; the cover is an analytical illustration of the intensity grating mechanism.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/2405.18759)
+- [arXiv PDF](https://arxiv.org/pdf/2405.18759)
+- [Journal version](https://doi.org/10.1063/5.0265951)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+

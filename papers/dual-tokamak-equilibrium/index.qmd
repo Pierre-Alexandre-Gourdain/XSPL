@@ -1,0 +1,62 @@
+---
+title: Two magnetic equilibria inside one tokamak
+description: The structure of a tokamak equilibrium is governed by the balance between magnetic forces and plasma pressure.
+  This theoretical paper explores configurations with distinct inner and outer magnetic responses within a single finite-aspect-ratio
+  tokamak.
+date: '2008-03-29'
+categories:
+- Fusion Science
+- Magnetized Plasma Dynamics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '0803.4286'
+publication-status: Published journal article
+doi: 10.1016/j.physleta.2008.08.004
+publication-year: 2008
+primary-research-area: Fusion Science
+---
+
+[← Fusion Science](../../research-fusion-science.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Published journal article · 2008**
+
+**arXiv record:** P.-A. Gourdain, S. C. Cowley and J.-N. Leboeuf, “Dual equilibrium in a finite aspect ratio tokamak,” arXiv:0803.4286 (first posted 2008-03-29). [Preprint and original figures](https://arxiv.org/abs/0803.4286).
+
+**Journal publication:** P.-A. Gourdain, S. C. Cowley and J.-N. Leboeuf, “Dual equilibrium in a finite aspect ratio tokamak,” *Physics Letters A* (2008). [DOI: 10.1016/j.physleta.2008.08.004](https://doi.org/10.1016/j.physleta.2008.08.004).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+The structure of a tokamak equilibrium is governed by the balance between magnetic forces and plasma pressure. This theoretical paper explores configurations with distinct inner and outer magnetic responses within a single finite-aspect-ratio tokamak.
+:::
+
+![Schematic cross-section distinguishing the inner and outer magnetic responses, not a computed equilibrium. Original pedagogical illustration; not data from the paper.](cover.png){width="100%" fig-alt="Schematic cross-section distinguishing the inner and outer magnetic responses, not a computed equilibrium."}
+
+## Governing equilibrium equation
+
+For an axisymmetric ideal-MHD equilibrium, write the poloidal flux as $\psi(R,Z)$ and the toroidal field function as $F(\psi)=RB_\phi$. The Grad–Shafranov equation is
+
+$$\Delta^*\psi=-\mu_0 R^2p'(\psi)-F(\psi)F'(\psi),$$
+
+where $\Delta^*=R\partial_R(R^{-1}\partial_R)+\partial_Z^2$. Pressure and toroidal field function are flux functions. Geometry and these profiles jointly determine magnetic surfaces and currents.
+
+## The dual response
+
+The theoretical construction exhibits an inner diamagnetic region and an outer paramagnetic region. Diamagnetism here means a plasma response that reduces the magnetic field relative to the relevant reference; paramagnetism enhances it. The analysis studies how the two regions can coexist and affect equilibrium and free-boundary stability. Their interface is part of a continuous equilibrium solution, not two independent tokamaks placed together. The smoothed modeled configuration has peak beta near 100% but volume-averaged beta about 12%; these are different measures. The DCON analysis finds favorable fixed-boundary and external kink behavior for the modeled low toroidal mode numbers. The paper also notes disagreement with other stability codes in this unusual regime, an important limitation. See original Figures 2–3 for the equilibrium profiles and stability criteria.
+
+## Why this is interesting
+
+Tailoring internal profiles could alter stability and achievable pressure. The model provides a route to studying that relationship in finite-aspect-ratio geometry, beyond a simple large-aspect-ratio argument. The stability conclusions apply to the modeled configurations and criteria, not all possible modes or experimentally accessible profiles. The cover uses a conceptual cross-section to distinguish the two response regions; it is not a computed Grad–Shafranov solution.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/0803.4286)
+- [arXiv PDF](https://arxiv.org/pdf/0803.4286)
+- [Journal version](https://doi.org/10.1016/j.physleta.2008.08.004)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+

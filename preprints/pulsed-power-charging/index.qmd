@@ -1,0 +1,57 @@
+---
+title: The quiet energy supply behind fast pulsed-power experiments
+description: A fast pulsed-power experiment depends on reliable preparation well before the rapid discharge. This preprint
+  describes a portable high-voltage charging system developed for linear transformer drivers, emphasizing robustness in the
+  presence of electrical transients.
+date: '2017-05-12'
+categories:
+- Magnetized Plasma Dynamics
+- Laboratory Astrophysics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '1705.06240'
+publication-status: Preprint
+primary-research-area: Magnetized Plasma Dynamics
+---
+
+[← Magnetized Plasma Dynamics](../../research-magnetized-plasma-dynamics.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Public preprint · no corresponding journal DOI verified**
+
+**arXiv record:** M. Evans, B. Foy, D. Mager, R. Shapovalov and P.-A. Gourdain, “High voltage charging system for pulsed power generators,” arXiv:1705.06240 (first posted 2017-05-12). [Preprint and original figures](https://arxiv.org/abs/1705.06240).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+A fast pulsed-power experiment depends on reliable preparation well before the rapid discharge. This preprint describes a portable high-voltage charging system developed for linear transformer drivers, emphasizing robustness in the presence of electrical transients.
+:::
+
+![Functional illustration of the charging assembly: resonant driver, transformer and dual-polarity conversion. This is not a wiring diagram. Original XSPL editorial setup schematic; not to scale or research data. Based on arXiv Figs. 1 and 6.](cover.png){width="100%" fig-alt="Functional illustration of the charging assembly: resonant driver, transformer and dual-polarity conversion. This is not a wiring diagram."}
+
+## Why charging and discharge differ
+
+Capacitive storage makes it possible to accumulate energy slowly and release it much more rapidly. The stored energy of a capacitor is
+
+$$U=\tfrac12 CV^2.$$
+
+Here $C$ is capacitance and $V$ is voltage. Energy scales quadratically with voltage; the energy-delivery pulse therefore has very different electrical demands from the charging process. Reliable operation requires control of transients, insulation and protection.
+
+## The reported contribution
+
+The preprint describes a dual-polarity charging system based on resonant conversion, with attention to self-tuning and resilience to the transients associated with the pulsed driver. The authors report a design capable of positive and negative high-voltage charging at low current. The original device characterization and circuit figures are available in the preprint.
+
+## Relevance and limitations
+
+A stable charging subsystem supports reproducibility of plasma experiments. It is a facility-enabling technology rather than a measurement of plasma or material properties. The preprint is the verified source; no corresponding peer-reviewed DOI was established from ORCID. The cover shows the functional charging assembly rather than a measured waveform or construction schematic. This feature intentionally describes scientific purpose rather than giving equipment assembly or operating instructions.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/1705.06240)
+- [arXiv PDF](https://arxiv.org/pdf/1705.06240)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+

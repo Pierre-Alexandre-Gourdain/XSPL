@@ -1,0 +1,65 @@
+---
+title: Making radial basis functions behave like grid points
+description: Radial basis functions (RBFs) provide a flexible way to represent fields at irregularly distributed nodes. The
+  paper constructs nodal basis functions and an implicit approach to linear advection, allowing the unknowns to be physical
+  field values rather than coefficients whose meaning depends on all the nodes.
+date: '2022-10-19'
+categories:
+- Computational Physics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '2210.10573'
+publication-status: Published journal article
+doi: 10.4208/ijnam2023-1018
+publication-year: 2023
+primary-research-area: Computational Physics
+---
+
+[← Computational Physics](../../research-computational-physics.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Published journal article · 2023**
+
+**arXiv record:** P.-A. Gourdain, M. B. Adams, M. Evans, H. R. Hasson, J. R. Young and I. West-Abdallah, “A fully implicit method using nodal radial basis functions to solve the linear advection equation,” arXiv:2210.10573 (first posted 2022-10-19). [Preprint and original figures](https://arxiv.org/abs/2210.10573).
+
+**Journal publication:** P.-A. Gourdain, M. B. Adams, M. Evans, H. R. Hasson, J. R. Young and I. West-Abdallah, “A fully implicit method using nodal radial basis functions to solve the linear advection equation,” *International Journal of Numerical Analysis and Modeling* (2023). [DOI: 10.4208/ijnam2023-1018](https://doi.org/10.4208/ijnam2023-1018).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+Radial basis functions (RBFs) provide a flexible way to represent fields at irregularly distributed nodes. The paper constructs nodal basis functions and an implicit approach to linear advection, allowing the unknowns to be physical field values rather than coefficients whose meaning depends on all the nodes.
+:::
+
+![Five cardinal Gaussian radial basis functions on irregular nodes. Original pedagogical illustration; not data from the paper.](cover.png){width="100%" fig-alt="Five cardinal Gaussian radial basis functions on irregular nodes."}
+
+## From interpolation to evolution
+
+An RBF approximation is often written $u(x)=\sum_j a_j\varphi(|x-x_j|)$. If the interpolation matrix $A_{ij}=\varphi(|x_i-x_j|)$ is invertible, one may reorganize it into cardinal functions $L_j$ such that
+
+$$L_j(x_i)=\delta_{ij},\qquad u_h(x)=\sum_j u(x_j)L_j(x).$$
+
+The derivative matrix $D_{ij}=L_j'(x_i)$ then maps nodal values to approximate derivatives. For the illustrative constant-speed advection equation $\partial_t u+a\partial_xu=0$, backward Euler would give
+
+$$(I+a\Delta t D)\mathbf u^{n+1}=\mathbf u^n.$$
+
+The paper develops a more specific implicit time evolution; this expression is simply an introductory example of the nodal formulation.
+
+## Why use a nodal representation?
+
+The study constructs the RBF-based derivative operators and treats time evolution implicitly using matrix operations. Comparison against analytical advection test problems shows improved accuracy in the reported configurations, with error reductions on the order of 100-fold or better in the reported comparisons with directly used RBFs. The method evaluates a series expansion of the evolution operator using matrix–vector products and incorporates boundary conditions into the solver rather than requiring a new matrix inversion per step. The numerical examples and the exact error norms are available in the paper.
+
+## Where the method may be useful
+
+Plasma simulations often involve uneven grids, boundary geometries or localized sharp structures. Nodal bases may simplify coupling of interpolation and time advancement. Conditioning, choice of basis width, node distribution, boundary enforcement and the cost of implicit solves remain essential. A result for smooth linear advection does not establish monotonicity at shocks or stability for a general nonlinear MHD system. The diagram shows a Gaussian basis and nodes, not the paper's convergence data.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/2210.10573)
+- [arXiv PDF](https://arxiv.org/pdf/2210.10573)
+- [Journal version](https://doi.org/10.4208/ijnam2023-1018)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+

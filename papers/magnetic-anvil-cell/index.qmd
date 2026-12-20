@@ -1,0 +1,62 @@
+---
+title: Can magnetic pressure create warm dense matter?
+description: The properties of matter at simultaneously high density and temperature are important in planetary interiors
+  and other extreme environments. This numerical study proposes magnetic compression as a complementary route to creating
+  warm dense matter in the laboratory.
+date: '2018-02-15'
+categories:
+- Laboratory Astrophysics
+- Magnetized Plasma Dynamics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '1802.05561'
+publication-status: Published journal article
+doi: 10.1109/TPS.2018.2867361
+publication-year: 2018
+primary-research-area: Laboratory Astrophysics
+---
+
+[← Laboratory Astrophysics](../../research-laboratory-astrophysics.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Published journal article · 2018**
+
+**arXiv record:** P.-A. Gourdain, A. B. Sefkow and C. E. Seyler, “The generation of warm dense matter using a magnetic anvil cell,” arXiv:1802.05561 (first posted 2018-02-15). [Preprint and original figures](https://arxiv.org/abs/1802.05561).
+
+**Journal publication:** P.-A. Gourdain, A. B. Sefkow and C. E. Seyler, “The generation of warm dense matter using a magnetic anvil cell,” *IEEE Transactions on Plasma Science* (2018). [DOI: 10.1109/TPS.2018.2867361](https://doi.org/10.1109/TPS.2018.2867361).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+The properties of matter at simultaneously high density and temperature are important in planetary interiors and other extreme environments. This numerical study proposes magnetic compression as a complementary route to creating warm dense matter in the laboratory.
+:::
+
+![Axial cross-section of the proposed magnetic anvil cell, showing the cylindrical sample, surrounding damper and compression direction. Original XSPL editorial setup schematic; not to scale or research data. Based on arXiv Fig. 1 and Sec. II.](cover.png){width="100%" fig-alt="Axial cross-section of the proposed magnetic anvil cell, showing the cylindrical sample, surrounding damper and compression direction."}
+
+## How magnetic compression works
+
+An electrically conducting material experiences a force density $\mathbf J\times\mathbf B$. In a suitable geometry, magnetic stresses accelerate material inward. The scale of the compressive magnetic pressure is
+
+$$p_B=B^2/(2\mu_0).$$
+
+At 500 T this is approximately 100 GPa, or one megabar. This is a magnetic pressure scale, not a prediction that all the material reaches that thermodynamic pressure.
+
+## A time-dependent anvil
+
+Unlike a static mechanical anvil, the proposal relies on rapidly evolving electrical current, fields and material motion. Numerical simulations examine compression in a cylindrical configuration and the competing effects of material heating and plasma formation. The study predicts conditions in the warm-dense regime, including a central pressure around 2 Mbar over roughly 2 mm of the axis; the authors report ion density and temperature variations below about ±10% in the modeled central region. Current redistribution into surrounding plasma can reduce the intended compression.
+
+## What a successful experiment would establish
+
+Producing warm dense matter requires identifying both density and temperature, and interpreting them with an appropriate equation of state. Strong ion coupling and partial electron degeneracy make simple ideal-gas relations inadequate. The simulations demonstrate feasibility under modeled assumptions; actual sample uniformity, diagnostic access and material response require experiments. The original paper contains the spatial and temporal simulation evidence. The cover depicts the proposed sample-and-damper geometry; the linked paper provides the numerical evidence.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/1802.05561)
+- [arXiv PDF](https://arxiv.org/pdf/1802.05561)
+- [Journal version](https://doi.org/10.1109/TPS.2018.2867361)
+
+Source basis: arXiv paper text and selected relevant sections; journal citation matched to ORCID. Journal full text not independently compared in detail.
+

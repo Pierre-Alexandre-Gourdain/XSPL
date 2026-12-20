@@ -1,0 +1,68 @@
+---
+title: Opening an optical window into magnetized warm dense matter
+description: Warm dense matter sits between the familiar limits of solid condensed matter and a classical plasma. To explore
+  its response to strong magnetic fields, one needs both intense magnetization and optical access to the sample. Erez and
+  colleagues propose a simulated field-compression approach that seeks to preserve that access.
+date: '2023-11-01'
+categories:
+- Laboratory Astrophysics
+- Magnetized Plasma Dynamics
+image: cover.png
+toc: true
+toc-depth: 2
+page-layout: article
+arxiv: '2311.00879'
+publication-status: Published journal article
+doi: 10.1063/5.0198340
+publication-year: 2025
+primary-research-area: Laboratory Astrophysics
+---
+
+[← Laboratory Astrophysics](../../research-laboratory-astrophysics.qmd) · [Research publications](../../publications.qmd)
+
+::: {.paper-meta}
+**Published journal article · 2025**
+
+**arXiv record:** I. N. Erez, J. R. Davies, J. L. Peebles, R. Betti and P.-A. Gourdain, “Generation of Strong Fields with Subcritical Density Plasmas to Study the Phase Transitions of Magnetized Warm Dense Matter,” arXiv:2311.00879 (first posted 2023-11-01). [Preprint and original figures](https://arxiv.org/abs/2311.00879).
+
+**Journal publication:** I. N. Erez, J. R. Davies, J. L. Peebles, R. Betti and P.-A. Gourdain, “Generation of strong fields with subcritical density plasmas to study the phase transitions of magnetized warm dense matter,” *Physics of Plasmas* (2025). [DOI: 10.1063/5.0198340](https://doi.org/10.1063/5.0198340).
+
+[Author ORCID record](https://orcid.org/0000-0002-3272-2193). Listing date is the first arXiv submission, not the journal publication date.
+:::
+
+::: {.lead}
+Warm dense matter sits between the familiar limits of solid condensed matter and a classical plasma. To explore its response to strong magnetic fields, one needs both intense magnetization and optical access to the sample. Erez and colleagues propose a simulated field-compression approach that seeks to preserve that access.
+:::
+
+![Transverse schematic of the proposed halfraum: the curved wall produces low-density plasma to compress an axial field while the open side admits a heating beam. Original XSPL editorial setup schematic; not to scale or research data. Based on arXiv v3 Fig. 1 and Section II.](cover.png){width="100%" fig-alt="Transverse schematic of the proposed halfraum: the curved wall produces low-density plasma to compress an axial field while the open side admits a heating beam."}
+
+## Two competing requirements
+
+Electrons can be quantum degenerate while ions remain strongly interacting. A relevant electron energy scale is the cyclotron spacing $\hbar\omega_{ce}$, where
+
+$$\omega_{ce}=eB/m_e.$$
+
+Comparing this energy to thermal and Fermi energies helps identify when magnetic quantization could influence the material. The paper specifically uses the magnetization criterion $\omega_{ce}/\nu_{col}>1$, where $\nu_{col}$ is an effective collision frequency. The authors estimate that fields of order kilotesla are needed in representative WDM conditions; a kilotesla field alone does not guarantee a new phase.
+
+A laser can propagate in a simple cold, unmagnetized plasma when its frequency exceeds the plasma frequency. The associated critical density is
+
+$$n_c=\frac{\epsilon_0 m_e\omega^2}{e^2}.$$
+
+The subcritical regime motivates the proposed optical access; real propagation also depends on collisions, density gradients and magnetic-field orientation.
+
+## The design idea and evidence
+
+The authors' numerical study uses low-density, high-temperature plasma generated on an inward-facing cylindrical surface to compress magnetic flux. Rather than filling the strongest-field region with dense imploding material, the proposed configuration leaves that region largely accessible to the lasers needed to create and probe the sample. Two-dimensional extended-MHD simulations with PERSEUS predict a peak magnetic field of 1.3 kT at the proposed sample position. Figure 3 compares field and density: along the proposed probe path, the modeled electron density remains below the critical density for 351 nm light (approximately $9\times10^{27}$ m⁻³). The key finding is simultaneous optical access and field compression, not a measurement of a phase transition.
+
+## Limitations and further study
+
+The authors' simulations did not include the material sample or the subsequent heating-beam interaction. Three-dimensional instabilities and a dynamic ionization model are not captured in the presented calculations. The Nernst contribution, which transports magnetic field through electron heat flow, is not evolved in the code; a postprocessing estimate suggests it is small relative to bulk flow for the studied conditions. Magnetic Reynolds numbers greater than unity in the compressed region also support flux advection. An experimental field measurement and three-dimensional calculations are still needed. The [full HTML manuscript](https://arxiv.org/html/2311.00879v3) includes Figures 3–4 and details of the approximations.
+
+## Original research and further reading
+
+- [arXiv manuscript and full original figures](https://arxiv.org/abs/2311.00879)
+- [arXiv PDF](https://arxiv.org/pdf/2311.00879)
+- [Journal version](https://doi.org/10.1063/5.0198340)
+
+Source basis: full arXiv HTML manuscript (v3) and ORCID/journal metadata; journal typeset version not independently compared.
+
