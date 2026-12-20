@@ -140,3 +140,7 @@ Owner requested a permanent course resource following the summer-school model, w
 ## 2026-12-20 — Scientific hardware
 
 Owner requested a Hardware section alongside Software in the main navigation. Added hardware.qmd, linked it from Software, and included the bibliographic record and publisher DOI for LASSIE from the supplied published article. No paper summary, figures, design files, or publisher PDF are uploaded; any expanded scientific feature remains subject to owner review. Existing Quarto root-page rendering covers the new page. Check build and deployment after merge.
+
+## 2026-12-20 — HADES hardware entry
+
+Added the owner-supplied HADES preprint bibliographic record (arXiv:1705.04411) alongside LASSIE, identifying HADES as a proposed experimental platform rather than an operational facility. No PDF, figures, or new technical summary published. Verify build and deploy.
