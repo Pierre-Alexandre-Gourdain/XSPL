@@ -8,6 +8,10 @@ toc: true
 
 ## 01 · Educational objective
 
+![01 · Educational objective](../assets/education/objective.svg){width=100%}
+
+[Download TikZ source](../assets/education/objective.tex)
+
 Montaigne’s Essays I.26 distinguishes the accumulation of knowledge from the cultivation of judgment. Facts, formulas and procedures provide the material of reasoning; organized understanding makes that material usable beyond the original example. Scientific judgment means selecting models, assessing assumptions, recognizing uncertainty and justifying decisions. Intellectual autonomy means using external resources without surrendering responsibility for conclusions.
 
 ::: {.education-card}
