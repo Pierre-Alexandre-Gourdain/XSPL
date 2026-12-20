@@ -66,6 +66,13 @@ Aim for one strong visual at the top and additional meaningful illustrations as 
 
 **Research-area covers (owner-confirmed):** Build each area’s signature image from the strongest scientifically representative data and figures in approved research papers. Select imagery for physical relevance, quality, legibility and distinctiveness—not merely visual spectacle or selectively favorable results. When original numerical or experimental data is available, replot it faithfully with consistent editorial styling and retain the physical meaning, units and scale; when only a published figure is available, use an authorized reproduction or a clearly attributed, appropriately permitted crop. Do not invent missing data or turn schematic art into evidence. Preserve the source paper/DOI, figure or dataset identifier, type of evidence, processing performed (if any), and permission/provenance in a record alongside the asset. For stylized covers, link to the full uncropped figure or source paper, with a readable caption identifying what is shown. If approved imagery is unavailable, leave the cover undecided or use a clearly labeled temporary illustration for review—never substitute a generic image as if it were laboratory data.
 
+### Two distinct figure types (owner-confirmed)
+
+- **Editorial figure:** A visually striking cover or graphical abstract that invites the reader into the subject. It may use an appropriate crop, composition or faithful re-rendering of authorized scientific data. Label the visual as editorial/illustrative when appropriate, record its provenance, and link to the original scientific figure or paper. Artistic choices must not create or distort a finding.
+- **Scientific figure:** Preserve the full scientific content. Retain the relevant data, axes, units, legends, scales, uncertainty, annotations, comparison curves and essential panels; retain or verify the original caption and scientific interpretation. Do not crop away evidence, remove context, beautify a data trend, or rescale in a misleading manner. A redraw from the original data is acceptable only when it is scientifically equivalent, verified and correctly attributed. Use the original approved figure when a faithful redraw is not possible.
+
+The two may originate from the same dataset. When both are useful, display the editorial visual prominently as an entry point and the complete scientific figure beside the discussion of the corresponding result. A striking editorial image is not a substitute for an intact scientific figure.
+
 **Core rule:** Never allow attractive imagery to be mistaken for quantitative or experimental evidence.
 
 ## 6. Mathematics must convey insight

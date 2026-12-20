@@ -53,3 +53,7 @@ The owner confirmed that Magnetized Plasma Dynamics should remain an independent
 ## 2026-12-19 — Data-driven research-area imagery
 
 The owner confirmed that the best data from the papers will be used to create the research-area pictures. Added the requirement to the editorial guide and research framework; covers are to be selected for their scientific representativeness and visual quality, with figure/DOI or dataset provenance, faithful rendering and appropriate permission. Actual covers will be created after selecting and reviewing relevant publications and source data with the owner. No visuals or public pages changed in this commit.
+
+## 2026-12-19 — Editorial vs scientific figure standard confirmed
+
+The owner confirmed that editorial figures should be catchy, whereas scientific figures must retain their full scientific content. Expanded the guide with separate criteria for both figure types, preserving evidence, quantitative context, units, scales, limitations and provenance. No site imagery changed.
