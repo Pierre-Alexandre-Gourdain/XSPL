@@ -1,0 +1,35 @@
+Install
+=======
+Install free version of MS VC++
+https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017
+
+Update Anaconda from root prompt (In Anaconda Navigator, click on Environments, choose root, then Open terminal from drop down menu)
+conda update -n root conda
+then 
+conda update --all
+and update pip too
+python -m pip install --upgrade pip
+pip install -U meshplex
+pip install -U pyfvm
+
+From Anaconda Navigator update or install
+conda install -c anaconda notebook
+
+To add spell checker
+# Install Jupyterextension package
+pip install jupyter_contrib_nbextensions
+jupyter contrib nbextension install
+
+# Install configurator and enable configurator
+pip install jupyter_nbextensions_configurator
+jupyter nbextensions_configurator enable
+
+Notebooks
+=========
+When linking notebooks to viewer on webpages use
+http://nbviewer.jupyter.org/url/gourdain.pas.rochester.edu/images/docs/classes/PHY259/Info.ipynb?flush_cache=true
+flush_cache=true forces to reload the document
+
+Slides
+======
+jupyter nbconvert notebook.ipynb --to slides --post serve
