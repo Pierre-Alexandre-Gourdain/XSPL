@@ -148,3 +148,7 @@ Added the owner-supplied HADES preprint bibliographic record (arXiv:1705.04411) 
 ## 2026-12-20 — HADES status correction
 
 Owner confirmed that HADES is built and now in testing. Updated hardware.qmd to reflect construction complete and testing underway; the 2017 preprint remains the historical design reference. No claims about commissioning results or achieved performance.
+
+## 2026-12-20 — Hardware science features
+
+Owner reviewed and approved publishing the LASSIE and HADES features. Added hardware/lassie.qmd and hardware/hades.qmd, cross-linked to each other, the hardware index, research areas and PHY 259. LASSIE uses the 2024 peer-reviewed article, including an original chart of reported measured/model current peaks and timing (Figure 8 and Section IV.C), with comparisons and limitations explicitly labeled. HADES uses the 2017 design preprint plus owner-confirmed construction complete/testing underway; no measured commissioning results are asserted. Original publisher figures and PDFs not reproduced. Draft preview validated with Pandoc MathML; chart visually checked. Added explicit Quarto render pattern. Verify Actions build and deploy.
