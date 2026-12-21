@@ -8,7 +8,6 @@ Computational tools connect theory and experiment and make physical models repro
 
 ## Code repositories
 
-- [FDTD_AMReX](https://github.com/Pierre-Alexandre-Gourdain/FDTD_AMReX)
 - [reflectomITER](https://github.com/Pierre-Alexandre-Gourdain/reflectomITER)
 - [IMASH](https://github.com/Pierre-Alexandre-Gourdain/IMASH)
 - [Explore repositories on GitHub](https://github.com/Pierre-Alexandre-Gourdain)
