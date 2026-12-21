@@ -10,7 +10,6 @@ Computational tools connect theory and experiment and make physical models repro
 
 - [reflectomITER](https://github.com/Pierre-Alexandre-Gourdain/reflectomITER)
 - [IMASH](https://github.com/Pierre-Alexandre-Gourdain/IMASH)
-- [Explore repositories on GitHub](https://github.com/Pierre-Alexandre-Gourdain)
 
 Repository links are provided for reference; access and documentation may vary.
 
